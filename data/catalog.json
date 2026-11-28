@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:50:39.916Z",
+ "updated": "2026-11-28T19:57:43.158Z",
  "products": [
   {
    "id": "asus-dual-geforce-rtx-5050-oc-8gb",
@@ -2682,14 +2682,6 @@
      "price": 518.99,
      "ship": 0,
      "avail": "Sofort"
-    },
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 585.78,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/patriot-viper-elite-5-rgb-ddr5-32-gb-ram-2x-16-gb-6000-mt-s-cl30-weiss-100672867/",
-     "crawler": true
     }
    ],
    "price": 499,
@@ -2962,7 +2954,7 @@
    "name": "G.Skill Trident Z5 Neo RGB 32 GB Kit DDR5-6000 CL32",
    "url": "https://geizhals.de/2815840",
    "source": "Geizhals",
-   "stand": "2026-11-25T16:15",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Jacob Elektronik",
@@ -2987,6 +2979,14 @@
      "price": 660.39,
      "ship": 0,
      "avail": "Auf Lager"
+    },
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1824.91,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/g-skill-trident-z5-rgb-ddr5-64-gb-ram-2-x-32-gb-6000-mhz-cl32-silber-8047634/",
+     "crawler": true
     }
    ],
    "price": 660.16,
@@ -3766,7 +3766,7 @@
    "name": "WD_BLACK SN7100 2 TB",
    "url": "https://www.mydealz.de/deals/my-mmsaturn-mwstaktion-wd-black-sn7100-ssd-2-tb-m2-2280-nvme-gen4-7250-mbs-lesen-6900-mbs-schreiben-fur-23529eur-1-tb-13865-2855044",
    "source": "mydealz",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "MediaMarkt / Saturn",
@@ -5844,7 +5844,7 @@
    "name": "ARCTIC Freezer 36",
    "url": "https://geizhals.de/3144218",
    "source": "Geizhals",
-   "stand": "2026-11-28T06:30",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -7075,14 +7075,6 @@
      "price": 861.5,
      "ship": null,
      "avail": null
-    },
-    {
-     "shop": "caseking.de",
-     "price": 1049,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://www.caseking.de/en/gigabyte-radeon-rx-9070-xt-gaming-oc-16g-graphics-card-16384-mb-gddr6/GCGB-559.html",
-     "crawler": true
     }
    ],
    "price": 861.5,
@@ -7374,7 +7366,7 @@
    "name": "GIGABYTE GeForce RTX 5070 Ti Windforce OC SFF 16G",
    "url": "https://www.hardwaredealz.com/hardware/gpu/nvidia-geforce-rtx-5070-ti-16gb/gigabyte-windforce-oc-sff-16gb-gddr7-hdmi-3x-dp/preisvergleich.25199",
    "source": "hardwaredealz",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "hardwaredealz-Bestpreis",
@@ -13013,7 +13005,7 @@
    "name": "ASUS Prime B650-Plus WIFI",
    "url": "https://geizhals.de/asus-prime-b650-plus-wifi-90mb1kp0-m0eay0-a3417025.html",
    "source": "Geizhals",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Geizhals-Bestpreis",
@@ -13027,6 +13019,14 @@
      "ship": null,
      "avail": "Auf Lager",
      "url": "https://www.caseking.de/en/asus-prime-b650-plus-wifi-motherboard-socket-am5-amd-b650-atx-ddr5/MBAS-833.html",
+     "crawler": true
+    },
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 155.96,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asus-prime-b650-plus-wifi-mainboard-sockel-am5-amd-b650-atx-ddr5-schwarz-silber-100535864/",
      "crawler": true
     }
    ],
@@ -13665,7 +13665,7 @@
    "name": "ASUS TUF Gaming VG328QA1A Gaming Monitor 170Hz",
    "source": "crawler",
    "url": "https://www.caseking.de/en/asus-tuf-gaming-vg328qa1a-31.5-inch-gaming-monitor-170-hz-va-freesync/TFAS-246.html",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -13813,7 +13813,7 @@
    "name": "ASUS ROG Strix XG32WCMS Gaming Monitor 31.5-inch 280 Hz",
    "source": "crawler",
    "url": "https://www.caseking.de/en/asus-rog-strix-xg32wcms-31.5-inch-curved-gaming-monitor-280hz-va-adaptivesync/TFAS-278-B1.html",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -14097,7 +14097,7 @@
    "name": "Samsung Odyssey G9 49-inch Gaming Monitor 144 Hz",
    "source": "crawler",
    "url": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210.html",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -14245,7 +14245,7 @@
    "name": "Nitro Concepts SM1 Curved Monitor – 49 Zoll SimRacing",
    "source": "crawler",
    "url": "https://www.caseking.de/en/nitro-concepts-sm1-simracing-monitor-124-5-cm-49-zoll-curved-144hz-freesync-g-sync-hdmi-dp-usb/TFNI-001.html",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -14537,7 +14537,7 @@
    "name": "Samsung Odyssey Neo G9 G95NC 57\" Gaming Monitor",
    "source": "crawler",
    "url": "https://www.caseking.de/en/samsung-odyssey-neo-g9-g95nc-57-inch-gaming-monitor-240-hz-va-g-sync-compatible/TFSS-178-A1.html",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -15815,7 +15815,7 @@
    "name": "Xilence I404T, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Xilence/I404T-CPU-K%C3%BChler/html/product/1374999",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -15894,6 +15894,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 16.99
+    },
+    {
+     "d": "2026-11-28",
      "p": 16.99
     }
    ],
@@ -17980,7 +17984,7 @@
    "name": "Ocypus Delta A40 EX ARGB, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Ocypus/Delta-A40-EX-ARGB-CPU-K%C3%BChler/html/product/100208179",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -18056,6 +18060,10 @@
     {
      "d": "2026-11-26",
      "p": 19.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 19.9
     }
    ],
    "count": 1,
@@ -18069,7 +18077,7 @@
    "name": "Ocypus Delta A40 EX ARGB, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Ocypus/Delta-A40-EX-ARGB-CPU-K%C3%BChler/html/product/100208178",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -18144,6 +18152,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 19.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 19.9
     }
    ],
@@ -18346,83 +18358,6 @@
    "firstSeen": "2026-11-05"
   },
   {
-   "id": "c-thermaltake-ux400-argb-sync-white-cpu-kuhler",
-   "cat": "Kühlung",
-   "sub": "Luftkühler",
-   "name": "Thermaltake UX400 ARGB Sync White, CPU-Kühler",
-   "source": "crawler",
-   "url": "https://www.alternate.de/Thermaltake/UX400-ARGB-Sync-White-CPU-K%C3%BChler/html/product/100119565",
-   "stand": "2026-11-26T21:59",
-   "offers": [
-    {
-     "shop": "ALTERNATE",
-     "price": 19.9,
-     "ship": 7.99,
-     "avail": "Auf Lager",
-     "url": "https://www.alternate.de/Thermaltake/UX400-ARGB-Sync-White-CPU-K%C3%BChler/html/product/100119565"
-    }
-   ],
-   "price": 19.9,
-   "shop": "ALTERNATE",
-   "hist": [
-    {
-     "d": "2026-11-08",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 19.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 19.9
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung luftkuhler thermaltake ux400 argb sync white cpu kuhler",
-   "firstSeen": "2026-11-08"
-  },
-  {
    "id": "c-thermaltake-ux400-argb-sync-cpu-kuhler",
    "cat": "Kühlung",
    "sub": "Luftkühler",
@@ -18582,15 +18517,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS UX400 CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/ux400?variant=51267176792403",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 19.99,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403"
+     "url": "https://lcgs.thermaltake.de/en/products/ux400?variant=51267176792403"
     }
    ],
    "price": 19.99,
@@ -18619,15 +18554,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS Gravity i3 Intel 95W CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 19.99,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315"
+     "url": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315"
     }
    ],
    "price": 19.99,
@@ -19334,7 +19269,7 @@
    "name": "Chieftec CAC-S92PWM-LP45, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Chieftec/CAC-S92PWM-LP45-CPU-K%C3%BChler/html/product/100188799",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -19417,6 +19352,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 21.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 21.9
     }
    ],
@@ -21621,15 +21560,15 @@
    "sub": "Luftkühler",
    "name": "Thermalright Assassin Spirit 120 Evo Dark CPU-Kühler - 120 mm",
    "source": "crawler",
-   "url": "https://www.caseking.de/thermalright-assassin-spirit-120-evo-dark-cpu-kuehler-120-mm/CPTR-117.html",
-   "stand": "2026-11-27T16:08",
+   "url": "https://www.caseking.de/en/thermalright-assassin-spirit-120-evo-dark-cpu-cooler-120-mm/CPTR-117.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 24.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/thermalright-assassin-spirit-120-evo-dark-cpu-kuehler-120-mm/CPTR-117.html"
+     "url": "https://www.caseking.de/en/thermalright-assassin-spirit-120-evo-dark-cpu-cooler-120-mm/CPTR-117.html"
     }
    ],
    "price": 24.9,
@@ -21705,6 +21644,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 24.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 24.9
     }
    ],
@@ -22965,7 +22908,7 @@
    "name": "UGREEN 10Gbps M.2 NVMe SSD-behuizing",
    "source": "crawler",
    "url": "https://ai-eu.ugreen.com/nl-nl/products/ugreen-nas-10gbps-m2-nvme-ssd-enclosure",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN AIoT EU",
@@ -23942,7 +23885,7 @@
    "name": "Cooler Master Hyper 212 3DHP ARGB, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/GIGABYTE/Hyper-212-3DHP-ARGB-CPU-K%C3%BChler/html/product/100173474",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -24030,6 +23973,10 @@
     {
      "d": "2026-11-26",
      "p": 28.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 28.9
     }
    ],
    "count": 1,
@@ -24043,7 +23990,7 @@
    "name": "SilverStone SST-NT07-1700, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/SilverStone/SST-NT07-1700-CPU-K%C3%BChler/html/product/1886647",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -24126,6 +24073,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 28.9
     }
    ],
@@ -29231,15 +29182,15 @@
    "sub": "Luftkühler",
    "name": "SilverStone AR12-TUF CPU-Kühler, ARGB - 120mm",
    "source": "crawler",
-   "url": "https://www.caseking.de/silverstone-ar12-tuf-cpu-kuehler-argb-120mm/CPSI-061.html",
-   "stand": "2026-11-27T14:24",
+   "url": "https://www.caseking.de/en/silverstone-ar12-tuf-cpu-cooler-argb-120mm/CPSI-061.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 36.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/silverstone-ar12-tuf-cpu-kuehler-argb-120mm/CPSI-061.html"
+     "url": "https://www.caseking.de/en/silverstone-ar12-tuf-cpu-cooler-argb-120mm/CPSI-061.html"
     }
    ],
    "price": 36.9,
@@ -29315,6 +29266,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 36.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 36.9
     }
    ],
@@ -29859,7 +29814,7 @@
    "name": "ENDORFY Fortis 5, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/ENDORFY/Fortis-5-CPU-K%C3%BChler/html/product/1878224",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -29938,6 +29893,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 37
+    },
+    {
+     "d": "2026-11-28",
      "p": 37
     }
    ],
@@ -30070,39 +30029,6 @@
    "count": 1,
    "tags": "kuhlung luftkuhler inter tech passiver cpu kuhler fur intel lga 1150 1151 1155 1156 1200 1700",
    "firstSeen": "2026-11-12"
-  },
-  {
-   "id": "c-chieftec-compact-series-ix-01b-mini-itx-gehause-ohne-netztei",
-   "cat": "Gehäuse",
-   "sub": "Gehäuse",
-   "name": "Chieftec Compact Series IX-01B Mini-ITX Gehäuse ohne Netzteil Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/chieftec-compact-series-ix-01b-mini-itx-gehaeuse-ohne-netzteil-schwarz-1497577/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 37.26,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/chieftec-compact-series-ix-01b-mini-itx-gehaeuse-ohne-netzteil-schwarz-1497577/"
-    }
-   ],
-   "price": 37.26,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-11-22",
-     "p": 38.65
-    },
-    {
-     "d": "2026-11-25",
-     "p": 37.26
-    }
-   ],
-   "count": 1,
-   "tags": "gehause chieftec compact series 01b mini itx ohne netzteil schwarz",
-   "firstSeen": "2026-11-22"
   },
   {
    "id": "c-pccooler-gi-46ub-cpu-kuhler-blau",
@@ -31519,15 +31445,15 @@
    "sub": "Luftkühler",
    "name": "Thermalright Peerless Assassin 120 SE A-RGB CPU Cooler - 120 mm, black",
    "source": "crawler",
-   "url": "https://www.caseking.de/thermalright-peerless-assasin-120-se-a-rgb-cpu-kuehler-120-mm-schwarz-silber/CPTR-105.html",
-   "stand": "2026-11-27T14:24",
+   "url": "https://www.caseking.de/en/thermalright-peerless-assassin-120-se-a-rgb-cpu-cooler-120-mm-black/CPTR-105.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 39.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/thermalright-peerless-assasin-120-se-a-rgb-cpu-kuehler-120-mm-schwarz-silber/CPTR-105.html"
+     "url": "https://www.caseking.de/en/thermalright-peerless-assassin-120-se-a-rgb-cpu-cooler-120-mm-black/CPTR-105.html"
     }
    ],
    "price": 39.9,
@@ -31603,6 +31529,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 39.9
     }
    ],
@@ -31713,15 +31643,15 @@
    "sub": "Luftkühler",
    "name": "Thermalright Peerless Assassin 120 Mini CPU Cooler - 120 mm, black",
    "source": "crawler",
-   "url": "https://www.caseking.de/thermalright-peerless-assassin-120-mini-cpu-kuehler-120-mm-schwarz/CPTR-116.html",
-   "stand": "2026-11-27T16:08",
+   "url": "https://www.caseking.de/en/thermalright-peerless-assassin-120-mini-cpu-cooler-120-mm-black/CPTR-116.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 39.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/thermalright-peerless-assassin-120-mini-cpu-kuehler-120-mm-schwarz/CPTR-116.html"
+     "url": "https://www.caseking.de/en/thermalright-peerless-assassin-120-mini-cpu-cooler-120-mm-black/CPTR-116.html"
     }
    ],
    "price": 39.9,
@@ -31797,6 +31727,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 39.9
     }
    ],
@@ -32272,7 +32206,7 @@
    "name": "Ocypus Delta A62 EX Digital, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Ocypus/DeltaA62EX-Digital-CPU-K%C3%BChler/html/product/100208146",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -32347,6 +32281,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 39.9
     }
    ],
@@ -32685,7 +32623,7 @@
    "name": "Thermaltake LCGS ASTRIA 200 ARGB CPU Kühler",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -32721,15 +32659,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS ASTRIA 200 ARGB Snow White CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/astria-200-argb-cpu-kuhler-kopie?variant=51124667449683",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/astria-200-argb-cpu-kuhler-kopie?variant=51124667449683",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 39.99,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/astria-200-argb-cpu-kuhler-kopie?variant=51124667449683"
+     "url": "https://lcgs.thermaltake.de/en/products/astria-200-argb-cpu-kuhler-kopie?variant=51124667449683"
     }
    ],
    "price": 39.99,
@@ -34918,15 +34856,15 @@
    "sub": "Luftkühler",
    "name": "Thermalright Peerless Assasin 120 SE A-RGB CPU-Kühler - 120 mm, weiß",
    "source": "crawler",
-   "url": "https://www.caseking.de/thermalright-peerless-assasin-120-se-a-rgb-cpu-kuehler-120-mm-weiss/CPTR-111.html",
-   "stand": "2026-11-27T14:24",
+   "url": "https://www.caseking.de/en/thermalright-peerless-assassin-120-se-a-rgb-cpu-cooler-120-mm-white/CPTR-111.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 44.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/thermalright-peerless-assasin-120-se-a-rgb-cpu-kuehler-120-mm-weiss/CPTR-111.html"
+     "url": "https://www.caseking.de/en/thermalright-peerless-assassin-120-se-a-rgb-cpu-cooler-120-mm-white/CPTR-111.html"
     }
    ],
    "price": 44.9,
@@ -35002,6 +34940,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 44.9
     }
    ],
@@ -35324,7 +35266,7 @@
    "name": "Thermaltake LCGS ASTRIA 400 ARGB Lighting CPU Kühler",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/astria-400-argb-lighting-cpu-cooler?variant=49116196110675",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -37543,7 +37485,7 @@
    "name": "Scythe Fuma 3 SCMF-3000, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Scythe/Fuma-3-SCMF-3000-CPU-K%C3%BChler/html/product/100010874",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -37602,6 +37544,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 49.9
     }
    ],
@@ -39242,15 +39188,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS ASTRIA 400 ARGB Snow White Lighting CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 49.99,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099"
+     "url": "https://lcgs.thermaltake.de/en/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099"
     }
    ],
    "price": 49.99,
@@ -42152,15 +42098,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA240 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la240-argb-aio-wasserkuehlung?variant=51267175055699",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/la240-argb-aio-wasserkuehlung?variant=51267175055699",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 58.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la240-argb-aio-wasserkuehlung?variant=51267175055699"
+     "url": "https://lcgs.thermaltake.de/en/products/la240-argb-aio-wasserkuehlung?variant=51267175055699"
     }
    ],
    "price": 58.77,
@@ -44129,7 +44075,7 @@
    "name": "Jonsbo TG-240 AiO Cooler, ARGB - 240mm, black",
    "source": "crawler",
    "url": "https://www.caseking.de/en/jonsbo-tg-240-aio-cooler-argb-240mm-black/WASE-962.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -44181,6 +44127,10 @@
     {
      "d": "2026-11-26",
      "p": 59.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 59.9
     }
    ],
    "count": 1,
@@ -44194,7 +44144,7 @@
    "name": "Jonsbo TG-240 AIO Cooler, ARGB - 240mm, White",
    "source": "crawler",
    "url": "https://www.caseking.de/en/jonsbo-tg-240-aio-cooler-argb-240mm-white/WASE-963.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -44245,6 +44195,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 59.9
     }
    ],
@@ -44587,15 +44541,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS ASTRIA 600 ARGB Lighting CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-cooler?variant=49116207087955",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/astria-600-argb-lighting-cpu-cooler?variant=49116207087955",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 59.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-cooler?variant=49116207087955"
+     "url": "https://lcgs.thermaltake.de/en/products/astria-600-argb-lighting-cpu-cooler?variant=49116207087955"
     }
    ],
    "price": 59.9,
@@ -45335,15 +45289,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA360 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la360-argb-aio-wasserkuehlung?variant=51267175121235",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/la360-argb-aio-wasserkuehlung?variant=51267175121235",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 62.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la360-argb-aio-wasserkuehlung?variant=51267175121235"
+     "url": "https://lcgs.thermaltake.de/en/products/la360-argb-aio-wasserkuehlung?variant=51267175121235"
     }
    ],
    "price": 62.77,
@@ -45372,15 +45326,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA240-S ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 62.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771"
+     "url": "https://lcgs.thermaltake.de/en/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771"
     }
    ],
    "price": 62.77,
@@ -46894,7 +46848,7 @@
    "name": "Arctic Liquid Freezer III Pro 240 AiO Wasserkühlung - 240mm, schwarz",
    "source": "crawler",
    "url": "https://www.caseking.de/en/arctic-liquid-freezer-iii-pro-240-aio-water-cooling-system-240mm-black/WASE-954.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -46946,6 +46900,10 @@
     {
      "d": "2026-11-26",
      "p": 64.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 64.9
     }
    ],
    "count": 1,
@@ -46959,7 +46917,7 @@
    "name": "Arctic Liquid Freezer III Pro 280 AiO Water Cooling - 280mm, black",
    "source": "crawler",
    "url": "https://www.caseking.de/en/arctic-liquid-freezer-iii-pro-280-aio-water-cooling-280mm-black/WASE-984.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -47010,6 +46968,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 64.9
     }
    ],
@@ -47239,7 +47201,7 @@
    "name": "UGREEN EU Caixa UGREEN M.2 NVMe SSD 40Gbps",
    "source": "crawler",
    "url": "https://eu.ugreen.com/pt/products/caixa-para-ssd-m-2-nvme-40-gbps?variant=55294527078748",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN EU",
@@ -47775,15 +47737,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA360-S ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 67.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307"
+     "url": "https://lcgs.thermaltake.de/en/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307"
     }
    ],
    "price": 67.77,
@@ -48027,7 +47989,7 @@
    "name": "Arctic Liquid Freezer III Pro 240 A-RGB AiO Wasserkühlung - 240mm, weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/arctic-liquid-freezer-iii-pro-240-a-rgb-aio-water-cooler-240mm-white/WASE-956.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -48078,6 +48040,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 67.9
     }
    ],
@@ -49549,15 +49515,15 @@
    "sub": "Luftkühler",
    "name": "Jonsbo CC90 CPU Cooler, Dual Tower, 130mm PWM Fan, Segment Display - White",
    "source": "crawler",
-   "url": "https://www.caseking.de/jonsbo-cc90-cpu-kuehler-dual-tower-130mm-pwm-luefter-segmentanzeige-weiss/CPJB-092.html",
-   "stand": "2026-11-26T21:59",
+   "url": "https://www.caseking.de/en/jonsbo-cc90-cpu-cooler-dual-tower-130mm-pwm-fan-segment-display-white/CPJB-092.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/jonsbo-cc90-cpu-kuehler-dual-tower-130mm-pwm-luefter-segmentanzeige-weiss/CPJB-092.html"
+     "url": "https://www.caseking.de/en/jonsbo-cc90-cpu-cooler-dual-tower-130mm-pwm-fan-segment-display-white/CPJB-092.html"
     }
    ],
    "price": 69.9,
@@ -49629,6 +49595,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 69.9
     }
    ],
@@ -49801,7 +49771,7 @@
    "name": "Arctic Liquid Freezer III Pro 240 A-RGB AiO Water Cooler – 240mm, black",
    "source": "crawler",
    "url": "https://www.caseking.de/en/arctic-liquid-freezer-iii-pro-240-a-rgb-aio-water-cooler-240mm-black/WASE-955.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -49852,6 +49822,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 69.9
     }
    ],
@@ -50215,7 +50189,7 @@
    "name": "be quiet! SFX Power 3 450W, PC-Netzteil",
    "source": "crawler",
    "url": "https://www.alternate.de/be-quiet/SFX-Power-3-450W-PC-Netzteil/html/product/1743698",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -50263,6 +50237,10 @@
     {
      "d": "2026-11-26",
      "p": 69.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 69.9
     }
    ],
    "count": 1,
@@ -50275,15 +50253,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-argb-v2-cpu-aio-liquid-cooler?variant=49770175988051",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-argb-v2-cpu-aio-liquid-cooler?variant=49770175988051",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-argb-v2-cpu-aio-liquid-cooler?variant=49770175988051"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-argb-v2-cpu-aio-liquid-cooler?variant=49770175988051"
     }
    ],
    "price": 69.9,
@@ -50312,15 +50290,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS ASTRIA 600 ARGB Snow White Lighting CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-kuhler-kopie?variant=51124860322131",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/astria-600-argb-lighting-cpu-kuhler-kopie?variant=51124860322131",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-kuhler-kopie?variant=51124860322131"
+     "url": "https://lcgs.thermaltake.de/en/products/astria-600-argb-lighting-cpu-kuhler-kopie?variant=51124860322131"
     }
    ],
    "price": 69.9,
@@ -50349,15 +50327,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587"
     }
    ],
    "price": 69.9,
@@ -50386,15 +50364,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th240-argb-aio-wasserkuehlung?variant=54649829785939",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-argb-aio-wasserkuehlung?variant=54649829785939",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th240-argb-aio-wasserkuehlung?variant=54649829785939"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-argb-aio-wasserkuehlung?variant=54649829785939"
     }
    ],
    "price": 69.9,
@@ -50453,7 +50431,7 @@
    "name": "UGREEN ES UGREEN Caja SSD M.2 NVMe 40Gbps",
    "source": "crawler",
    "url": "https://eu.ugreen.com/products/m2-caja-ssd-nvme-40gbps?variant=58530980102492",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN EU",
@@ -50518,7 +50496,7 @@
    "name": "UGREEN ES UGREEN M.2 NVMe-SSD-behuizing 40 Gbps",
    "source": "crawler",
    "url": "https://eu.ugreen.com/nl/products/m-2-nvme-ssd-behuizing-40-gbps?variant=58530980102492",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN EU",
@@ -50583,7 +50561,7 @@
    "name": "UGREEN ES Boîtier SSD M.2 NVMe UGREEN 40 Gbit/s",
    "source": "crawler",
    "url": "https://eu.ugreen.com/fr/products/boitier-ssd-nvme-m-2-40-gbit-s?variant=58530980102492",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN EU",
@@ -50648,7 +50626,7 @@
    "name": "UGREEN ES Caixa SSD M.2 NVMe UGREEN 40Gbps",
    "source": "crawler",
    "url": "https://eu.ugreen.com/pt/products/caixa-m-2-para-ssd-nvme-de-40-gbps?variant=58530980102492",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN EU",
@@ -51152,15 +51130,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH240 V3 ARGB AIO Wasserkühlung - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 71.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531"
     }
    ],
    "price": 71.77,
@@ -51189,15 +51167,15 @@
    "sub": "Luftkühler",
    "name": "SilverStone SST-NT06-PRO-V2 Nitrogon CPU-Kühler - 120 mm",
    "source": "crawler",
-   "url": "https://www.caseking.de/silverstone-sst-nt06-pro-v2-nitrogon-cpu-kuehler-120-mm/CPSI-042.html",
-   "stand": "2026-11-27T14:24",
+   "url": "https://www.caseking.de/en/silverstone-sst-nt06-pro-v2-nitrogon-cpu-cooler-120-mm/CPSI-042.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 71.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/silverstone-sst-nt06-pro-v2-nitrogon-cpu-kuehler-120-mm/CPSI-042.html"
+     "url": "https://www.caseking.de/en/silverstone-sst-nt06-pro-v2-nitrogon-cpu-cooler-120-mm/CPSI-042.html"
     }
    ],
    "price": 71.9,
@@ -51277,6 +51255,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 71.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 71.9
     }
    ],
@@ -53187,15 +53169,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772129288531",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772129288531",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 74.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772129288531"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772129288531"
     }
    ],
    "price": 74.9,
@@ -53224,15 +53206,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 74.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243"
+     "url": "https://lcgs.thermaltake.de/en/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243"
     }
    ],
    "price": 74.9,
@@ -53261,15 +53243,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 74.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091"
     }
    ],
    "price": 74.9,
@@ -53695,15 +53677,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 76.49,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515"
+     "url": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515"
     }
    ],
    "price": 76.49,
@@ -53732,15 +53714,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 76.49,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171"
+     "url": "https://lcgs.thermaltake.de/en/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171"
     }
    ],
    "price": 76.49,
@@ -54760,15 +54742,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH360 V3 ARGB AIO Wasserkühlung - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 79.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835"
     }
    ],
    "price": 79.77,
@@ -54797,15 +54779,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH240-S V3 ARGB AIO Wasserkühlung - Segment-LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 79.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139"
     }
    ],
    "price": 79.77,
@@ -56507,15 +56489,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 ARGB Matcha Green AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-argb-aio-wasserkuhlung-matcha-green?variant=51074480865619",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th280-v2-argb-aio-wasserkuhlung-matcha-green?variant=51074480865619",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 79.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-argb-aio-wasserkuhlung-matcha-green?variant=51074480865619"
+     "url": "https://lcgs.thermaltake.de/en/products/th280-v2-argb-aio-wasserkuhlung-matcha-green?variant=51074480865619"
     }
    ],
    "price": 79.9,
@@ -56971,6 +56953,87 @@
    ],
    "count": 1,
    "tags": "mainboards am5 a620 sapphire pulse a620am mainboard sockel am5 amd a620 matx ddr5",
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-asus-prime-b450m-a-ii-mainboard-micro-atx-socket-am4-amd-b45",
+   "cat": "Mainboards",
+   "sub": "AM4 B450",
+   "name": "ASUS PRIME B450M-A II Mainboard Micro ATX Socket AM4 AMD B450 DDR4 Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/asus-prime-b450m-a-ii-mainboard-micro-atx-socket-am4-amd-b450-ddr4-schwarz-6789780/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 82.36,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asus-prime-b450m-a-ii-mainboard-micro-atx-socket-am4-amd-b450-ddr4-schwarz-6789780/"
+    }
+   ],
+   "price": 82.36,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 82.36
+    },
+    {
+     "d": "2026-10-31",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-01",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-02",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-04",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-06",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-09",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-11",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-13",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-16",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-19",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-22",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-25",
+     "p": 82.36
+    },
+    {
+     "d": "2026-11-28",
+     "p": 82.36
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards am4 b450 asus prime b450m mainboard micro atx socket am4 amd b450 ddr4 schwarz",
    "firstSeen": "2026-10-30"
   },
   {
@@ -59065,15 +59128,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 84.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011"
+     "url": "https://lcgs.thermaltake.de/en/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011"
     }
    ],
    "price": 84.9,
@@ -59920,39 +59983,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-fsp-fsp400-70pfl-atx-netzteil-400w-80-plus-bronze-aktiv-pfc-",
-   "cat": "Netzteile",
-   "sub": "bis 600 W",
-   "name": "FSP FSP400-70PFL ATX-Netzteil 400W 80 PLUS Bronze Aktiv-PFC Grau",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/fsp-fsp400-70pfl-atx-netzteil-400w-80-plus-bronze-aktiv-pfc-grau-4133149/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 86.74,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/fsp-fsp400-70pfl-atx-netzteil-400w-80-plus-bronze-aktiv-pfc-grau-4133149/"
-    }
-   ],
-   "price": 86.74,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-11-22",
-     "p": 86.26
-    },
-    {
-     "d": "2026-11-25",
-     "p": 86.74
-    }
-   ],
-   "count": 1,
-   "tags": "netzteile bis 600 w fsp fsp400 70pfl atx netzteil 400w plus bronze aktiv pfc grau",
-   "firstSeen": "2026-11-22"
-  },
-  {
    "id": "c-cer-nitro-vg0-vg240yp6bip-full-hd-gaming-monitor-60-5-cm-23-",
    "cat": "Monitore",
    "sub": "23,8\"",
@@ -60126,15 +60156,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH360-S V3 ARGB AIO Wasserkühlung - Segment-LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 87.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515"
     }
    ],
    "price": 87.77,
@@ -61033,15 +61063,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID 240 EX Pro ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 89.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467"
     }
    ],
    "price": 89.77,
@@ -61070,15 +61100,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID 280 EX Pro ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 89.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539"
     }
    ],
    "price": 89.77,
@@ -63954,7 +63984,7 @@
    "name": "Arctic Liquid Freezer III Pro 360 ARGB AiO Wasserkühlung - 360mm, weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/arctic-liquid-freezer-iii-pro-360-argb-aio-water-cooling-360mm-white/WASE-946.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -64005,6 +64035,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 92.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 92.9
     }
    ],
@@ -65211,7 +65245,7 @@
    "name": "Thermaltake LCGS TH240 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067782242643",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -66031,83 +66065,6 @@
    "count": 1,
    "tags": "kuhlung aio-wasserkuhlung silverstone vida 120 slim aio cooler black 120mm",
    "firstSeen": "2026-11-28"
-  },
-  {
-   "id": "c-aoc-e3-24e3qaf-23-8-monitor-1920-x-1080-ips-75-hz-textured-b",
-   "cat": "Monitore",
-   "sub": "23,8\"",
-   "name": "AOC E3 24E3QAF 23,8\" Monitor 1920 x 1080 IPS 75 Hz Textured Black",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/aoc-e3-24e3qaf-23-8-monitor-1920-x-1080-ips-75-hz-textured-black-9200272/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 98.03,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/aoc-e3-24e3qaf-23-8-monitor-1920-x-1080-ips-75-hz-textured-black-9200272/"
-    }
-   ],
-   "price": 98.03,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 105.61
-    },
-    {
-     "d": "2026-10-31",
-     "p": 100.56
-    },
-    {
-     "d": "2026-11-01",
-     "p": 100.56
-    },
-    {
-     "d": "2026-11-02",
-     "p": 100.56
-    },
-    {
-     "d": "2026-11-04",
-     "p": 100.56
-    },
-    {
-     "d": "2026-11-07",
-     "p": 98.21
-    },
-    {
-     "d": "2026-11-09",
-     "p": 98.14
-    },
-    {
-     "d": "2026-11-11",
-     "p": 98.03
-    },
-    {
-     "d": "2026-11-14",
-     "p": 98.03
-    },
-    {
-     "d": "2026-11-16",
-     "p": 98.03
-    },
-    {
-     "d": "2026-11-19",
-     "p": 98.03
-    },
-    {
-     "d": "2026-11-22",
-     "p": 98.03
-    },
-    {
-     "d": "2026-11-25",
-     "p": 98.03
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 23,8\" aoc 24e3qaf monitor 1920 1080 ips textured black",
-   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-msi-pro-b760m-p-mainboard-lga1700-intel-b760-micro-atx-ddr5-",
@@ -67602,7 +67559,7 @@
    "name": "Noctua NH-D12L, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Noctua/NH-D12L-CPU-K%C3%BChler/html/product/1836137",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -67701,6 +67658,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 99.9
     }
    ],
@@ -67962,7 +67923,7 @@
    "name": "Jonsbo X400 PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - grau",
    "source": "crawler",
    "url": "https://www.caseking.de/jonsbo-x400-pc-gehaeuse-midi-tower-atx-tempered-glass-grau/GEJB-183.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -68025,6 +67986,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 99.9
     }
    ],
@@ -68972,7 +68937,7 @@
    "name": "Thermaltake LCGS TH240 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068120965459",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -69008,15 +68973,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 Ultra EX ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 99.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739"
     }
    ],
    "price": 99.9,
@@ -69045,15 +69010,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID Ultra 240 AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 99.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043"
     }
    ],
    "price": 99.9,
@@ -70071,119 +70036,6 @@
    "firstSeen": "2026-10-29"
   },
   {
-   "id": "c-alphacool-core-1-black-cpu-kuhler",
-   "cat": "Kühlung",
-   "sub": "Luftkühler",
-   "name": "Alphacool Core 1 Black, CPU-Kühler",
-   "source": "crawler",
-   "url": "https://www.alternate.de/Alphacool/Core-1-Black-CPU-K%C3%BChler/html/product/100009608",
-   "stand": "2026-11-26T21:59",
-   "offers": [
-    {
-     "shop": "ALTERNATE",
-     "price": 102.9,
-     "ship": 7.99,
-     "avail": "Auf Lager",
-     "url": "https://www.alternate.de/Alphacool/Core-1-Black-CPU-K%C3%BChler/html/product/100009608"
-    }
-   ],
-   "price": 102.9,
-   "shop": "ALTERNATE",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 102.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 102.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 102.9
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung luftkuhler alphacool core black cpu kuhler",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-gigabyte-b650m-d3hp-mainboard-sockel-am5-amd-b650-micro-atx-",
    "cat": "Mainboards",
    "sub": "AM5 B650",
@@ -70901,6 +70753,87 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-msi-pro-h810m-b-mainboard-intel-h810-lga1851-matx-ddr5",
+   "cat": "Mainboards",
+   "sub": "Intel LGA1851 H810",
+   "name": "MSI PRO H810M-B Mainboard Intel H810 LGA1851 mATX DDR5",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/msi-pro-h810m-b-mainboard-intel-h810-lga1851-matx-ddr5-100593845/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 104.72,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/msi-pro-h810m-b-mainboard-intel-h810-lga1851-matx-ddr5-100593845/"
+    }
+   ],
+   "price": 104.72,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 99.92
+    },
+    {
+     "d": "2026-10-31",
+     "p": 99.92
+    },
+    {
+     "d": "2026-11-01",
+     "p": 99.92
+    },
+    {
+     "d": "2026-11-02",
+     "p": 99.44
+    },
+    {
+     "d": "2026-11-04",
+     "p": 99.39
+    },
+    {
+     "d": "2026-11-06",
+     "p": 99.84
+    },
+    {
+     "d": "2026-11-09",
+     "p": 99.84
+    },
+    {
+     "d": "2026-11-11",
+     "p": 99.84
+    },
+    {
+     "d": "2026-11-14",
+     "p": 99.84
+    },
+    {
+     "d": "2026-11-16",
+     "p": 99.63
+    },
+    {
+     "d": "2026-11-19",
+     "p": 99.63
+    },
+    {
+     "d": "2026-11-22",
+     "p": 104.72
+    },
+    {
+     "d": "2026-11-25",
+     "p": 104.72
+    },
+    {
+     "d": "2026-11-28",
+     "p": 104.72
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards intel lga1851 h810 msi pro h810m mainboard intel h810 lga1851 matx ddr5",
+   "firstSeen": "2026-10-30"
+  },
+  {
    "id": "c-asus-pro-a620m-dash-csm-amd-a620-motherboard-socket-am5-ddr5",
    "cat": "Mainboards",
    "sub": "AM5 A620",
@@ -70987,15 +70920,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID 420 EX Pro ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-420-ex-pro-argb-aio?variant=50443073159507",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-420-ex-pro-argb-aio?variant=50443073159507",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 104.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-420-ex-pro-argb-aio?variant=50443073159507"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-420-ex-pro-argb-aio?variant=50443073159507"
     }
    ],
    "price": 104.77,
@@ -71607,15 +71540,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 Ultra EX ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 104.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315"
     }
    ],
    "price": 104.9,
@@ -72343,15 +72276,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID 360 EX Pro ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-360-ex-pro-argb-aio?variant=50443073093971",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-360-ex-pro-argb-aio?variant=50443073093971",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 107.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-360-ex-pro-argb-aio?variant=50443073093971"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-360-ex-pro-argb-aio?variant=50443073093971"
     }
    ],
    "price": 107.77,
@@ -73756,7 +73689,7 @@
    "name": "Thermaltake LCGS TH280 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one-kopie?variant=49067849777491",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -73793,7 +73726,7 @@
    "name": "Thermaltake LCGS TH280 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th280-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068277793107",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -73829,15 +73762,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 V2 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-v2-cpu-aio-liquid-cooler?variant=49772058247507",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-v2-cpu-aio-liquid-cooler?variant=49772058247507",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 109.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-v2-cpu-aio-liquid-cooler?variant=49772058247507"
+     "url": "https://lcgs.thermaltake.de/en/products/th420-argb-v2-cpu-aio-liquid-cooler?variant=49772058247507"
     }
    ],
    "price": 109.9,
@@ -73866,15 +73799,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 V2 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772160188755",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772160188755",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 109.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772160188755"
+     "url": "https://lcgs.thermaltake.de/en/products/th420-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772160188755"
     }
    ],
    "price": 109.9,
@@ -76097,15 +76030,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 Ultra EX ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 114.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811"
+     "url": "https://lcgs.thermaltake.de/en/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811"
     }
    ],
    "price": 114.9,
@@ -76134,15 +76067,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 Ultra EX ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-ultra-ex-argb-snow-aio?variant=50443070177619",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th280-v2-ultra-ex-argb-snow-aio?variant=50443070177619",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 114.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-ultra-ex-argb-snow-aio?variant=50443070177619"
+     "url": "https://lcgs.thermaltake.de/en/products/th280-v2-ultra-ex-argb-snow-aio?variant=50443070177619"
     }
    ],
    "price": 114.9,
@@ -79339,7 +79272,7 @@
    "name": "Jonsbo TK-5 PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - schwarz",
    "source": "crawler",
    "url": "https://www.caseking.de/jonsbo-tk-5-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GEJB-173.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -79403,6 +79336,10 @@
     {
      "d": "2026-11-26",
      "p": 119.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 119.9
     }
    ],
    "count": 1,
@@ -79416,7 +79353,7 @@
    "name": "Jonsbo TK-5 PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/jonsbo-tk-5-pc-gehaeuse-midi-tower-atx-tempered-glass-weiss/GEJB-174.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -79479,6 +79416,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 119.9
     }
    ],
@@ -80068,15 +80009,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB Hydrangea Blue AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 119.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419"
     }
    ],
    "price": 119.9,
@@ -83175,7 +83116,7 @@
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -83212,7 +83153,7 @@
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068207669587",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -83248,15 +83189,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 Ultra EX ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th360-v2-ultra-ex-argb-snow-aio?variant=50443070931283",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-ex-argb-snow-aio?variant=50443070931283",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 124.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th360-v2-ultra-ex-argb-snow-aio?variant=50443070931283"
+     "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-ex-argb-snow-aio?variant=50443070931283"
     }
    ],
    "price": 124.9,
@@ -83285,15 +83226,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID Ultra 280 AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 125.49,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811"
     }
    ],
    "price": 125.49,
@@ -83322,15 +83263,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS Retro 240 Ultra ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 125.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507"
+     "url": "https://lcgs.thermaltake.de/it/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507"
     }
    ],
    "price": 125.77,
@@ -83914,15 +83855,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH360 V3 Ultra ARGB AIO Wasserkühlung - LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 127.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051"
     }
    ],
    "price": 127.77,
@@ -85218,7 +85159,7 @@
    "name": "Lian Li SP Series Platinum 80 PLUS Platinum Netzteil, SFX, vollmodular, PCIe 5.1, ATX 3.1 - 850 Watt, weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/lian-li-sp-series-platinum-80-plus-platinum-power-supply-sfx-fully-modular-pcie-5.1-atx-3.1-850-watts-white/NELI-040.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -85289,6 +85230,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 129.9
     }
    ],
@@ -86272,7 +86217,7 @@
    "name": "Thermaltake LCGS TOUGHRAM DDR4 3600MHz CL18 16GB(2x8GB) Snow White RAM",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/en/products/toughram-ddr4-3600mhz-cl18-16gb2x8gb-arbeitsspeicher-snow-white?variant=52740755358035",
-   "stand": "2026-11-28T15:52",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -86370,7 +86315,7 @@
    "name": "Thermaltake LCGS TH420 V2 Ultra ARGB Snow White AIO Refroidissement liquide",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th420-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068400148819",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -87698,15 +87643,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS Retro 360 Ultra ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 134.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963"
+     "url": "https://lcgs.thermaltake.de/it/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963"
     }
    ],
    "price": 134.77,
@@ -88225,15 +88170,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Lian Li HYDROSHIFT II LCD-C 360CL ARGB AiO Water Cooling – Black",
    "source": "crawler",
-   "url": "https://www.caseking.de/lian-li-hydroshift-ii-lcd-c-360cl-argb-aio-wasserkuehlung-schwarz/WASE-940.html",
-   "stand": "2026-11-28T15:52",
+   "url": "https://www.caseking.de/en/lian-li-hydroshift-ii-lcd-c-360cl-argb-aio-water-cooling-black/WASE-940.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 134.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/lian-li-hydroshift-ii-lcd-c-360cl-argb-aio-wasserkuehlung-schwarz/WASE-940.html"
+     "url": "https://www.caseking.de/en/lian-li-hydroshift-ii-lcd-c-360cl-argb-aio-water-cooling-black/WASE-940.html"
     }
    ],
    "price": 134.9,
@@ -88299,7 +88244,7 @@
    "name": "Lian Li HYDROSHIFT II LCD-C 360CL ARGB AiO Wasserkühlung - weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/lian-li-hydroshift-ii-lcd-c-360cl-argb-aio-water-cooling-white/WASE-941.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -88350,6 +88295,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 134.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 134.9
     }
    ],
@@ -88421,7 +88370,7 @@
    "name": "Thermaltake LCGS TH420 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/th420-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49068015550803",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -88457,15 +88406,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 V2 Ultra EX ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-v2-ultra-ex-argb-snow-aio?variant=50443070996819",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-v2-ultra-ex-argb-snow-aio?variant=50443070996819",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 134.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-v2-ultra-ex-argb-snow-aio?variant=50443070996819"
+     "url": "https://lcgs.thermaltake.de/en/products/th420-v2-ultra-ex-argb-snow-aio?variant=50443070996819"
     }
    ],
    "price": 134.9,
@@ -88677,83 +88626,6 @@
    ],
    "count": 1,
    "tags": "mainboards am5 b850 gigabyte b850m d3hp mainboard amd b850 sockel am5 micro atx ddr5",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-asus-zenscreen-mb166c-15-6-full-hd-ips-monitor-usb-c-schwarz",
-   "cat": "Monitore",
-   "sub": "15,6\"",
-   "name": "ASUS ZenScreen MB166C 15,6\" Full HD IPS Monitor USB-C Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/asus-zenscreen-mb166c-15-6-full-hd-ips-monitor-usb-c-schwarz-7583912/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 135.11,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/asus-zenscreen-mb166c-15-6-full-hd-ips-monitor-usb-c-schwarz-7583912/"
-    }
-   ],
-   "price": 135.11,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 119.55
-    },
-    {
-     "d": "2026-10-31",
-     "p": 119.55
-    },
-    {
-     "d": "2026-11-01",
-     "p": 119.55
-    },
-    {
-     "d": "2026-11-02",
-     "p": 119.55
-    },
-    {
-     "d": "2026-11-04",
-     "p": 119.55
-    },
-    {
-     "d": "2026-11-07",
-     "p": 119.55
-    },
-    {
-     "d": "2026-11-09",
-     "p": 119.55
-    },
-    {
-     "d": "2026-11-11",
-     "p": 122.27
-    },
-    {
-     "d": "2026-11-14",
-     "p": 135.11
-    },
-    {
-     "d": "2026-11-16",
-     "p": 135.11
-    },
-    {
-     "d": "2026-11-19",
-     "p": 135.11
-    },
-    {
-     "d": "2026-11-22",
-     "p": 135.11
-    },
-    {
-     "d": "2026-11-25",
-     "p": 135.11
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 15,6\" asus zenscreen mb166c full ips monitor usb schwarz",
    "firstSeen": "2026-10-30"
   },
   {
@@ -93635,7 +93507,7 @@
    "name": "Patriot Signature Line DDR4-3200 RAM, CL22 - 16 GB Single Kit, black",
    "source": "crawler",
    "url": "https://www.caseking.de/en/patriot-signature-line-ddr4-3200-ram-cl22-16-gb-single-kit-black/MEPM-096.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -93702,6 +93574,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 144.9
     }
    ],
@@ -96120,7 +95996,7 @@
    "name": "PHANTEKS Glacier One 420D30 X2 DRGB AiO Water Cooling - 420mm, Black",
    "source": "crawler",
    "url": "https://www.caseking.de/en/phanteks-glacier-one-420d30-x2-drgb-aio-water-cooling-420mm-black/WASE-949.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -96172,6 +96048,10 @@
     {
      "d": "2026-11-26",
      "p": 149.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 149.9
     }
    ],
    "count": 1,
@@ -96185,7 +96065,7 @@
    "name": "PHANTEKS Glacier One 420D30 X2 DRGB AiO Wasserkühlung - 420mm, weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/phanteks-glacier-one-420d30-x2-drgb-aio-water-cooling-420mm-white/WASE-950.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -96236,6 +96116,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 149.9
     }
    ],
@@ -96396,83 +96280,6 @@
    "count": 1,
    "tags": "mainboards intel lga1851 b860 asus prime b860m mainboard sockel lga 1851 intel b860 micro atx ddr5",
    "firstSeen": "2026-11-11"
-  },
-  {
-   "id": "c-asus-va27ehf-27-ips-100-hz-full-hd-monitor-schwarz",
-   "cat": "Monitore",
-   "sub": "27\"",
-   "name": "ASUS VA27EHF 27\" IPS 100 Hz Full HD Monitor Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/asus-va27ehf-27-ips-100-hz-full-hd-monitor-schwarz-8913120/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 150.14,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/asus-va27ehf-27-ips-100-hz-full-hd-monitor-schwarz-8913120/"
-    }
-   ],
-   "price": 150.14,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 150.14
-    },
-    {
-     "d": "2026-10-31",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-01",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-02",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-04",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-07",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-09",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-11",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-14",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-16",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-19",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-22",
-     "p": 150.14
-    },
-    {
-     "d": "2026-11-25",
-     "p": 150.14
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 27\" asus va27ehf ips 100 full monitor schwarz",
-   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-team-group-mp33-pro-nvme-ssd-pcie-3-0-m-2-typ-2280-1-tb",
@@ -97749,83 +97556,6 @@
    ],
    "count": 1,
    "tags": "mainboards am5 b850 asrock b850m steel legend wifi mainboard sockel am5 amd b850 micro atx ddr5",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-acer-vero-b247w-e5bmiprzx-b7-series-led-monitor-61-cm-24-ene",
-   "cat": "Monitore",
-   "sub": "24\"",
-   "name": "Acer Vero B247W E5bmiprzx - B7 Series - LED-Monitor - 61 cm (24\") [Energieklasse C] (UM.QB7EE.501)",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/acer-vero-b247w-e5bmiprzx-b7-series-led-monitor-61-cm-24-energieklasse-c-um-qb7ee-501-100508671/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 154.57,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/acer-vero-b247w-e5bmiprzx-b7-series-led-monitor-61-cm-24-energieklasse-c-um-qb7ee-501-100508671/"
-    }
-   ],
-   "price": 154.57,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 157.39
-    },
-    {
-     "d": "2026-10-31",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-01",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-02",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-04",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-07",
-     "p": 157.98
-    },
-    {
-     "d": "2026-11-09",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-11",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-14",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-16",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-19",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-22",
-     "p": 157.39
-    },
-    {
-     "d": "2026-11-25",
-     "p": 154.57
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 24\" acer vero b247w e5bmiprzx series led monitor energieklasse qb7ee 501",
    "firstSeen": "2026-10-30"
   },
   {
@@ -102320,83 +102050,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-philips-s-line-275s9jml-27-2560-x-1440-va-led-monitor-textur",
-   "cat": "Monitore",
-   "sub": "27\"",
-   "name": "Philips S-line 275S9JML 27\" 2560 x 1440 VA LED-Monitor Textured Black",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/philips-s-line-275s9jml-27-2560-x-1440-va-led-monitor-textured-black-8484227/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 164.8,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/philips-s-line-275s9jml-27-2560-x-1440-va-led-monitor-textured-black-8484227/"
-    }
-   ],
-   "price": 164.8,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 164.8
-    },
-    {
-     "d": "2026-10-31",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-01",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-02",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-04",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-07",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-09",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-11",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-14",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-16",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-19",
-     "p": 164.8
-    },
-    {
-     "d": "2026-11-22",
-     "p": 164.42
-    },
-    {
-     "d": "2026-11-25",
-     "p": 164.8
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 27\" philips line 275s9jml 2560 1440 led monitor textured black",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-be-quiet-dark-power-14-80-plus-titanium-netzteil-atx-3-1-pci-l0hoy",
    "cat": "Netzteile",
    "sub": "850 W",
@@ -103634,7 +103287,7 @@
    "name": "MSI B860M Gaming Plus WiFi Mainboard, Sockel LGA 1851, Intel B860, mATX, DDR5",
    "source": "crawler",
    "url": "https://www.caseking.de/en/msi-b860m-gaming-plus-wifi-motherboard-socket-lga-1851-intel-b860-matx-ddr5/MBMC-586.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -103701,6 +103354,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 166.43
+    },
+    {
+     "d": "2026-11-28",
      "p": 166.43
     }
    ],
@@ -105688,7 +105345,7 @@
    "name": "Jonsbo T7 PC-Gehäuse, Midi-Tower, mATX, Tempered Glass - schwarz",
    "source": "crawler",
    "url": "https://www.caseking.de/jonsbo-t7-pc-gehaeuse-midi-tower-matx-tempered-glass-schwarz/GEJB-175.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -105752,6 +105409,10 @@
     {
      "d": "2026-11-26",
      "p": 169.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 169.9
     }
    ],
    "count": 1,
@@ -105765,7 +105426,7 @@
    "name": "Jonsbo T7 PC-Gehäuse, Midi-Tower, mATX, Tempered Glass - silber",
    "source": "crawler",
    "url": "https://www.caseking.de/jonsbo-t7-pc-gehaeuse-midi-tower-matx-tempered-glass-silber/GEJB-176.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -105828,6 +105489,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 169.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 169.9
     }
    ],
@@ -106070,7 +105735,7 @@
    "name": "UGREEN EU Boîtier SSD M.2 NVMe UGREEN 80Gbps avec Thunderbolt 5/4 et USB 4",
    "source": "crawler",
    "url": "https://eu.ugreen.com/pt/products/caixa-para-ssd-m-2-nvme-80-gbps-thunderbolt-5-e-usb-4?variant=54326032728412",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "UGREEN EU",
@@ -107353,7 +107018,7 @@
    "name": "Alphacool Eisbaer Aurora 360 CPU - Digital RGB V1.1, Wasserkühlung",
    "source": "crawler",
    "url": "https://www.alternate.de/Alphacool/Eisbaer-Aurora-360-CPU-Digital-RGB-V1-1-Wasserk%C3%BChlung/html/product/100144330",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -107453,6 +107118,10 @@
     {
      "d": "2026-11-26",
      "p": 174.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 174.9
     }
    ],
    "count": 1,
@@ -107466,7 +107135,7 @@
    "name": "Lian Li HYDROSHIFT II LCD-C 360TL ARGB AiO Wasserkühlung - weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/lian-li-hydroshift-ii-lcd-c-360tl-argb-aio-water-cooling-white/WASE-943.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -107517,6 +107186,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 174.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 174.9
     }
    ],
@@ -109792,15 +109465,15 @@
    "sub": "AM5 B850",
    "name": "MSI B850 Gaming Plus WiFi Mainboard, Sockel AM5, AMD B850, ATX, DDR5",
    "source": "crawler",
-   "url": "https://www.caseking.de/en/msi-b850-gaming-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5/MBMC-594.html",
-   "stand": "2026-11-27T20:03",
+   "url": "https://www.caseking.de/msi-b850-gaming-plus-wifi-mainboard-sockel-am5-amd-b850-atx-ddr5/MBMC-594.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 180.1,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/en/msi-b850-gaming-plus-wifi-motherboard-socket-am5-amd-b850-atx-ddr5/MBMC-594.html"
+     "url": "https://www.caseking.de/msi-b850-gaming-plus-wifi-mainboard-sockel-am5-amd-b850-atx-ddr5/MBMC-594.html"
     }
    ],
    "price": 180.1,
@@ -109888,6 +109561,10 @@
     },
     {
      "d": "2026-11-27",
+     "p": 180.1
+    },
+    {
+     "d": "2026-11-28",
      "p": 180.1
     }
    ],
@@ -110105,7 +109782,7 @@
    "name": "MSI PRO B860-P WiFi Mainboard, Sockel LGA 1851, Intel B860, ATX, DDR5",
    "source": "crawler",
    "url": "https://www.caseking.de/en/msi-pro-b860-p-wifi-motherboard-socket-lga-1851-intel-b860-atx-ddr5/MBMC-584.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -110172,6 +109849,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 180.63
+    },
+    {
+     "d": "2026-11-28",
      "p": 180.63
     }
    ],
@@ -110369,7 +110050,7 @@
    "name": "Alphacool Eisbaer LT360 Aurora HPE CPU AIO 360mm, Wasserkühlung",
    "source": "crawler",
    "url": "https://www.alternate.de/Alphacool/Eisbaer-LT360-Aurora-HPE-CPU-AIO-360mm-Wasserk%C3%BChlung/html/product/1838983",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -110468,6 +110149,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 181.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 181.9
     }
    ],
@@ -110779,6 +110464,87 @@
    "count": 1,
    "tags": "mainboards intel lga1700 b760 msi mag b760 gaming plus wifi ddr4 mainboard atx lga 1700 gold",
    "firstSeen": "2026-11-16"
+  },
+  {
+   "id": "c-msi-b850m-gaming-plus-wifi6e-mainboard-amd-b850-am5-micro-at",
+   "cat": "Mainboards",
+   "sub": "AM5 B850",
+   "name": "MSI B850M Gaming Plus Wifi6E Mainboard AMD B850 AM5 Micro ATX DDR5 Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/msi-b850m-gaming-plus-wifi6e-mainboard-amd-b850-am5-micro-atx-ddr5-schwarz-100593849/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 183.52,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/msi-b850m-gaming-plus-wifi6e-mainboard-amd-b850-am5-micro-atx-ddr5-schwarz-100593849/"
+    }
+   ],
+   "price": 183.52,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 163.01
+    },
+    {
+     "d": "2026-10-31",
+     "p": 163.01
+    },
+    {
+     "d": "2026-11-01",
+     "p": 163.01
+    },
+    {
+     "d": "2026-11-02",
+     "p": 163.01
+    },
+    {
+     "d": "2026-11-04",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-06",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-09",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-11",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-14",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-16",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-19",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-22",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-25",
+     "p": 177.02
+    },
+    {
+     "d": "2026-11-28",
+     "p": 183.52
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards am5 b850 msi b850m gaming plus wifi6e mainboard amd b850 am5 micro atx ddr5 schwarz",
+   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-lg-27ba45u-b-27-ips-3840x2160-monitor-schwarz",
@@ -111310,7 +111076,7 @@
    "name": "Lian Li SP Series Platinum 80 PLUS Platinum Netzteil, SFX, vollmodular, PCIe 5.1, ATX 3.1 - 1.000 Watt, weiß",
    "source": "crawler",
    "url": "https://www.caseking.de/en/lian-li-sp-series-platinum-80-plus-platinum-power-supply-sfx-fully-modular-pcie-5.1-atx-3.1-1-000-watt-white/NELI-042.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -111381,6 +111147,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 184.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 184.9
     }
    ],
@@ -114142,7 +113912,7 @@
    "name": "ASRock Z890 Pro-A WiFi, Intel Z890 Mainboard, Sockel LGA 1851, Intel Z890, ATX, DDR5",
    "source": "crawler",
    "url": "https://www.caseking.de/en/asrock-z890-pro-a-wifi-intel-z890-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAR-501.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -114209,6 +113979,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 193.15
+    },
+    {
+     "d": "2026-11-28",
      "p": 193.15
     }
    ],
@@ -115441,6 +115215,123 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-alphacool-eisbaer-aurora-hpe-edition-360-cpu-aio-360mm-wasse",
+   "cat": "Kühlung",
+   "sub": "AiO-Wasserkühlung",
+   "name": "Alphacool Eisbaer Aurora HPE Edition 360 CPU AIO 360mm, Wasserkühlung",
+   "source": "crawler",
+   "url": "https://www.alternate.de/Alphacool/Eisbaer-Aurora-HPE-Edition-360-CPU-AIO-360mm-Wasserk%C3%BChlung/html/product/1838984",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "ALTERNATE",
+     "price": 196.9,
+     "ship": 7.99,
+     "avail": "Auf Lager",
+     "url": "https://www.alternate.de/Alphacool/Eisbaer-Aurora-HPE-Edition-360-CPU-AIO-360mm-Wasserk%C3%BChlung/html/product/1838984"
+    }
+   ],
+   "price": 196.9,
+   "shop": "ALTERNATE",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 197.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 197.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 197.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 196.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 197.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 197.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 196.9
+    }
+   ],
+   "count": 1,
+   "tags": "kuhlung aio-wasserkuhlung alphacool eisbaer aurora hpe edition 360 cpu aio 360mm wasserkuhlung",
+   "firstSeen": "2026-10-30"
+  },
+  {
    "id": "c-asrock-z790-livemixer-intel-z790-mainboard-sockel-1700-ddr5",
    "cat": "Mainboards",
    "sub": "Intel LGA1700 Z790",
@@ -115704,119 +115595,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-alphacool-eisbaer-aurora-hpe-edition-360-cpu-aio-360mm-wasse",
-   "cat": "Kühlung",
-   "sub": "AiO-Wasserkühlung",
-   "name": "Alphacool Eisbaer Aurora HPE Edition 360 CPU AIO 360mm, Wasserkühlung",
-   "source": "crawler",
-   "url": "https://www.alternate.de/Alphacool/Eisbaer-Aurora-HPE-Edition-360-CPU-AIO-360mm-Wasserk%C3%BChlung/html/product/1838984",
-   "stand": "2026-11-26T21:59",
-   "offers": [
-    {
-     "shop": "ALTERNATE",
-     "price": 197.9,
-     "ship": 7.99,
-     "avail": "Auf Lager",
-     "url": "https://www.alternate.de/Alphacool/Eisbaer-Aurora-HPE-Edition-360-CPU-AIO-360mm-Wasserk%C3%BChlung/html/product/1838984"
-    }
-   ],
-   "price": 197.9,
-   "shop": "ALTERNATE",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 197.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 197.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 197.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 196.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 197.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 197.9
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung aio-wasserkuhlung alphacool eisbaer aurora hpe edition 360 cpu aio 360mm wasserkuhlung",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-kingston-fury-beast-ddr4-16-gb-ram-3200-mhz-dimm-cl16-schwar",
    "cat": "Arbeitsspeicher",
    "sub": "DDR4 16 GB",
@@ -115949,7 +115727,7 @@
    "name": "Thermaltake Toughpower SFX Platinum 850W, PC-Netzteil",
    "source": "crawler",
    "url": "https://www.alternate.de/Thermaltake/Toughpower-SFX-Platinum-850W-PC-Netzteil/html/product/100050160",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -115996,6 +115774,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 198.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 198.9
     }
    ],
@@ -116678,7 +116460,7 @@
    "name": "Jonsbo TF3-360SCW AiO Watercooler, ARGB, 3.5” + 3x 3.38” LCD - 360mm, white",
    "source": "crawler",
    "url": "https://www.caseking.de/en/jonsbo-tf3-360scw-aio-watercooler-argb-3.5-3x-3.38-lcd-360mm-white/WASE-958.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -116729,6 +116511,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 199.9
     }
    ],
@@ -117051,15 +116837,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID Ultra 280 RGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 199.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347"
     }
    ],
    "price": 199.9,
@@ -119974,7 +119760,7 @@
    "name": "Corsair iCUE XC7 RGB ELITE LCD CPU-Wasserkühler, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Corsair/iCUE-XC7-RGB-ELITE-LCD-CPU-Wasserk%C3%BChler-CPU-K%C3%BChler/html/product/100012834",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -120070,6 +119856,10 @@
     {
      "d": "2026-11-26",
      "p": 209.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 209.9
     }
    ],
    "count": 1,
@@ -120083,7 +119873,7 @@
    "name": "Corsair iCUE XC7 RGB ELITE LCD WHITE, CPU-Kühler",
    "source": "crawler",
    "url": "https://www.alternate.de/Corsair/iCUE-XC7-RGB-ELITE-LCD-WHITE-CPU-K%C3%BChler/html/product/100012835",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -120178,6 +119968,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 209.9
     }
    ],
@@ -123062,160 +122856,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-hp-e24mv-g4-conferencing-monitor-23-8-full-hd-ips-schwarz",
-   "cat": "Monitore",
-   "sub": "23,8\"",
-   "name": "HP E24mv G4 Conferencing Monitor 23.8\" Full HD IPS Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/hp-e24mv-g4-conferencing-monitor-23-8-full-hd-ips-schwarz-7272401/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 222.6,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/hp-e24mv-g4-conferencing-monitor-23-8-full-hd-ips-schwarz-7272401/"
-    }
-   ],
-   "price": 222.6,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 232.82
-    },
-    {
-     "d": "2026-10-31",
-     "p": 232.82
-    },
-    {
-     "d": "2026-11-01",
-     "p": 232.82
-    },
-    {
-     "d": "2026-11-02",
-     "p": 232.82
-    },
-    {
-     "d": "2026-11-04",
-     "p": 230.05
-    },
-    {
-     "d": "2026-11-07",
-     "p": 230.05
-    },
-    {
-     "d": "2026-11-09",
-     "p": 230.05
-    },
-    {
-     "d": "2026-11-11",
-     "p": 222.6
-    },
-    {
-     "d": "2026-11-14",
-     "p": 222.6
-    },
-    {
-     "d": "2026-11-16",
-     "p": 222.6
-    },
-    {
-     "d": "2026-11-19",
-     "p": 222.6
-    },
-    {
-     "d": "2026-11-22",
-     "p": 222.6
-    },
-    {
-     "d": "2026-11-25",
-     "p": 222.6
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 23,8\" e24mv conferencing monitor full ips schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-asus-tuf-gaming-vg328qa1a-32-full-hd-170-hz-gaming-monitor-s",
-   "cat": "Monitore",
-   "sub": "32\"",
-   "name": "ASUS TUF Gaming VG328QA1A 32\" Full HD 170 Hz Gaming Monitor Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/asus-tuf-gaming-vg328qa1a-32-full-hd-170-hz-gaming-monitor-schwarz-8913121/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 222.77,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/asus-tuf-gaming-vg328qa1a-32-full-hd-170-hz-gaming-monitor-schwarz-8913121/"
-    }
-   ],
-   "price": 222.77,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 192.04
-    },
-    {
-     "d": "2026-10-31",
-     "p": 192.04
-    },
-    {
-     "d": "2026-11-01",
-     "p": 192.04
-    },
-    {
-     "d": "2026-11-02",
-     "p": 192.04
-    },
-    {
-     "d": "2026-11-04",
-     "p": 192.04
-    },
-    {
-     "d": "2026-11-07",
-     "p": 203.19
-    },
-    {
-     "d": "2026-11-09",
-     "p": 202.56
-    },
-    {
-     "d": "2026-11-11",
-     "p": 222.77
-    },
-    {
-     "d": "2026-11-14",
-     "p": 222.77
-    },
-    {
-     "d": "2026-11-16",
-     "p": 181.81
-    },
-    {
-     "d": "2026-11-19",
-     "p": 222.77
-    },
-    {
-     "d": "2026-11-22",
-     "p": 222.77
-    },
-    {
-     "d": "2026-11-25",
-     "p": 222.77
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 32\" asus tuf gaming vg328qa1a full 170 monitor schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-asus-tuf-gaming-b850-e-wifi-mainboard-atx-sockel-am5-ddr5-sc",
    "cat": "Mainboards",
    "sub": "AM5 B850",
@@ -123266,15 +122906,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "MAGFloe 360 Ultra AIO Wasserkühlung - LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 224.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915"
+     "url": "https://lcgs.thermaltake.de/en/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915"
     }
    ],
    "price": 224.77,
@@ -124782,83 +124422,6 @@
    "firstSeen": "2026-10-29"
   },
   {
-   "id": "c-viewsonic-vx-series-vx3276-2k-mhd-2-32-led-monitor-wqhd-2560",
-   "cat": "Monitore",
-   "sub": "32\"",
-   "name": "ViewSonic VX Series VX3276-2K-MHD-2 32\" LED-Monitor WQHD (2560 x 1440) IPS HDMI DisplayPort Silber",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/viewsonic-vx-series-vx3276-2k-mhd-2-32-led-monitor-wqhd-2560-x-1440-ips-hdmi-displayport-silber-6989426/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 230.17,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/viewsonic-vx-series-vx3276-2k-mhd-2-32-led-monitor-wqhd-2560-x-1440-ips-hdmi-displayport-silber-6989426/"
-    }
-   ],
-   "price": 230.17,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 230.17
-    },
-    {
-     "d": "2026-10-31",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-01",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-02",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-04",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-07",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-09",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-11",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-14",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-16",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-19",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-22",
-     "p": 230.17
-    },
-    {
-     "d": "2026-11-25",
-     "p": 230.17
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 32\" viewsonic series vx3276 mhd led monitor wqhd 2560 1440 ips hdmi displayport silber",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-fsp-hydro-ptm-pro-atx3-1-12v-2x6-1350w-pc-netzteil",
    "cat": "Netzteile",
    "sub": "1000 W+",
@@ -126025,7 +125588,7 @@
    "name": "Alphacool Eisbaer Pro HPE Aurora 360 CPU AIO 360mm, Wasserkühlung",
    "source": "crawler",
    "url": "https://www.alternate.de/Alphacool/Eisbaer-Pro-HPE-Aurora-360-CPU-AIO-360mm-Wasserk%C3%BChlung/html/product/1888838",
-   "stand": "2026-11-26T21:59",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -126108,6 +125671,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 236.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 236.9
     }
    ],
@@ -126390,7 +125957,7 @@
    "name": "SanDisk WD_BLACK SN8100 SSD 1TB M.2 2280 PCIe Gen5 NVMe Internes Solid-State-Module",
    "source": "crawler",
    "url": "https://www.notebooksbilliger.de/wd_black+sn8100+ssd+1tb+m2+2280+pcie+gen5+nvme+892674",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Notebooksbilliger",
@@ -127884,6 +127451,47 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-xpg-caster-ddr5-16-gb-ram-6000-mt-s-cl30-wolframgrau",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 16 GB",
+   "name": "XPG CASTER DDR5 16 GB RAM 6000 MT/s CL30 Wolframgrau",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/xpg-caster-ddr5-16-gb-ram-6000-mt-s-cl30-wolframgrau-100678844/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 243.76,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/xpg-caster-ddr5-16-gb-ram-6000-mt-s-cl30-wolframgrau-100678844/"
+    }
+   ],
+   "price": 243.76,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 243.76
+    },
+    {
+     "d": "2026-11-22",
+     "p": 243.76
+    },
+    {
+     "d": "2026-11-25",
+     "p": 243.76
+    },
+    {
+     "d": "2026-11-28",
+     "p": 243.76
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 16 gb xpg caster ddr5 ram 6000 cl30 wolframgrau",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-gigabyte-x870e-a-elite-wifi7-mainboard-sockel-am5-amd-x870e-",
    "cat": "Mainboards",
    "sub": "AM5 X870",
@@ -128560,6 +128168,47 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-kingston-fury-beast-rgb-8-gb-ram-ddr5-6000-mt-s-cl36-schwarz",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5",
+   "name": "Kingston FURY Beast RGB 8 GB RAM DDR5 6000 MT/s CL36 Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-8-gb-ram-ddr5-6000-mt-s-cl36-schwarz-8141445/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 246.03,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-8-gb-ram-ddr5-6000-mt-s-cl36-schwarz-8141445/"
+    }
+   ],
+   "price": 246.03,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 249.39
+    },
+    {
+     "d": "2026-11-22",
+     "p": 248.64
+    },
+    {
+     "d": "2026-11-25",
+     "p": 250.53
+    },
+    {
+     "d": "2026-11-28",
+     "p": 246.03
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 kingston fury beast rgb ram 6000 cl36 schwarz",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-lenovo-thinkvision-t24v-30-60-5-cm-23-8-led-monitor-1920-x-1",
    "cat": "Monitore",
    "sub": "23,8\"",
@@ -128638,6 +128287,87 @@
    ],
    "count": 1,
    "tags": "monitore 23,8\" lenovo thinkvision t24v led monitor 1920 1080 pixel full schwarz energieklasse 63d8mat3eu",
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-philips-e-line-346e2cuae-34-curved-wqhd-va-monitor-usb-c-100",
+   "cat": "Monitore",
+   "sub": "34\"",
+   "name": "Philips E-line 346E2CUAE 34\" Curved WQHD VA-Monitor USB-C 100 Hz Textured Black",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/philips-e-line-346e2cuae-34-curved-wqhd-va-monitor-usb-c-100-hz-textured-black-6905579/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 246.29,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/philips-e-line-346e2cuae-34-curved-wqhd-va-monitor-usb-c-100-hz-textured-black-6905579/"
+    }
+   ],
+   "price": 246.29,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 260.44
+    },
+    {
+     "d": "2026-10-31",
+     "p": 260.44
+    },
+    {
+     "d": "2026-11-01",
+     "p": 260.44
+    },
+    {
+     "d": "2026-11-02",
+     "p": 260.44
+    },
+    {
+     "d": "2026-11-03",
+     "p": 271.07
+    },
+    {
+     "d": "2026-11-06",
+     "p": 263.53
+    },
+    {
+     "d": "2026-11-08",
+     "p": 263.53
+    },
+    {
+     "d": "2026-11-11",
+     "p": 261.41
+    },
+    {
+     "d": "2026-11-13",
+     "p": 261.41
+    },
+    {
+     "d": "2026-11-16",
+     "p": 261.41
+    },
+    {
+     "d": "2026-11-19",
+     "p": 260.74
+    },
+    {
+     "d": "2026-11-22",
+     "p": 260.74
+    },
+    {
+     "d": "2026-11-25",
+     "p": 260.74
+    },
+    {
+     "d": "2026-11-28",
+     "p": 246.29
+    }
+   ],
+   "count": 1,
+   "tags": "monitore 34\" philips line 346e2cuae curved wqhd monitor usb 100 textured black",
    "firstSeen": "2026-10-30"
   },
   {
@@ -128776,15 +128506,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "MINECUBE 360 Ultra ARGB AIO Wasserkühlung - Quad-LCD-Cube-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 247.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219"
+     "url": "https://lcgs.thermaltake.de/en/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219"
     }
    ],
    "price": 247.77,
@@ -129122,7 +128852,7 @@
    "name": "Jonsplus BO400CG PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - gunmetal grey",
    "source": "crawler",
    "url": "https://www.caseking.de/jonsplus-bo400cg-pc-gehaeuse-midi-tower-atx-tempered-glass-gunmetal-grey/GEJB-182.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -129185,6 +128915,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 249.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 249.9
     }
    ],
@@ -129320,15 +129054,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID Ultra 420 RGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 249.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115"
+     "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115"
     }
    ],
    "price": 249.9,
@@ -129691,15 +129425,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "MAGFloe 420 Ultra AIO Wasserkühlung - LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 251.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043"
+     "url": "https://lcgs.thermaltake.de/en/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043"
     }
    ],
    "price": 251.77,
@@ -129721,83 +129455,6 @@
    "count": 1,
    "tags": "kuhlung aio-wasserkuhlung magfloe 420 ultra aio wasserkuhlung lcd display black",
    "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "c-aoc-gaming-c32g2ze-bk-curved-gaming-monitor-31-5-full-hd-240",
-   "cat": "Monitore",
-   "sub": "31,5\"",
-   "name": "AOC Gaming C32G2ZE/BK Curved Gaming-Monitor 31,5\" Full HD 240 Hz 1 ms VA Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/aoc-gaming-c32g2ze-bk-curved-gaming-monitor-31-5-full-hd-240-hz-1-ms-va-schwarz-6492650/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 252.33,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/aoc-gaming-c32g2ze-bk-curved-gaming-monitor-31-5-full-hd-240-hz-1-ms-va-schwarz-6492650/"
-    }
-   ],
-   "price": 252.33,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 252.33
-    },
-    {
-     "d": "2026-10-31",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-01",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-02",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-04",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-07",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-09",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-11",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-14",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-16",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-19",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-22",
-     "p": 252.33
-    },
-    {
-     "d": "2026-11-25",
-     "p": 252.33
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 31,5\" aoc gaming c32g2ze curved monitor full 240 schwarz",
-   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-samsung-9100-pro-series-nvme-ssd-pcie-5-0-m-2-typ-2280-mit-k",
@@ -131517,7 +131174,7 @@
    "name": "ASRock Z890I NOVA WiFi Mainboard, Sockel LGA 1851, Intel Z890, Mini-ITX, DDR5",
    "source": "crawler",
    "url": "https://www.caseking.de/en/asrock-z890i-nova-wifi-motherboard-lga-1851-socket-intel-z890-mini-itx-ddr5/MBAR-504.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -131584,6 +131241,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 264.89
+    },
+    {
+     "d": "2026-11-28",
      "p": 264.89
     }
    ],
@@ -131744,83 +131405,6 @@
    "count": 1,
    "tags": "prozessoren intel lga1700 intel core 13600k ghz kerne cache lga 1700",
    "firstSeen": "2026-10-31"
-  },
-  {
-   "id": "c-lc-power-lc-m32-qhd-165-c-v2-31-5-qhd-lcd-monitor-165-hz-sch",
-   "cat": "Monitore",
-   "sub": "31,5\"",
-   "name": "LC-Power LC-M32-QHD-165-C-V2 31,5\" QHD LCD-Monitor 165 Hz Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/lc-power-lc-m32-qhd-165-c-v2-31-5-qhd-lcd-monitor-165-hz-schwarz-9122027/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 265.35,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/lc-power-lc-m32-qhd-165-c-v2-31-5-qhd-lcd-monitor-165-hz-schwarz-9122027/"
-    }
-   ],
-   "price": 265.35,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 265.35
-    },
-    {
-     "d": "2026-10-31",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-01",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-02",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-04",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-07",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-09",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-11",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-14",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-16",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-19",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-22",
-     "p": 265.35
-    },
-    {
-     "d": "2026-11-25",
-     "p": 265.35
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 31,5\" power m32 qhd 165 lcd monitor schwarz",
-   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-gigabyte-x870-a-elite-wifi7-mainboard-sockel-am5-amd-x870-at",
@@ -133294,83 +132878,6 @@
    "firstSeen": "2026-11-28"
   },
   {
-   "id": "c-asus-va27ecpsn-27-full-hd-ips-led-monitor-hdmi-displayport-u",
-   "cat": "Monitore",
-   "sub": "27\"",
-   "name": "ASUS VA27ECPSN 27\" Full HD IPS LED-Monitor HDMI DisplayPort USB-C Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/asus-va27ecpsn-27-full-hd-ips-led-monitor-hdmi-displayport-usb-c-schwarz-8084996/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 273.9,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/asus-va27ecpsn-27-full-hd-ips-led-monitor-hdmi-displayport-usb-c-schwarz-8084996/"
-    }
-   ],
-   "price": 273.9,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 273.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 273.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 273.9
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 27\" asus va27ecpsn full ips led monitor hdmi displayport usb schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-t-force-t-force-vulcan-z-32-gb-ram-ddr4-3600-mt-s-grau",
    "cat": "Arbeitsspeicher",
    "sub": "DDR4 32 GB",
@@ -133655,6 +133162,87 @@
    "firstSeen": "2026-10-29"
   },
   {
+   "id": "c-msi-pro-z890-s-wifi-pz-mainboard-atx-intel-z890-lga-1851-ddr",
+   "cat": "Mainboards",
+   "sub": "Intel LGA1851 Z890",
+   "name": "MSI PRO Z890-S WIFI PZ Mainboard ATX Intel Z890 LGA 1851 DDR5 Wi-Fi 7 Silber, Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/msi-pro-z890-s-wifi-pz-mainboard-atx-intel-z890-lga-1851-ddr5-wi-fi-7-silber-weiss-100554146/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 278.52,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/msi-pro-z890-s-wifi-pz-mainboard-atx-intel-z890-lga-1851-ddr5-wi-fi-7-silber-weiss-100554146/"
+    }
+   ],
+   "price": 278.52,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 275.89
+    },
+    {
+     "d": "2026-10-31",
+     "p": 275.87
+    },
+    {
+     "d": "2026-11-01",
+     "p": 275.76
+    },
+    {
+     "d": "2026-11-02",
+     "p": 275.71
+    },
+    {
+     "d": "2026-11-04",
+     "p": 275.65
+    },
+    {
+     "d": "2026-11-06",
+     "p": 275.49
+    },
+    {
+     "d": "2026-11-09",
+     "p": 275.25
+    },
+    {
+     "d": "2026-11-11",
+     "p": 276.39
+    },
+    {
+     "d": "2026-11-13",
+     "p": 277.45
+    },
+    {
+     "d": "2026-11-16",
+     "p": 277.45
+    },
+    {
+     "d": "2026-11-19",
+     "p": 278.52
+    },
+    {
+     "d": "2026-11-22",
+     "p": 278.52
+    },
+    {
+     "d": "2026-11-25",
+     "p": 278.52
+    },
+    {
+     "d": "2026-11-28",
+     "p": 278.52
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards intel lga1851 z890 msi pro z890 wifi mainboard atx intel lga 1851 ddr5 silber weiss",
+   "firstSeen": "2026-10-30"
+  },
+  {
    "id": "c-philips-3000-series-16b1p3302-tragbarer-monitor-15-6-full-hd",
    "cat": "Monitore",
    "sub": "15,6\"",
@@ -133786,15 +133374,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "MAGCurve 360 Ultra ARGB AIO Wasserkühlung - AMOLED-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/it/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 279.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123"
+     "url": "https://lcgs.thermaltake.de/it/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123"
     }
    ],
    "price": 279.77,
@@ -135677,83 +135265,6 @@
    "firstSeen": "2026-10-31"
   },
   {
-   "id": "c-hp-serie-7-pro-724pn-24-wuxga-ips-monitor-100-hz-schwarz-sil",
-   "cat": "Monitore",
-   "sub": "24\"",
-   "name": "HP Serie 7 Pro 724pn 24\" WUXGA IPS Monitor 100 Hz Schwarz Silber",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/hp-serie-7-pro-724pn-24-wuxga-ips-monitor-100-hz-schwarz-silber-100485123/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 292.93,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/hp-serie-7-pro-724pn-24-wuxga-ips-monitor-100-hz-schwarz-silber-100485123/"
-    }
-   ],
-   "price": 292.93,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 301.89
-    },
-    {
-     "d": "2026-10-31",
-     "p": 301.89
-    },
-    {
-     "d": "2026-11-01",
-     "p": 301.89
-    },
-    {
-     "d": "2026-11-02",
-     "p": 299.95
-    },
-    {
-     "d": "2026-11-04",
-     "p": 299.95
-    },
-    {
-     "d": "2026-11-07",
-     "p": 299.95
-    },
-    {
-     "d": "2026-11-09",
-     "p": 299.95
-    },
-    {
-     "d": "2026-11-11",
-     "p": 299.95
-    },
-    {
-     "d": "2026-11-14",
-     "p": 342.05
-    },
-    {
-     "d": "2026-11-16",
-     "p": 307
-    },
-    {
-     "d": "2026-11-19",
-     "p": 299.95
-    },
-    {
-     "d": "2026-11-22",
-     "p": 330.01
-    },
-    {
-     "d": "2026-11-25",
-     "p": 292.93
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 24\" serie pro 724pn wuxga ips monitor 100 schwarz silber",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-wd-blue-sa510-wds200t3b0b-00c7c0-2-tb-m-2-2280-ssd",
    "cat": "SSDs",
    "sub": "NVMe 2 TB",
@@ -136124,91 +135635,6 @@
    ],
    "count": 1,
    "tags": "ssds sata 1 tb samsung 870 evo zoll ssd sata",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-ki",
-   "cat": "Arbeitsspeicher",
-   "sub": "DDR5 16 GB",
-   "name": "Kingston Fury Beast RGB DDR5-5600 RAM, CL40, XMP - 16 GB Dual-Kit, black",
-   "source": "crawler",
-   "url": "https://www.caseking.de/en/kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-kit-black/MEKI-097-A1.html",
-   "stand": "2026-11-28T06:30",
-   "offers": [
-    {
-     "shop": "caseking.de",
-     "price": 297.41,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://www.caseking.de/en/kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-kit-black/MEKI-097-A1.html"
-    }
-   ],
-   "price": 297.41,
-   "shop": "caseking.de",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 349.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 297.41
-    }
-   ],
-   "count": 1,
-   "tags": "arbeitsspeicher ddr5 16 gb kingston fury beast rgb ddr5 5600 ram cl40 xmp dual kit black",
    "firstSeen": "2026-10-30"
   },
   {
@@ -136682,7 +136108,7 @@
    "name": "MSI MAG B850 Tomahawk Max WiFi Mainboard, Sockel AM5, AMD B850, ATX, DDR5",
    "source": "crawler",
    "url": "https://www.caseking.de/en/msi-mag-b850-tomahawk-max-wifi-motherboard-socket-am5-amd-b850-atx-ddr5/MBMC-593.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -136749,6 +136175,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 299.9
+    },
+    {
+     "d": "2026-11-28",
      "p": 299.9
     }
    ],
@@ -137303,7 +136733,7 @@
    "name": "SanDisk WD_BLACK SN770M SSD 2TB M.2 2230 PCIe Gen4 NVMe B-Ware Internes Solid-State-Module",
    "source": "crawler",
    "url": "https://www.notebooksbilliger.de/wd_black+sn770m+ssd+2tb+m2+2230+pcie+gen4+nvme+b+ware+919699",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Notebooksbilliger",
@@ -140135,6 +139565,47 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-g-skill-flare-x5-ddr5-16-gb-2x8-gb-6000-mt-s-cl30-dimm-schwa",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 16 GB",
+   "name": "G.Skill Flare X5 DDR5 16 GB (2x8 GB) 6000 MT/s CL30 DIMM Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/g-skill-flare-x5-ddr5-16-gb-2x8-gb-6000-mt-s-cl30-dimm-schwarz-100692478/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 327.13,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/g-skill-flare-x5-ddr5-16-gb-2x8-gb-6000-mt-s-cl30-dimm-schwarz-100692478/"
+    }
+   ],
+   "price": 327.13,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 326.14
+    },
+    {
+     "d": "2026-11-22",
+     "p": 325.94
+    },
+    {
+     "d": "2026-11-25",
+     "p": 325.36
+    },
+    {
+     "d": "2026-11-28",
+     "p": 327.13
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 16 gb skill flare ddr5 2x8 6000 cl30 dimm schwarz",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-kingston-fury-beast-rgb-16-gb-ram-ddr5-6400-mhz-dimm-weiss",
    "cat": "Arbeitsspeicher",
    "sub": "DDR5 16 GB",
@@ -141531,6 +141002,91 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-msi-mag-x870e-tomahawk-wifi-mainboard-sockel-am5-amd-x870e-a",
+   "cat": "Mainboards",
+   "sub": "AM5 X870",
+   "name": "MSI MAG X870E Tomahawk WiFi Mainboard, Sockel AM5, AMD X870E, ATX, DDR5",
+   "source": "crawler",
+   "url": "https://www.caseking.de/en/msi-mag-x870e-tomahawk-wifi-motherboard-socket-am5-amd-x870e-atx-ddr5/MBMC-590.html",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "caseking.de",
+     "price": 334.9,
+     "ship": null,
+     "avail": "Vorbestellung",
+     "url": "https://www.caseking.de/en/msi-mag-x870e-tomahawk-wifi-motherboard-socket-am5-amd-x870e-atx-ddr5/MBMC-590.html"
+    }
+   ],
+   "price": 334.9,
+   "shop": "caseking.de",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 324.16
+    },
+    {
+     "d": "2026-10-31",
+     "p": 324.16
+    },
+    {
+     "d": "2026-11-01",
+     "p": 324.16
+    },
+    {
+     "d": "2026-11-03",
+     "p": 324.16
+    },
+    {
+     "d": "2026-11-05",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 334.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 334.9
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards am5 x870 msi mag x870e tomahawk wifi mainboard sockel am5 amd atx ddr5",
+   "firstSeen": "2026-10-30"
+  },
+  {
    "id": "c-asus-rog-loki-sfx-l-1200w-titanium-pc-netzteil",
    "cat": "Netzteile",
    "sub": "SFX",
@@ -142875,90 +142431,13 @@
    "firstSeen": "2026-10-29"
   },
   {
-   "id": "c-asus-zenscreen-mb17ahg-17-3-ips-monitor-1920-x-1080-144-hz-s",
-   "cat": "Monitore",
-   "sub": "17,3\"",
-   "name": "ASUS ZenScreen MB17AHG 17.3\" IPS Monitor 1920 x 1080 144 Hz Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/asus-zenscreen-mb17ahg-17-3-ips-monitor-1920-x-1080-144-hz-schwarz-8913116/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 348.79,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/asus-zenscreen-mb17ahg-17-3-ips-monitor-1920-x-1080-144-hz-schwarz-8913116/"
-    }
-   ],
-   "price": 348.79,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 389.99
-    },
-    {
-     "d": "2026-10-31",
-     "p": 389.99
-    },
-    {
-     "d": "2026-11-01",
-     "p": 389.99
-    },
-    {
-     "d": "2026-11-02",
-     "p": 389.99
-    },
-    {
-     "d": "2026-11-04",
-     "p": 389.99
-    },
-    {
-     "d": "2026-11-07",
-     "p": 389.99
-    },
-    {
-     "d": "2026-11-09",
-     "p": 389.99
-    },
-    {
-     "d": "2026-11-11",
-     "p": 334.95
-    },
-    {
-     "d": "2026-11-14",
-     "p": 334.82
-    },
-    {
-     "d": "2026-11-16",
-     "p": 334.82
-    },
-    {
-     "d": "2026-11-19",
-     "p": 334.82
-    },
-    {
-     "d": "2026-11-22",
-     "p": 334.82
-    },
-    {
-     "d": "2026-11-25",
-     "p": 348.79
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 17,3\" asus zenscreen mb17ahg ips monitor 1920 1080 144 schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-inno3d-geforce-rtx-3050-twin-x2-v2-8192-mb-gddr6",
    "cat": "Grafikkarten",
    "sub": "GeForce RTX 3050",
    "name": "INNO3D GeForce RTX 3050 Twin X2 V2, 8192 MB GDDR6",
    "source": "crawler",
    "url": "https://www.caseking.de/en/inno3d-geforce-rtx-3050-twin-x2-v2-8192-mb-gddr6/GCI3-266.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -143025,6 +142504,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 349
+    },
+    {
+     "d": "2026-11-28",
      "p": 349
     }
    ],
@@ -143155,6 +142638,47 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-kingston-fury-beast-rgb-ddr5-16-gb-5600-mt-s-cl36-dimm-288-p",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 16 GB",
+   "name": "Kingston FURY Beast RGB DDR5 16 GB 5600 MT/s CL36 DIMM 288-Pin Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-ddr5-16-gb-5600-mt-s-cl36-dimm-288-pin-schwarz-8025063/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 349.81,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-ddr5-16-gb-5600-mt-s-cl36-dimm-288-pin-schwarz-8025063/"
+    }
+   ],
+   "price": 349.81,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 343.12
+    },
+    {
+     "d": "2026-11-22",
+     "p": 349.81
+    },
+    {
+     "d": "2026-11-25",
+     "p": 346.16
+    },
+    {
+     "d": "2026-11-28",
+     "p": 349.81
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 16 gb kingston fury beast rgb ddr5 5600 cl36 dimm 288 pin schwarz",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-asus-rog-loki-sfx-l-1200w-80-plus-titanium-netzteil-modular-",
    "cat": "Netzteile",
    "sub": "SFX",
@@ -143242,6 +142766,91 @@
    "count": 1,
    "tags": "netzteile sfx asus rog loki 1200w plus titanium netzteil modular pcie 1200 watt weiss",
    "firstSeen": "2026-10-29"
+  },
+  {
+   "id": "c-kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-ki",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 16 GB",
+   "name": "Kingston Fury Beast RGB DDR5-5600 RAM, CL40, XMP - 16 GB Dual-Kit, black",
+   "source": "crawler",
+   "url": "https://www.caseking.de/en/kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-kit-black/MEKI-097.html",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "caseking.de",
+     "price": 349.9,
+     "ship": null,
+     "avail": "Auf Lager",
+     "url": "https://www.caseking.de/en/kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-kit-black/MEKI-097.html"
+    }
+   ],
+   "price": 349.9,
+   "shop": "caseking.de",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 349.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 297.41
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 16 gb kingston fury beast rgb ddr5 5600 ram cl40 xmp dual kit black",
+   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-asus-rog-hyperion-gr701-big-tower-tempered-glass-schwarz",
@@ -144315,83 +143924,6 @@
    ],
    "count": 1,
    "tags": "monitore 27\" samsung odyssey s27dg702eu uhd 144hz fast ips gaming monitor schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-samsung-viewfinity-s6-s34c652vau-34-uwqhd-curved-monitor-100",
-   "cat": "Monitore",
-   "sub": "34\"",
-   "name": "Samsung ViewFinity S6 S34C652VAU 34\" UWQHD Curved Monitor 100 Hz Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/samsung-viewfinity-s6-s34c652vau-34-uwqhd-curved-monitor-100-hz-schwarz-9201963/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 364.09,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/samsung-viewfinity-s6-s34c652vau-34-uwqhd-curved-monitor-100-hz-schwarz-9201963/"
-    }
-   ],
-   "price": 364.09,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 407.17
-    },
-    {
-     "d": "2026-10-31",
-     "p": 407.17
-    },
-    {
-     "d": "2026-11-01",
-     "p": 407.17
-    },
-    {
-     "d": "2026-11-02",
-     "p": 407.17
-    },
-    {
-     "d": "2026-11-04",
-     "p": 367.08
-    },
-    {
-     "d": "2026-11-07",
-     "p": 407.17
-    },
-    {
-     "d": "2026-11-09",
-     "p": 407.17
-    },
-    {
-     "d": "2026-11-11",
-     "p": 373.15
-    },
-    {
-     "d": "2026-11-14",
-     "p": 407.17
-    },
-    {
-     "d": "2026-11-16",
-     "p": 393.89
-    },
-    {
-     "d": "2026-11-19",
-     "p": 393.89
-    },
-    {
-     "d": "2026-11-22",
-     "p": 345.48
-    },
-    {
-     "d": "2026-11-25",
-     "p": 364.09
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 34\" samsung viewfinity s34c652vau uwqhd curved monitor 100 schwarz",
    "firstSeen": "2026-10-30"
   },
   {
@@ -151096,6 +150628,87 @@
    "firstSeen": "2026-11-05"
   },
   {
+   "id": "c-asus-rog-strix-x870e-a-gaming-wifi7-neo-mainboard-sockel-am5",
+   "cat": "Mainboards",
+   "sub": "AM5 X870",
+   "name": "ASUS ROG STRIX X870E-A GAMING WIFI7 NEO Mainboard Sockel AM5 DDR5 ATX Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/asus-rog-strix-x870e-a-gaming-wifi7-neo-mainboard-sockel-am5-ddr5-atx-weiss-100705292/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 422.1,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asus-rog-strix-x870e-a-gaming-wifi7-neo-mainboard-sockel-am5-ddr5-atx-weiss-100705292/"
+    }
+   ],
+   "price": 422.1,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 422.72
+    },
+    {
+     "d": "2026-10-31",
+     "p": 422.72
+    },
+    {
+     "d": "2026-11-01",
+     "p": 422.72
+    },
+    {
+     "d": "2026-11-02",
+     "p": 422.72
+    },
+    {
+     "d": "2026-11-04",
+     "p": 446.15
+    },
+    {
+     "d": "2026-11-06",
+     "p": 429.2
+    },
+    {
+     "d": "2026-11-09",
+     "p": 429.2
+    },
+    {
+     "d": "2026-11-11",
+     "p": 429.2
+    },
+    {
+     "d": "2026-11-13",
+     "p": 429.2
+    },
+    {
+     "d": "2026-11-16",
+     "p": 422.1
+    },
+    {
+     "d": "2026-11-19",
+     "p": 422.1
+    },
+    {
+     "d": "2026-11-22",
+     "p": 422.1
+    },
+    {
+     "d": "2026-11-25",
+     "p": 422.1
+    },
+    {
+     "d": "2026-11-28",
+     "p": 422.1
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards am5 x870 asus rog strix x870e gaming wifi7 neo mainboard sockel am5 ddr5 atx weiss",
+   "firstSeen": "2026-10-30"
+  },
+  {
    "id": "c-be-quiet-dark-power-pro-13-80-plus-titanium-netzteil-atx-3-1",
    "cat": "Netzteile",
    "sub": "1000 W+",
@@ -151808,15 +151421,15 @@
    "sub": "GeForce RTX 5050",
    "name": "Gainward GeForce RTX 5050 Ghost, 8192 MB GDDR6",
    "source": "crawler",
-   "url": "https://www.caseking.de/gainward-geforce-rtx-5050-ghost-8192-mb-gddr6/GCGW-156.html",
-   "stand": "2026-11-28T17:50",
+   "url": "https://www.caseking.de/en/gainward-geforce-rtx-5050-ghost-8192-mb-gddr6/GCGW-156.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 439,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/gainward-geforce-rtx-5050-ghost-8192-mb-gddr6/GCGW-156.html"
+     "url": "https://www.caseking.de/en/gainward-geforce-rtx-5050-ghost-8192-mb-gddr6/GCGW-156.html"
     }
    ],
    "price": 439,
@@ -152247,7 +151860,7 @@
    "name": "MSI MPG Z890I Edge TI WIFI Mainboard, Sockel 1851, Intel Z890, mini-ITX, DDR5",
    "source": "crawler",
    "url": "https://www.caseking.de/en/msi-mpg-z890i-edge-ti-wifi-motherboard-socket-1851-intel-z890-mini-itx-ddr5/MBMC-579.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -152314,6 +151927,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 442.71
+    },
+    {
+     "d": "2026-11-28",
      "p": 442.71
     }
    ],
@@ -153566,83 +153183,6 @@
    ],
    "count": 1,
    "tags": "monitore 31,5\" asus vp32uq 3840 2160 ips monitor schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-dell-s3222dgm-32-curved-qhd-gaming-monitor-165-hz-va-schwarz",
-   "cat": "Monitore",
-   "sub": "32\"",
-   "name": "Dell S3222DGM 32\" Curved QHD Gaming-Monitor 165 Hz VA Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/dell-s3222dgm-32-curved-qhd-gaming-monitor-165-hz-va-schwarz-7254465/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 466.63,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/dell-s3222dgm-32-curved-qhd-gaming-monitor-165-hz-va-schwarz-7254465/"
-    }
-   ],
-   "price": 466.63,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 466.63
-    },
-    {
-     "d": "2026-10-31",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-01",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-02",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-04",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-07",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-09",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-11",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-14",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-16",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-19",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-22",
-     "p": 466.63
-    },
-    {
-     "d": "2026-11-25",
-     "p": 466.63
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 32\" dell s3222dgm curved qhd gaming monitor 165 schwarz",
    "firstSeen": "2026-10-30"
   },
   {
@@ -155590,7 +155130,7 @@
    "name": "Patriot Viper Venom DDR5-6000 RAM, CL30, XMP 3.0 and EXPO - 32GB Dual Kit, black",
    "source": "crawler",
    "url": "https://www.caseking.de/en/patriot-viper-venom-ddr5-6000-ram-cl30-xmp-3.0-and-expo-32gb-dual-kit-black/MEPM-089.html",
-   "stand": "2026-11-26T14:25",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
@@ -155658,6 +155198,10 @@
     {
      "d": "2026-11-26",
      "p": 499.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 499.9
     }
    ],
    "count": 1,
@@ -155704,43 +155248,6 @@
    "count": 1,
    "tags": "netzteile 1000 w+ asus pro platinum plus netzteil modular atx pcie 2200 watt",
    "firstSeen": "2026-11-21"
-  },
-  {
-   "id": "c-corsair-vengeance-cmk32gx5m2f6000z36-32-gb-ram-2x-16-gb-ddr5",
-   "cat": "Arbeitsspeicher",
-   "sub": "DDR5 32 GB",
-   "name": "Corsair Vengeance CMK32GX5M2F6000Z36 32 GB RAM 2x 16 GB DDR5 6000 MT/s CL36 Grau",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/corsair-vengeance-cmk32gx5m2f6000z36-32-gb-ram-2x-16-gb-ddr5-6000-mt-s-cl36-grau-100686658/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 501.09,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/corsair-vengeance-cmk32gx5m2f6000z36-32-gb-ram-2x-16-gb-ddr5-6000-mt-s-cl36-grau-100686658/"
-    }
-   ],
-   "price": 501.09,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-11-19",
-     "p": 501.09
-    },
-    {
-     "d": "2026-11-22",
-     "p": 501.09
-    },
-    {
-     "d": "2026-11-25",
-     "p": 501.09
-    }
-   ],
-   "count": 1,
-   "tags": "arbeitsspeicher ddr5 32 gb corsair vengeance cmk32gx5m2f6000z36 ram ddr5 6000 cl36 grau",
-   "firstSeen": "2026-11-19"
   },
   {
    "id": "c-msi-geforce-rtx-5050-8g-ventus-2x-oc-grafikkarte-8-gb-gddr6-",
@@ -156270,6 +155777,87 @@
    ],
    "count": 1,
    "tags": "mainboards am5 x870 asus rog crosshair x870e hero mainboard amd sockel am5 ddr5",
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-asus-pro-ws-w680-ace-mainboard-intel-w680-lga-1700-ddr5-128-",
+   "cat": "Mainboards",
+   "sub": "Mainboards",
+   "name": "ASUS Pro WS W680-ACE Mainboard Intel W680 LGA 1700 DDR5 128 GB RAM ATX Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/asus-pro-ws-w680-ace-mainboard-intel-w680-lga-1700-ddr5-128-gb-ram-atx-schwarz-8114079/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 516.79,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asus-pro-ws-w680-ace-mainboard-intel-w680-lga-1700-ddr5-128-gb-ram-atx-schwarz-8114079/"
+    }
+   ],
+   "price": 516.79,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 499.68
+    },
+    {
+     "d": "2026-10-31",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-01",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-02",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-04",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-06",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-09",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-11",
+     "p": 485.19
+    },
+    {
+     "d": "2026-11-14",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-16",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-19",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-22",
+     "p": 499.68
+    },
+    {
+     "d": "2026-11-25",
+     "p": 518.04
+    },
+    {
+     "d": "2026-11-28",
+     "p": 516.79
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards asus pro w680 ace mainboard intel lga 1700 ddr5 128 ram atx schwarz",
    "firstSeen": "2026-10-30"
   },
   {
@@ -157356,6 +156944,87 @@
    "count": 1,
    "tags": "grafikkarten geforce rtx 5060 inno3d geforce rtx 5060 gddr7 schwarz",
    "firstSeen": "2026-11-23"
+  },
+  {
+   "id": "c-asus-proart-z890-creator-wifi-intel-z890-lga-1851-ddr5-atx-s",
+   "cat": "Mainboards",
+   "sub": "Intel LGA1851 Z890",
+   "name": "ASUS ProArt Z890-CREATOR WIFI (Intel Z890, LGA 1851, DDR5, ATX) Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/asus-proart-z890-creator-wifi-intel-z890-lga-1851-ddr5-atx-schwarz-100532394/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 537.82,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asus-proart-z890-creator-wifi-intel-z890-lga-1851-ddr5-atx-schwarz-100532394/"
+    }
+   ],
+   "price": 537.82,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 516.34
+    },
+    {
+     "d": "2026-10-31",
+     "p": 516.34
+    },
+    {
+     "d": "2026-11-01",
+     "p": 516.34
+    },
+    {
+     "d": "2026-11-02",
+     "p": 516.34
+    },
+    {
+     "d": "2026-11-04",
+     "p": 541.93
+    },
+    {
+     "d": "2026-11-06",
+     "p": 541.93
+    },
+    {
+     "d": "2026-11-09",
+     "p": 541.93
+    },
+    {
+     "d": "2026-11-11",
+     "p": 541.93
+    },
+    {
+     "d": "2026-11-14",
+     "p": 541.93
+    },
+    {
+     "d": "2026-11-16",
+     "p": 541.93
+    },
+    {
+     "d": "2026-11-19",
+     "p": 517.08
+    },
+    {
+     "d": "2026-11-22",
+     "p": 517.08
+    },
+    {
+     "d": "2026-11-25",
+     "p": 517.08
+    },
+    {
+     "d": "2026-11-28",
+     "p": 537.82
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards intel lga1851 z890 asus proart z890 creator wifi intel lga 1851 ddr5 atx schwarz",
+   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-msi-meg-z890-ace-mainboard-atx-lga1851-ddr5-wi-fi-7-10g-lan-",
@@ -160549,87 +160218,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-palit-geforce-rtx-5060ti-dual-8192-mb-gddr7",
-   "cat": "Grafikkarten",
-   "sub": "GeForce RTX 5060 Ti",
-   "name": "Palit GeForce RTX 5060Ti Dual, 8192 MB GDDR7",
-   "source": "crawler",
-   "url": "https://www.caseking.de/en/palit-geforce-rtx-5060ti-dual-8192-mb-gddr7/GCPI-146.html",
-   "stand": "2026-11-26T14:25",
-   "offers": [
-    {
-     "shop": "caseking.de",
-     "price": 589,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://www.caseking.de/en/palit-geforce-rtx-5060ti-dual-8192-mb-gddr7/GCPI-146.html"
-    }
-   ],
-   "price": 589,
-   "shop": "caseking.de",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 589
-    },
-    {
-     "d": "2026-10-31",
-     "p": 589
-    },
-    {
-     "d": "2026-11-02",
-     "p": 589
-    },
-    {
-     "d": "2026-11-04",
-     "p": 589
-    },
-    {
-     "d": "2026-11-06",
-     "p": 589
-    },
-    {
-     "d": "2026-11-08",
-     "p": 589
-    },
-    {
-     "d": "2026-11-10",
-     "p": 589
-    },
-    {
-     "d": "2026-11-12",
-     "p": 589
-    },
-    {
-     "d": "2026-11-14",
-     "p": 589
-    },
-    {
-     "d": "2026-11-17",
-     "p": 589
-    },
-    {
-     "d": "2026-11-19",
-     "p": 589
-    },
-    {
-     "d": "2026-11-21",
-     "p": 589
-    },
-    {
-     "d": "2026-11-24",
-     "p": 589
-    },
-    {
-     "d": "2026-11-26",
-     "p": 589
-    }
-   ],
-   "count": 1,
-   "tags": "grafikkarten geforce rtx 5060 ti palit geforce rtx 5060ti dual 8192 gddr7",
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "c-gainward-geforce-rtx-5060-ti-ghost-grafikkarte-8192-mb-gddr7",
    "cat": "Grafikkarten",
    "sub": "GeForce RTX 5060 Ti",
@@ -161338,7 +160926,7 @@
    "name": "ADATA DIMM 32 GB DDR5-5600 (2x 16 GB) Dual-Kit, Arbeitsspeicher",
    "source": "crawler",
    "url": "https://www.alternate.de/XPG/DIMM-32-GB-DDR5-5600-2x-16-GB-Dual-Kit-Arbeitsspeicher/html/product/100011578",
-   "stand": "2026-11-26T20:10",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -161369,6 +160957,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 600
+    },
+    {
+     "d": "2026-11-28",
      "p": 600
     }
    ],
@@ -162585,43 +162177,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-xpg-lancer-blade-ddr5-6000-32-gb-ram-2x-16-gb-kit-cl48-schwa",
-   "cat": "Arbeitsspeicher",
-   "sub": "DDR5 32 GB",
-   "name": "XPG LANCER BLADE DDR5-6000 32 GB RAM 2x 16 GB Kit CL48 Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/xpg-lancer-blade-ddr5-6000-32-gb-ram-2x-16-gb-kit-cl48-schwarz-100596061/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 618,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/xpg-lancer-blade-ddr5-6000-32-gb-ram-2x-16-gb-kit-cl48-schwarz-100596061/"
-    }
-   ],
-   "price": 618,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-11-19",
-     "p": 614.97
-    },
-    {
-     "d": "2026-11-22",
-     "p": 614.97
-    },
-    {
-     "d": "2026-11-25",
-     "p": 618
-    }
-   ],
-   "count": 1,
-   "tags": "arbeitsspeicher ddr5 32 gb xpg lancer blade ddr5 6000 ram kit cl48 schwarz",
-   "firstSeen": "2026-11-19"
-  },
-  {
    "id": "c-western-digital-wd-black-sn8100-nvme-ssd-2-tb-m-2-pcie-5-0",
    "cat": "SSDs",
    "sub": "PCIe 5.0 2 TB",
@@ -163820,83 +163375,6 @@
    ],
    "count": 1,
    "tags": "monitore 27\" gigabyte mo27u2 oled gaming monitor 240 schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-lenovo-legion-r45w-30-45-gebogener-led-monitor-5120-x-1440-1",
-   "cat": "Monitore",
-   "sub": "45\"",
-   "name": "Lenovo Legion R45w-30 45\" gebogener LED-Monitor 5120 x 1440 165 Hz USB-C Schwarz C",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/lenovo-legion-r45w-30-45-gebogener-led-monitor-5120-x-1440-165-hz-usb-c-schwarz-c-100272683/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 646.43,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/lenovo-legion-r45w-30-45-gebogener-led-monitor-5120-x-1440-165-hz-usb-c-schwarz-c-100272683/"
-    }
-   ],
-   "price": 646.43,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 749.35
-    },
-    {
-     "d": "2026-10-31",
-     "p": 749.35
-    },
-    {
-     "d": "2026-11-01",
-     "p": 749.35
-    },
-    {
-     "d": "2026-11-02",
-     "p": 749.35
-    },
-    {
-     "d": "2026-11-04",
-     "p": 643.06
-    },
-    {
-     "d": "2026-11-07",
-     "p": 643.06
-    },
-    {
-     "d": "2026-11-09",
-     "p": 643.06
-    },
-    {
-     "d": "2026-11-11",
-     "p": 643.06
-    },
-    {
-     "d": "2026-11-14",
-     "p": 643.06
-    },
-    {
-     "d": "2026-11-16",
-     "p": 655.37
-    },
-    {
-     "d": "2026-11-19",
-     "p": 654.35
-    },
-    {
-     "d": "2026-11-22",
-     "p": 687.89
-    },
-    {
-     "d": "2026-11-25",
-     "p": 646.43
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 45\" lenovo legion r45w gebogener led monitor 5120 1440 165 usb schwarz",
    "firstSeen": "2026-10-30"
   },
   {
@@ -165950,6 +165428,47 @@
    "firstSeen": "2026-11-12"
   },
   {
+   "id": "c-kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr5-5200-cl40-dimm-",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 32 GB",
+   "name": "Kingston FURY Beast RGB 32 GB (2 x 16 GB) DDR5-5200 CL40 DIMM Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr5-5200-cl40-dimm-schwarz-7826948/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 677.91,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr5-5200-cl40-dimm-schwarz-7826948/"
+    }
+   ],
+   "price": 677.91,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 677.91
+    },
+    {
+     "d": "2026-11-22",
+     "p": 677.91
+    },
+    {
+     "d": "2026-11-25",
+     "p": 677.91
+    },
+    {
+     "d": "2026-11-28",
+     "p": 677.91
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 32 gb kingston fury beast rgb ddr5 5200 cl40 dimm schwarz",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-asus-rog-strix-oled-xg32ucds-32-zoll-4k-gaming-monitor-165hz",
    "cat": "Monitore",
    "sub": "32\"",
@@ -166278,6 +165797,47 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-g-skill-ripjaws-s5-ddr5-32-gb-ram-kit-2x16-gb-6000-mhz-cl30-",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 32 GB",
+   "name": "G.Skill Ripjaws S5 DDR5 32 GB RAM Kit 2x16 GB 6000 MHz CL30 DIMM 288-Pin Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/g-skill-ripjaws-s5-ddr5-32-gb-ram-kit-2x16-gb-6000-mhz-cl30-dimm-288-pin-weiss-7881925/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 682.13,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/g-skill-ripjaws-s5-ddr5-32-gb-ram-kit-2x16-gb-6000-mhz-cl30-dimm-288-pin-weiss-7881925/"
+    }
+   ],
+   "price": 682.13,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 684.85
+    },
+    {
+     "d": "2026-11-22",
+     "p": 684.85
+    },
+    {
+     "d": "2026-11-25",
+     "p": 684.85
+    },
+    {
+     "d": "2026-11-28",
+     "p": 682.13
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 32 gb skill ripjaws ddr5 ram kit 2x16 6000 mhz cl30 dimm 288 pin weiss",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-eizo-coloredge-cs2400s-led-monitor-24-1-1920-x-1200-ips-hdmi",
    "cat": "Monitore",
    "sub": "24,1\"",
@@ -166592,6 +166152,47 @@
    "count": 1,
    "tags": "monitore 24\" e24i wuxga ips monitor schwarz",
    "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr5-5600-cl40-dimm-",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 32 GB",
+   "name": "Kingston FURY Beast RGB 32 GB (2 x 16 GB) DDR5-5600 CL40 DIMM Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr5-5600-cl40-dimm-schwarz-7826954/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 690.43,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr5-5600-cl40-dimm-schwarz-7826954/"
+    }
+   ],
+   "price": 690.43,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 695.52
+    },
+    {
+     "d": "2026-11-22",
+     "p": 701.84
+    },
+    {
+     "d": "2026-11-25",
+     "p": 692.46
+    },
+    {
+     "d": "2026-11-28",
+     "p": 690.43
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 32 gb kingston fury beast rgb ddr5 5600 cl40 dimm schwarz",
+   "firstSeen": "2026-11-19"
   },
   {
    "id": "c-asrock-nuc-box-155h-intel-core-ultra-7-155h-64-gb-ram-ddr5",
@@ -167034,43 +166635,6 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "c-t-force-deltaa-rgb-ddr5-32-gb-ram-6000-mhz-cl30-weiss",
-   "cat": "Arbeitsspeicher",
-   "sub": "DDR5 32 GB",
-   "name": "T-FORCE DELTAa RGB DDR5 32 GB RAM 6000 MHz CL30 Weiß",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/t-force-deltaa-rgb-ddr5-32-gb-ram-6000-mhz-cl30-weiss-100588759/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 702.89,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/t-force-deltaa-rgb-ddr5-32-gb-ram-6000-mhz-cl30-weiss-100588759/"
-    }
-   ],
-   "price": 702.89,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-11-19",
-     "p": 702.89
-    },
-    {
-     "d": "2026-11-22",
-     "p": 702.89
-    },
-    {
-     "d": "2026-11-25",
-     "p": 702.89
-    }
-   ],
-   "count": 1,
-   "tags": "arbeitsspeicher ddr5 32 gb force deltaa rgb ddr5 ram 6000 mhz cl30 weiss",
-   "firstSeen": "2026-11-19"
-  },
-  {
    "id": "c-intel-core-i9-14900ks-3-2-ghz-raptor-lake-refresh-sockel-170",
    "cat": "Prozessoren",
    "sub": "Intel LGA1700",
@@ -167481,83 +167045,6 @@
    ],
    "count": 1,
    "tags": "arbeitsspeicher ddr5 32 gb xpg lancer blade ddr5 ram 6000 mhz cl30 schwarz",
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "c-samsung-odyssey-neo-g7-s43cg700nu-43-4k-uhd-qled-monitor-sch",
-   "cat": "Monitore",
-   "sub": "43\"",
-   "name": "Samsung Odyssey Neo G7 S43CG700NU 43\" 4K UHD QLED-Monitor Schwarz, Weiß",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/samsung-odyssey-neo-g7-s43cg700nu-43-4k-uhd-qled-monitor-schwarz-weiss-8238109/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 716.2,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/samsung-odyssey-neo-g7-s43cg700nu-43-4k-uhd-qled-monitor-schwarz-weiss-8238109/"
-    }
-   ],
-   "price": 716.2,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 716.2
-    },
-    {
-     "d": "2026-10-31",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-01",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-02",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-04",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-07",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-09",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-11",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-14",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-16",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-19",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-22",
-     "p": 716.2
-    },
-    {
-     "d": "2026-11-25",
-     "p": 716.2
-    }
-   ],
-   "count": 1,
-   "tags": "monitore 43\" samsung odyssey neo s43cg700nu uhd qled monitor schwarz weiss",
    "firstSeen": "2026-10-30"
   },
   {
@@ -168010,83 +167497,6 @@
    "count": 1,
    "tags": "monitore 32\" asus rog strix oled xg32ucwg zoll gaming monitor 165hz woled sync compatible",
    "firstSeen": "2026-11-08"
-  },
-  {
-   "id": "c-asus-rog-crosshair-x870e-dark-hero-atx-mainboard-am5-ddr5-sc",
-   "cat": "Mainboards",
-   "sub": "AM5 X870",
-   "name": "ASUS ROG CROSSHAIR X870E DARK HERO ATX Mainboard AM5 DDR5 Schwarz",
-   "source": "crawler",
-   "url": "https://www.jacob.de/produkt/asus-rog-crosshair-x870e-dark-hero-atx-mainboard-am5-ddr5-schwarz-100695296/",
-   "stand": "2026-11-25T17:54",
-   "offers": [
-    {
-     "shop": "JACOB Elektronik GmbH",
-     "price": 729.42,
-     "ship": null,
-     "avail": null,
-     "url": "https://www.jacob.de/produkt/asus-rog-crosshair-x870e-dark-hero-atx-mainboard-am5-ddr5-schwarz-100695296/"
-    }
-   ],
-   "price": 729.42,
-   "shop": "JACOB Elektronik GmbH",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 706.16
-    },
-    {
-     "d": "2026-10-31",
-     "p": 706.16
-    },
-    {
-     "d": "2026-11-01",
-     "p": 713.08
-    },
-    {
-     "d": "2026-11-02",
-     "p": 716.81
-    },
-    {
-     "d": "2026-11-04",
-     "p": 716.81
-    },
-    {
-     "d": "2026-11-07",
-     "p": 703.4
-    },
-    {
-     "d": "2026-11-09",
-     "p": 703.4
-    },
-    {
-     "d": "2026-11-11",
-     "p": 703.4
-    },
-    {
-     "d": "2026-11-14",
-     "p": 729.48
-    },
-    {
-     "d": "2026-11-17",
-     "p": 729.48
-    },
-    {
-     "d": "2026-11-19",
-     "p": 729.48
-    },
-    {
-     "d": "2026-11-22",
-     "p": 729.48
-    },
-    {
-     "d": "2026-11-25",
-     "p": 729.42
-    }
-   ],
-   "count": 1,
-   "tags": "mainboards am5 x870 asus rog crosshair x870e dark hero atx mainboard am5 ddr5 schwarz",
-   "firstSeen": "2026-10-30"
   },
   {
    "id": "c-corsair-vengeance-rgb-ddr5-32-gb-2x16-gb-ram-6400-mhz-cl32-d",
@@ -170004,6 +169414,47 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "c-g-skill-trident-z5-rgb-32-gb-ram-2x16-gb-ddr5-6000-mhz-cl36-",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 32 GB",
+   "name": "G.Skill Trident Z5 RGB 32 GB RAM 2x16 GB DDR5 6000 MHz CL36 Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/g-skill-trident-z5-rgb-32-gb-ram-2x16-gb-ddr5-6000-mhz-cl36-weiss-9385760/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 764.31,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/g-skill-trident-z5-rgb-32-gb-ram-2x16-gb-ddr5-6000-mhz-cl36-weiss-9385760/"
+    }
+   ],
+   "price": 764.31,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 764.31
+    },
+    {
+     "d": "2026-11-22",
+     "p": 764.31
+    },
+    {
+     "d": "2026-11-25",
+     "p": 764.31
+    },
+    {
+     "d": "2026-11-28",
+     "p": 764.31
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 32 gb skill trident rgb ram 2x16 ddr5 6000 mhz cl36 weiss",
+   "firstSeen": "2026-11-19"
+  },
+  {
    "id": "c-asus-rog-maximus-z890-hero-btf-mainboard-atx-lga1851-intel-z",
    "cat": "Mainboards",
    "sub": "Intel LGA1851 Z890",
@@ -171289,7 +170740,7 @@
    "name": "Nitro Concepts SM1 curved monitor – 144 Hz, 49\" sim racing display",
    "source": "crawler",
    "url": "https://nitro-concepts.com/products/sm1-curved-monitor-144-hz-49-sim-racing-display?variant=54339679781197",
-   "stand": "2026-11-28T17:50",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Nitro Concepts",
@@ -172258,6 +171709,47 @@
    "count": 1,
    "tags": "mainboards supermicro h12ssl server mainboard atx sockel sp3 ddr4 ecc gigabit ethernet",
    "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-kingston-fury-renegade-rgb-32-gb-ddr5-6400-mt-s-cl32-dimm-ki",
+   "cat": "Arbeitsspeicher",
+   "sub": "DDR5 32 GB",
+   "name": "Kingston FURY Renegade RGB 32 GB DDR5 6400 MT/s CL32 DIMM Kit Schwarz/Silber",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/kingston-fury-renegade-rgb-32-gb-ddr5-6400-mt-s-cl32-dimm-kit-schwarz-silber-7954624/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 828.42,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/kingston-fury-renegade-rgb-32-gb-ddr5-6400-mt-s-cl32-dimm-kit-schwarz-silber-7954624/"
+    }
+   ],
+   "price": 828.42,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 825.09
+    },
+    {
+     "d": "2026-11-22",
+     "p": 826.43
+    },
+    {
+     "d": "2026-11-25",
+     "p": 828.42
+    },
+    {
+     "d": "2026-11-28",
+     "p": 828.42
+    }
+   ],
+   "count": 1,
+   "tags": "arbeitsspeicher ddr5 32 gb kingston fury renegade rgb ddr5 6400 cl32 dimm kit schwarz silber",
+   "firstSeen": "2026-11-19"
   },
   {
    "id": "c-philips-49b2u5900c-49-curved-office-monitor-dual-qhd-5120x14",
@@ -175617,115 +175109,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-gigabyte-geforce-rtx-5070-gaming-oc-12g-12288-mb-gddr7",
-   "cat": "Grafikkarten",
-   "sub": "GeForce RTX 5070",
-   "name": "GIGABYTE GeForce RTX 5070 Gaming OC 12G, 12288 MB GDDR7",
-   "source": "crawler",
-   "url": "https://www.caseking.de/en/gigabyte-geforce-rtx-5070-gaming-oc-12g-12288-mb-gddr7/GCGB-563.html",
-   "stand": "2026-11-26T20:10",
-   "offers": [
-    {
-     "shop": "caseking.de",
-     "price": 899,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://www.caseking.de/en/gigabyte-geforce-rtx-5070-gaming-oc-12g-12288-mb-gddr7/GCGB-563.html"
-    }
-   ],
-   "price": 899,
-   "shop": "caseking.de",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 969
-    },
-    {
-     "d": "2026-10-30",
-     "p": 969
-    },
-    {
-     "d": "2026-10-31",
-     "p": 969
-    },
-    {
-     "d": "2026-11-01",
-     "p": 969
-    },
-    {
-     "d": "2026-11-02",
-     "p": 969
-    },
-    {
-     "d": "2026-11-03",
-     "p": 969
-    },
-    {
-     "d": "2026-11-04",
-     "p": 969
-    },
-    {
-     "d": "2026-11-05",
-     "p": 969
-    },
-    {
-     "d": "2026-11-06",
-     "p": 969
-    },
-    {
-     "d": "2026-11-07",
-     "p": 969
-    },
-    {
-     "d": "2026-11-08",
-     "p": 969
-    },
-    {
-     "d": "2026-11-09",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-10",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-12",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-14",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-17",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-19",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-21",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-22",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-24",
-     "p": 1019
-    },
-    {
-     "d": "2026-11-26",
-     "p": 899
-    }
-   ],
-   "count": 1,
-   "tags": "grafikkarten geforce rtx 5070 gigabyte geforce rtx 5070 gaming 12g 12288 gddr7",
-   "firstSeen": "2026-10-29"
-  },
-  {
    "id": "c-asus-rog-strix-xg248qsg-ace-24-zoll-full-hd-gaming-monitor-6",
    "cat": "Monitore",
    "sub": "24\"",
@@ -176052,6 +175435,47 @@
    "count": 1,
    "tags": "monitore 15,6\" asus proart pa16usv uhd ips monitor 3840x2160 schwarz",
    "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-asrock-rack-sienad8-2l2t-atx-mainboard-socket-sp6-amd-epyc-8",
+   "cat": "Mainboards",
+   "sub": "Mainboards",
+   "name": "ASRock Rack SIENAD8-2L2T ATX Mainboard Socket SP6 AMD EPYC 8004 DDR5 bis 96 GB",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/asrock-rack-sienad8-2l2t-atx-mainboard-socket-sp6-amd-epyc-8004-ddr5-bis-96-gb-100497887/",
+   "stand": "2026-11-28T19:57",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 908.72,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asrock-rack-sienad8-2l2t-atx-mainboard-socket-sp6-amd-epyc-8004-ddr5-bis-96-gb-100497887/"
+    }
+   ],
+   "price": 908.72,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "p": 908.72
+    },
+    {
+     "d": "2026-11-22",
+     "p": 908.72
+    },
+    {
+     "d": "2026-11-25",
+     "p": 908.72
+    },
+    {
+     "d": "2026-11-28",
+     "p": 908.72
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards asrock rack sienad8 2l2t atx mainboard socket sp6 amd epyc 8004 ddr5 bis",
+   "firstSeen": "2026-11-19"
   },
   {
    "id": "c-palit-geforce-rtx-5060-ti-infinity-3-oc-16-gb-gddr7-schwarz",
@@ -179519,15 +178943,15 @@
    "sub": "49\"",
    "name": "Thermaltake LCGS TGM-V49CDQ 49\" DQHD Curved Gaming Monitor",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 1034.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731"
+     "url": "https://lcgs.thermaltake.de/en/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731"
     }
    ],
    "price": 1034.77,
@@ -179946,15 +179370,15 @@
    "sub": "49\"",
    "name": "Thermaltake LCGS TPM-O49CDQ 49\" DQHD Curved Gaming Monitor",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "stand": "2026-11-28T17:50",
+   "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 1079.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355"
+     "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355"
     }
    ],
    "price": 1079.77,
@@ -181054,15 +180478,15 @@
    "sub": "DDR5 48 GB",
    "name": "Patriot Viper Gaming RGB XTREME 5 DDR5-6000 RAM, CL 30, Intel XMP 3.0 - 48GB Dual-Kit, silber",
    "source": "crawler",
-   "url": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silver/MEPM-115.html",
-   "stand": "2026-11-26T16:10",
+   "url": "https://www.caseking.de/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silber/MEPM-115.html",
+   "stand": "2026-11-28T19:57",
    "offers": [
     {
      "shop": "caseking.de",
      "price": 1136.29,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silver/MEPM-115.html"
+     "url": "https://www.caseking.de/patriot-viper-gaming-rgb-xtreme-5-ddr5-6000-ram-cl-30-intel-xmp-3.0-48gb-dual-kit-silber/MEPM-115.html"
     }
    ],
    "price": 1136.29,
@@ -181126,6 +180550,10 @@
     },
     {
      "d": "2026-11-26",
+     "p": 1136.29
+    },
+    {
+     "d": "2026-11-28",
      "p": 1136.29
     }
    ],
@@ -181582,6 +181010,370 @@
    "count": 1,
    "tags": "arbeitsspeicher ddr5 32 gb ware patriot viper gaming rgb elite ultra ddr5 6000 ram amd expo intel xmp 32gb schwarz",
    "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "c-hpe-p05928-b21-2-5-480-gb-sata-ssd",
+   "cat": "SSDs",
+   "sub": "SATA 480 GB",
+   "name": "HPE P05928-B21 2.5\" 480 GB SATA SSD",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/hpe-p05928-b21-2-5-480-gb-sata-ssd-5475391/",
+   "stand": "2026-11-26T06:27",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1179.86,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/hpe-p05928-b21-2-5-480-gb-sata-ssd-5475391/"
+    }
+   ],
+   "price": 1179.86,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 1179.86
+    }
+   ],
+   "count": 1,
+   "tags": "ssds sata 480 gb hpe p05928 b21 480 sata ssd",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "c-asus-rog-crosshair-x870e-glacial-gaming-mainboard-e-atx-sock",
+   "cat": "Mainboards",
+   "sub": "AM5 X870",
+   "name": "ASUS ROG CROSSHAIR X870E GLACIAL Gaming-Mainboard E-ATX Sockel AM5 AMD X870E DDR5 Wi-Fi 7 Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/asus-rog-crosshair-x870e-glacial-gaming-mainboard-e-atx-sockel-am5-amd-x870e-ddr5-wi-fi-7-weiss-100695295/",
+   "stand": "2026-11-26T10:16",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1185.72,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/asus-rog-crosshair-x870e-glacial-gaming-mainboard-e-atx-sockel-am5-amd-x870e-ddr5-wi-fi-7-weiss-100695295/"
+    }
+   ],
+   "price": 1185.72,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-10-31",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-01",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-02",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-03",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-05",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-07",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-09",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-12",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-14",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-17",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-20",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-23",
+     "p": 1185.72
+    },
+    {
+     "d": "2026-11-26",
+     "p": 1185.72
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards am5 x870 asus rog crosshair x870e glacial gaming mainboard atx sockel am5 amd ddr5 weiss",
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-powercolor-red-devil-radeon-rx-9070-xt-16-gb-gddr6-oc-pcie-5",
+   "cat": "Grafikkarten",
+   "sub": "Radeon RX 9070 XT",
+   "name": "PowerColor Red Devil Radeon RX 9070 XT 16 GB GDDR6 OC PCIe 5.0 Schwarz, Rot",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/powercolor-red-devil-radeon-rx-9070-xt-16-gb-gddr6-oc-pcie-5-0-schwarz-rot-100556374/",
+   "stand": "2026-11-28T15:52",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1190.33,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/powercolor-red-devil-radeon-rx-9070-xt-16-gb-gddr6-oc-pcie-5-0-schwarz-rot-100556374/"
+    }
+   ],
+   "price": 1190.33,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-25",
+     "p": 1177.79
+    },
+    {
+     "d": "2026-11-28",
+     "p": 1190.33
+    }
+   ],
+   "count": 1,
+   "tags": "grafikkarten radeon rx 9070 xt powercolor red devil radeon 9070 gddr6 pcie schwarz rot",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "id": "c-gigabyte-ms33-ar1-server-mainboard-e-atx-lga-4677-intel-c741",
+   "cat": "Mainboards",
+   "sub": "Mainboards",
+   "name": "Gigabyte MS33-AR1 Server-Mainboard E-ATX LGA 4677 Intel C741 DDR5 256 GB",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/gigabyte-ms33-ar1-server-mainboard-e-atx-lga-4677-intel-c741-ddr5-256-gb-100454579/",
+   "stand": "2026-11-26T08:34",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1191.7,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/gigabyte-ms33-ar1-server-mainboard-e-atx-lga-4677-intel-c741-ddr5-256-gb-100454579/"
+    }
+   ],
+   "price": 1191.7,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-10-31",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-01",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-02",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-03",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-05",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-07",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-09",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-12",
+     "p": 1119.25
+    },
+    {
+     "d": "2026-11-14",
+     "p": 1122.28
+    },
+    {
+     "d": "2026-11-17",
+     "p": 1134.52
+    },
+    {
+     "d": "2026-11-20",
+     "p": 1149.83
+    },
+    {
+     "d": "2026-11-23",
+     "p": 1155.94
+    },
+    {
+     "d": "2026-11-26",
+     "p": 1191.7
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards gigabyte ms33 ar1 server mainboard atx lga 4677 intel c741 ddr5 256",
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-captiva-entry-gaming-r10-1884-amd-ryzen-7-5700x-intel-arc-b5",
+   "cat": "Grafikkarten",
+   "sub": "Intel Arc B580",
+   "name": "Captiva Entry Gaming R10-1884 AMD Ryzen 7 5700X Intel Arc B580 16 GB RAM 4.25 TB Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/captiva-entry-gaming-r10-1884-amd-ryzen-7-5700x-intel-arc-b580-16-gb-ram-4-25-tb-weiss-100878339/",
+   "stand": "2026-11-28T11:22",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1194.05,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/captiva-entry-gaming-r10-1884-amd-ryzen-7-5700x-intel-arc-b580-16-gb-ram-4-25-tb-weiss-100878339/"
+    }
+   ],
+   "price": 1194.05,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-28",
+     "p": 1194.05
+    }
+   ],
+   "count": 1,
+   "tags": "grafikkarten intel arc b580 captiva entry gaming r10 1884 amd ryzen 5700x intel arc b580 ram weiss",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "c-msi-meg-x870e-godlike-mainboard-sockel-am5-amd-x870e-e-atx-d",
+   "cat": "Mainboards",
+   "sub": "AM5 X870",
+   "name": "MSI MEG X870E Godlike Mainboard, Sockel AM5, AMD X870E, E-ATX, DDR5",
+   "source": "crawler",
+   "url": "https://www.caseking.de/msi-meg-x870e-godlike-mainboard-sockel-am5-amd-x870e-e-atx-ddr5/MBMC-588.html",
+   "stand": "2026-11-28T06:30",
+   "offers": [
+    {
+     "shop": "caseking.de",
+     "price": 1199.9,
+     "ship": null,
+     "avail": "Auf Lager",
+     "url": "https://www.caseking.de/msi-meg-x870e-godlike-mainboard-sockel-am5-amd-x870e-e-atx-ddr5/MBMC-588.html"
+    }
+   ],
+   "price": 1199.9,
+   "shop": "caseking.de",
+   "hist": [
+    {
+     "d": "2026-11-28",
+     "p": 1199.9
+    }
+   ],
+   "count": 1,
+   "tags": "mainboards am5 x870 msi meg x870e godlike mainboard sockel am5 amd atx ddr5",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "c-captiva-entry-gaming-r10-1888-amd-ryzen-7-5700x-intel-arc-b5",
+   "cat": "Grafikkarten",
+   "sub": "Intel Arc B580",
+   "name": "CAPTIVA Entry Gaming R10-1888 AMD Ryzen 7 5700X Intel Arc B580 16 GB RAM 4,5 TB Weiß",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/captiva-entry-gaming-r10-1888-amd-ryzen-7-5700x-intel-arc-b580-16-gb-ram-4-5-tb-weiss-100878341/",
+   "stand": "2026-11-28T11:22",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1224.22,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/captiva-entry-gaming-r10-1888-amd-ryzen-7-5700x-intel-arc-b580-16-gb-ram-4-5-tb-weiss-100878341/"
+    }
+   ],
+   "price": 1224.22,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-28",
+     "p": 1224.22
+    }
+   ],
+   "count": 1,
+   "tags": "grafikkarten intel arc b580 captiva entry gaming r10 1888 amd ryzen 5700x intel arc b580 ram weiss",
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "c-amd-epyc-7h12-prozessor-2-6-ghz-64-kerne-128-threads",
+   "cat": "Prozessoren",
+   "sub": "Prozessoren",
+   "name": "AMD EPYC 7H12 Prozessor 2,6 GHz 64 Kerne 128 Threads",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/amd-epyc-7h12-prozessor-2-6-ghz-64-kerne-128-threads-6800106/",
+   "stand": "2026-11-27T20:03",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1229.02,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/amd-epyc-7h12-prozessor-2-6-ghz-64-kerne-128-threads-6800106/"
+    }
+   ],
+   "price": 1229.02,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-11-11",
+     "p": 1229.02
+    },
+    {
+     "d": "2026-11-13",
+     "p": 1229.02
+    },
+    {
+     "d": "2026-11-16",
+     "p": 1229.02
+    },
+    {
+     "d": "2026-11-18",
+     "p": 1229.02
+    },
+    {
+     "d": "2026-11-21",
+     "p": 1229.02
+    },
+    {
+     "d": "2026-11-24",
+     "p": 1229.02
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1229.02
+    }
+   ],
+   "count": 1,
+   "tags": "prozessoren amd epyc 7h12 prozessor ghz kerne 128 threads",
+   "firstSeen": "2026-11-11"
   }
  ]
 }
