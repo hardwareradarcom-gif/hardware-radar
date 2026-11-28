@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:56:37.916Z",
+ "updated": "2026-11-28T11:22:36.883Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -6080,76 +6080,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-philips-p-line-346p1crh-34-curved-wqhd-monitor-3440-x-1440-1",
-   "name": "Philips P-line 346P1CRH 34\" Curved WQHD Monitor 3440 x 1440 100 Hz VA HDMI DisplayPort USB-C Schwarz",
-   "cat": "Monitore",
-   "price": 610.52,
-   "ref": 751.69,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/philips-p-line-346p1crh-34-curved-wqhd-monitor-3440-x-1440-100-hz-va-hdmi-displayport-usb-c-schwarz-6225264/",
-   "url": "https://www.jacob.de/produkt/philips-p-line-346p1crh-34-curved-wqhd-monitor-3440-x-1440-100-hz-va-hdmi-displayport-usb-c-schwarz-6225264/",
-   "note": "19 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 751.69
-    },
-    {
-     "d": "2026-10-31",
-     "p": 751.69
-    },
-    {
-     "d": "2026-11-01",
-     "p": 751.69
-    },
-    {
-     "d": "2026-11-02",
-     "p": 751.69
-    },
-    {
-     "d": "2026-11-03",
-     "p": 751.69
-    },
-    {
-     "d": "2026-11-06",
-     "p": 751.69
-    },
-    {
-     "d": "2026-11-08",
-     "p": 751.69
-    },
-    {
-     "d": "2026-11-11",
-     "p": 610.52
-    },
-    {
-     "d": "2026-11-13",
-     "p": 610.52
-    },
-    {
-     "d": "2026-11-16",
-     "p": 610.52
-    },
-    {
-     "d": "2026-11-19",
-     "p": 610.52
-    },
-    {
-     "d": "2026-11-22",
-     "p": 610.52
-    },
-    {
-     "d": "2026-11-25",
-     "p": 610.52
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-28",
-   "updated": "2026-11-28",
-   "tags": "monitore 34\" philips line 346p1crh curved wqhd monitor 3440 1440 100 hdmi displayport usb schwarz",
-   "source": "crawler"
-  },
-  {
    "id": "c-zotac-gaming-geforce-rtx-5070-twin-edge-oc-white-edition-122",
    "name": "ZOTAC GAMING GeForce RTX 5070 Twin Edge OC White Edition, 12288 MB GDDR7",
    "cat": "Grafikkarten",
@@ -6903,6 +6833,80 @@
    "seen": "2026-11-28",
    "updated": "2026-11-28",
    "tags": "grafikkarten geforce rtx 5090 zotac gaming geforce rtx 5090 solid 32768 gddr7",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-strix-z890-h-gaming-wifi-mainboard-sockel-lga-1851-",
+   "name": "ASUS ROG STRIX Z890-H Gaming WiFi Mainboard, Sockel LGA 1851, Intel Z890, ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 307.91,
+   "ref": 367.98,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/asus-rog-strix-z890-h-gaming-wifi-mainboard-sockel-lga-1851-intel-z890-atx-ddr5/MBAS-828-B1.html",
+   "url": "https://www.caseking.de/asus-rog-strix-z890-h-gaming-wifi-mainboard-sockel-lga-1851-intel-z890-atx-ddr5/MBAS-828-B1.html",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-01",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-03",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-05",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-07",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-09",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-11",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-14",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-16",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-19",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-21",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-23",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-26",
+     "p": 384.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 307.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-28",
+   "updated": "2026-11-28",
+   "tags": "mainboards intel lga1851 z890 asus rog strix z890 gaming wifi mainboard sockel lga 1851 intel atx ddr5",
    "source": "crawler"
   }
  ],
