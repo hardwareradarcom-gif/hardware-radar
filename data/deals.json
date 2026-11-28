@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:22:36.883Z",
+ "updated": "2026-11-28T11:53:01.748Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -3027,6 +3027,10 @@
     {
      "d": "2026-11-25",
      "p": 49.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 49.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
@@ -3641,56 +3645,6 @@
    "seen": "2026-11-28",
    "updated": "2026-11-28",
    "tags": "ssds sata 1 tb western digital blue sa510 ssd sata",
-   "source": "crawler"
-  },
-  {
-   "id": "c-asus-prime-b850-plus-wifi-mainboard-sockel-am5-amd-b850-atx-",
-   "name": "ASUS Prime B850 Plus WiFi Mainboard, Sockel AM5, AMD B850, ATX, DDR5",
-   "cat": "Mainboards",
-   "price": 119.97,
-   "ref": 149.97,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/asus-prime-b850-plus-wifi-mainboard-sockel-am5-amd-b850-atx-ddr5/MBAS-832-B1.html",
-   "url": "https://www.caseking.de/asus-prime-b850-plus-wifi-mainboard-sockel-am5-amd-b850-atx-ddr5/MBAS-832-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-11",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-13",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-16",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-18",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-21",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-23",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-25",
-     "p": 149.97
-    },
-    {
-     "d": "2026-11-28",
-     "p": 119.97
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-28",
-   "updated": "2026-11-28",
-   "tags": "mainboards am5 b850 asus prime b850 plus wifi mainboard sockel am5 amd atx ddr5",
    "source": "crawler"
   },
   {
@@ -5492,104 +5446,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-asus-rog-strix-b550-f-gaming-mainboard-sockel-am4-amd-b550-a",
-   "name": "ASUS ROG STRIX B550-F Gaming Mainboard, Sockel AM4, AMD B550, ATX, DDR4",
-   "cat": "Mainboards",
-   "price": 135.92,
-   "ref": 169.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/asus-rog-strix-b550-f-gaming-mainboard-sockel-am4-amd-b550-atx-ddr4/MBAS-508-B1.html",
-   "url": "https://www.caseking.de/asus-rog-strix-b550-f-gaming-mainboard-sockel-am4-amd-b550-atx-ddr4/MBAS-508-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-05",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 135.92
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-28",
-   "updated": "2026-11-28",
-   "tags": "mainboards am4 b550 asus rog strix b550 gaming mainboard sockel am4 amd atx ddr4",
-   "source": "crawler"
-  },
-  {
    "id": "c-asus-prime-z890-p-mainboard-sockel-lga-1851-intel-z890-atx-d",
    "name": "ASUS Prime Z890-P Mainboard, Sockel LGA 1851, Intel Z890, ATX, DDR5",
    "cat": "Mainboards",
@@ -5750,68 +5606,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-lian-li-o11-vision-m-pc-gehause-micro-atx-tempered-glass-sch",
-   "name": "Lian Li O11 Vision-M PC-Gehäuse, Micro-ATX, Tempered Glass - schwarz",
-   "cat": "Gehäuse",
-   "price": 55.92,
-   "ref": 69.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/lian-li-o11-vision-m-pc-case-micro-atx-tempered-glass-black/GELI-995-B1.html",
-   "url": "https://www.caseking.de/en/lian-li-o11-vision-m-pc-case-micro-atx-tempered-glass-black/GELI-995-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-05",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 55.92
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-28",
-   "updated": "2026-11-28",
-   "tags": "gehause lian o11 vision micro atx tempered glass schwarz",
-   "source": "crawler"
-  },
-  {
    "id": "c-be-quiet-pure-loop-3-lx-aio-cooler-360-mm",
    "name": "be quiet! Pure Loop 3 LX AIO Cooler - 360 mm",
    "cat": "Kühlung",
@@ -5871,56 +5665,6 @@
    "seen": "2026-11-28",
    "updated": "2026-11-28",
    "tags": "kuhlung aio-wasserkuhlung quiet pure loop aio cooler 360",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-pure-power-13m-80-plus-gold-netzteil-atx-3-1-pcie-5-l0ho4",
-   "name": "be quiet! Pure Power 13M 80 PLUS Gold Netzteil, ATX 3.1, PCIe 5.1 - 750 Watt, schwarz",
-   "cat": "Netzteile",
-   "price": 94.32,
-   "ref": 117.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/be-quiet-pure-power-13m-80-plus-gold-power-supply-atx-3.1-pcie-5.1-750-watt-black/NEBE-261-B1.html",
-   "url": "https://www.caseking.de/en/be-quiet-pure-power-13m-80-plus-gold-power-supply-atx-3.1-pcie-5.1-750-watt-black/NEBE-261-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-11",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 117.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 94.32
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-28",
-   "updated": "2026-11-28",
-   "tags": "netzteile 750 w quiet pure power 13m plus gold netzteil atx pcie 750 watt schwarz",
    "source": "crawler"
   },
   {
@@ -6907,6 +6651,334 @@
    "seen": "2026-11-28",
    "updated": "2026-11-28",
    "tags": "mainboards intel lga1851 z890 asus rog strix z890 gaming wifi mainboard sockel lga 1851 intel atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-hp-series-3-pro-324pe-led-monitor-60-5-cm-23-8-full-hd-100hz",
+   "name": "HP Series 3 Pro 324pe - LED-Monitor - 60.5 cm (23.8\") - Full HD - 100Hz - IPS - Schwarz (B1GM5AA#ABB)",
+   "cat": "Monitore",
+   "price": 99.47,
+   "ref": 118.76,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/hp-series-3-pro-324pe-led-monitor-60-5-cm-23-8-full-hd-100hz-ips-schwarz-b1gm5aa-abb-100589654/",
+   "url": "https://www.jacob.de/produkt/hp-series-3-pro-324pe-led-monitor-60-5-cm-23-8-full-hd-100hz-ips-schwarz-b1gm5aa-abb-100589654/",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 118.76
+    },
+    {
+     "d": "2026-10-31",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-01",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-02",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-04",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-07",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-09",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-11",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-14",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-17",
+     "p": 118.76
+    },
+    {
+     "d": "2026-11-19",
+     "p": 99.47
+    },
+    {
+     "d": "2026-11-22",
+     "p": 99.47
+    },
+    {
+     "d": "2026-11-25",
+     "p": 99.47
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-28",
+   "updated": "2026-11-28",
+   "tags": "monitore 23,8\" series pro 324pe led monitor full 100hz ips schwarz b1gm5aa abb",
+   "source": "crawler"
+  },
+  {
+   "id": "c-gigabyte-x870e-a-elite-wifi7-mainboard-sockel-am5-amd-x870e-",
+   "name": "Gigabyte X870E A Elite WiFi7 Mainboard, Sockel AM5, AMD X870E, ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 243.92,
+   "ref": 290.98,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/gigabyte-x870e-a-elite-wifi7-mainboard-sockel-am5-amd-x870e-atx-ddr5/MBGB-619-B1.html",
+   "url": "https://www.caseking.de/gigabyte-x870e-a-elite-wifi7-mainboard-sockel-am5-amd-x870e-atx-ddr5/MBGB-619-B1.html",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 290.98
+    },
+    {
+     "d": "2026-10-31",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-01",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-03",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-05",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-07",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-09",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-11",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-13",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-15",
+     "p": 290.98
+    },
+    {
+     "d": "2026-11-18",
+     "p": 304.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 304.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 304.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 304.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 304.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 243.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-28",
+   "updated": "2026-11-28",
+   "tags": "mainboards am5 x870 gigabyte x870e elite wifi7 mainboard sockel am5 amd atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-seasonic-core-gx-80-plus-gold-netzteil-modular-atx-3-1-pcie-",
+   "name": "Seasonic Core GX 80 PLUS Gold Netzteil, modular, ATX 3.1, PCIe 5.1 - 650 Watt, schwarz",
+   "cat": "Netzteile",
+   "price": 79.9,
+   "ref": 94.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/seasonic-core-gx-80-plus-gold-power-supply-modular-atx-3.1-pcie-5.1-650-watt-black/NESE-197.html",
+   "url": "https://www.caseking.de/en/seasonic-core-gx-80-plus-gold-power-supply-modular-atx-3.1-pcie-5.1-650-watt-black/NESE-197.html",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 94.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 94.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 79.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-28",
+   "updated": "2026-11-28",
+   "tags": "netzteile 650 w seasonic core plus gold netzteil modular atx pcie 650 watt schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-montech-nx600-argb-cpu-kuhler",
+   "name": "Montech NX600 ARGB, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 26.9,
+   "ref": 31.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Montech/NX600-ARGB-CPU-K%C3%BChler/html/product/100158853",
+   "url": "https://www.alternate.de/Montech/NX600-ARGB-CPU-K%C3%BChler/html/product/100158853",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 26.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-28",
+   "updated": "2026-11-28",
+   "tags": "kuhlung luftkuhler montech nx600 argb cpu kuhler",
    "source": "crawler"
   }
  ],
