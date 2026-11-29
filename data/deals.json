@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:59:54.317Z",
+ "updated": "2026-11-29T14:30:10.772Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1813,80 +1813,6 @@
    "seen": "2026-11-29",
    "updated": "2026-11-29",
    "tags": "kuhlung luftkuhler alphacool apex cpu cooler am5 socket argb black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-supermicro-h12ssl-c-server-mainboard-atx-socket-sp3-amd-epyc",
-   "name": "Supermicro H12SSL-C Server-Mainboard ATX, Socket SP3, AMD EPYC, DDR4 ECC bis 2 TB",
-   "cat": "Mainboards",
-   "price": 821.85,
-   "ref": 1103.32,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/supermicro-h12ssl-c-server-mainboard-atx-socket-sp3-amd-epyc-ddr4-ecc-bis-2-tb-6484913/",
-   "url": "https://www.jacob.de/produkt/supermicro-h12ssl-c-server-mainboard-atx-socket-sp3-amd-epyc-ddr4-ecc-bis-2-tb-6484913/",
-   "note": "26 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 919.72
-    },
-    {
-     "d": "2026-10-31",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-01",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-02",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-03",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-05",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-07",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-10",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-12",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-14",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-17",
-     "p": 821.85
-    },
-    {
-     "d": "2026-11-20",
-     "p": 821.85
-    },
-    {
-     "d": "2026-11-23",
-     "p": 821.85
-    },
-    {
-     "d": "2026-11-26",
-     "p": 821.85
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-29",
-   "updated": "2026-11-29",
-   "tags": "mainboards supermicro h12ssl server mainboard atx socket sp3 amd epyc ddr4 ecc bis",
    "source": "crawler"
   },
   {
@@ -5558,36 +5484,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-verbatim-vi550-s3-ssd-1-tb-2-5-sata-iii-intern",
-   "name": "Verbatim Vi550 S3 SSD 1 TB 2.5\" SATA III intern",
-   "cat": "SSDs",
-   "price": 123.21,
-   "ref": 146.06,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/verbatim-vi550-s3-ssd-1-tb-2-5-sata-iii-intern-6118334/",
-   "url": "https://www.jacob.de/produkt/verbatim-vi550-s3-ssd-1-tb-2-5-sata-iii-intern-6118334/",
-   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-20",
-     "p": 146.06
-    },
-    {
-     "d": "2026-11-23",
-     "p": 146.06
-    },
-    {
-     "d": "2026-11-26",
-     "p": 123.21
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-11-29",
-   "updated": "2026-11-29",
-   "tags": "ssds sata 1 tb verbatim vi550 ssd sata iii intern",
-   "source": "crawler"
-  },
-  {
    "id": "c-asus-pro-ws-w790e-sage-se-intel-w790-mainboard-sockel-lga-46",
    "name": "ASUS Pro WS W790E-SAGE SE, Intel W790 Mainboard, Sockel LGA 4677, DDR5",
    "cat": "Mainboards",
@@ -6915,6 +6811,170 @@
    "seen": "2026-11-29",
    "updated": "2026-11-29",
    "tags": "gehause lian lancool 216 rgb atx midi tower schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lian-li-edge-gold-850-80-plus-gold-netzteil-pcie-5-1-atx-3-1",
+   "name": "Lian Li EDGE GOLD 850 80 PLUS Gold Netzteil, PCIe 5.1, ATX 3.1 - 850 Watt, schwarz",
+   "cat": "Netzteile",
+   "price": 80.66,
+   "ref": 94.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/lian-li-edge-gold-850-80-plus-gold-power-supply-pcie-5.1-atx-3.1-850-watts-black/NELI-023-A1.html",
+   "url": "https://www.caseking.de/en/lian-li-edge-gold-850-80-plus-gold-power-supply-pcie-5.1-atx-3.1-850-watts-black/NELI-023-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 109.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 109.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 94.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 80.66
+    },
+    {
+     "d": "2026-11-27",
+     "p": 80.66
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-29",
+   "updated": "2026-11-29",
+   "tags": "netzteile 850 w lian edge gold 850 plus netzteil pcie atx watt schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-gigabyte-a620m-h-mainboard-sockel-am5-amd-a620-matx-ddr5",
+   "name": "GIGABYTE A620M H Mainboard, Sockel AM5, AMD A620, mATX, DDR5",
+   "cat": "Mainboards",
+   "price": 65.99,
+   "ref": 77.64,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/gigabyte-a620m-h-mainboard-sockel-am5-amd-a620-matx-ddr5/MBGB-592-A1.html",
+   "url": "https://www.caseking.de/gigabyte-a620m-h-mainboard-sockel-am5-amd-a620-matx-ddr5/MBGB-592-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 77.64
+    },
+    {
+     "d": "2026-10-31",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-01",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-03",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-05",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-07",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-09",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-11",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-13",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-15",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-18",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-20",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-22",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-24",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-27",
+     "p": 77.64
+    },
+    {
+     "d": "2026-11-28",
+     "p": 65.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-11-29",
+   "updated": "2026-11-29",
+   "tags": "mainboards am5 a620 gigabyte a620m mainboard sockel am5 amd a620 matx ddr5",
    "source": "crawler"
   }
  ],
