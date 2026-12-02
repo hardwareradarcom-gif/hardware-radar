@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:14:15.477Z",
+ "updated": "2026-12-02T08:55:18.939Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1102,8 +1102,8 @@
    "price": 139.49,
    "ref": 199.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1148,8 +1148,8 @@
    "price": 174.49,
    "ref": 249.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1682,6 +1682,84 @@
    "source": "crawler"
   },
   {
+   "id": "c-inno3d-geforce-rtx-5060-x3-low-profile-8192-mb-gddr7",
+   "name": "INNO3D GeForce RTX 5060 X3 Low Profile, 8192 MB GDDR7",
+   "cat": "Grafikkarten",
+   "price": 489,
+   "ref": 589,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/inno3d-geforce-rtx-5060-x3-low-profile-8192-mb-gddr7/GCI3-325.html",
+   "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5060-x3-low-profile-8192-mb-gddr7/GCI3-325.html",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 549
+    },
+    {
+     "d": "2026-10-31",
+     "p": 549
+    },
+    {
+     "d": "2026-11-02",
+     "p": 549
+    },
+    {
+     "d": "2026-11-04",
+     "p": 549
+    },
+    {
+     "d": "2026-11-06",
+     "p": 549
+    },
+    {
+     "d": "2026-11-08",
+     "p": 549
+    },
+    {
+     "d": "2026-11-10",
+     "p": 589
+    },
+    {
+     "d": "2026-11-12",
+     "p": 589
+    },
+    {
+     "d": "2026-11-15",
+     "p": 589
+    },
+    {
+     "d": "2026-11-17",
+     "p": 589
+    },
+    {
+     "d": "2026-11-20",
+     "p": 589
+    },
+    {
+     "d": "2026-11-22",
+     "p": 589
+    },
+    {
+     "d": "2026-11-24",
+     "p": 519
+    },
+    {
+     "d": "2026-11-27",
+     "p": 489
+    },
+    {
+     "d": "2026-12-02",
+     "p": 489
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-02",
+   "updated": "2026-12-02",
+   "tags": "grafikkarten geforce rtx 5060 inno3d geforce rtx 5060 low profile 8192 gddr7",
+   "source": "crawler"
+  },
+  {
    "id": "c-hp-series-3-pro-324pe-led-monitor-60-5-cm-23-8-full-hd-100hz",
    "name": "HP Series 3 Pro 324pe - LED-Monitor - 60.5 cm (23.8\") - Full HD - 100Hz - IPS - Schwarz (B1GM5AA#ABB)",
    "cat": "Monitore",
@@ -1756,77 +1834,77 @@
    "source": "crawler"
   },
   {
-   "id": "c-alphacool-core-ddr5-ram-module-2-pieces-black",
-   "name": "Alphacool Core DDR5 RAM module, 2 pieces - black",
-   "cat": "Arbeitsspeicher",
-   "price": 29.66,
-   "ref": 34.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/alphacool-core-ddr5-ram-module-2-pieces-black/WAZU-1146.html",
-   "url": "https://www.caseking.de/en/alphacool-core-ddr5-ram-module-2-pieces-black/WAZU-1146.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "id": "c-lenovo-sk-hynix-ssd-512-gb-m-2-2280-pcie-4-0-x4-nvme",
+   "name": "Lenovo SK Hynix SSD 512 GB M.2 2280 PCIe 4.0 x4 NVMe",
+   "cat": "SSDs",
+   "price": 268.04,
+   "ref": 308.13,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/lenovo-sk-hynix-ssd-512-gb-m-2-2280-pcie-4-0-x4-nvme-9088676/",
+   "url": "https://www.jacob.de/produkt/lenovo-sk-hynix-ssd-512-gb-m-2-2280-pcie-4-0-x4-nvme-9088676/",
+   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
+     "d": "2026-10-30",
+     "p": 354.13
+    },
+    {
      "d": "2026-10-31",
-     "p": 34.9
+     "p": 360.25
     },
     {
      "d": "2026-11-01",
-     "p": 34.9
+     "p": 360.25
     },
     {
-     "d": "2026-11-03",
-     "p": 34.9
+     "d": "2026-11-02",
+     "p": 369.42
     },
     {
-     "d": "2026-11-05",
-     "p": 34.9
+     "d": "2026-11-04",
+     "p": 378.6
     },
     {
      "d": "2026-11-07",
-     "p": 34.9
+     "p": 249.67
     },
     {
-     "d": "2026-11-10",
-     "p": 34.9
+     "d": "2026-11-09",
+     "p": 246.63
     },
     {
      "d": "2026-11-12",
-     "p": 34.9
+     "p": 326.85
     },
     {
      "d": "2026-11-14",
-     "p": 34.9
+     "p": 308.13
     },
     {
      "d": "2026-11-17",
-     "p": 34.9
+     "p": 317.3
     },
     {
-     "d": "2026-11-19",
-     "p": 34.9
+     "d": "2026-11-20",
+     "p": 304.02
     },
     {
-     "d": "2026-11-21",
-     "p": 34.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 29.66
+     "d": "2026-11-22",
+     "p": 295.87
     },
     {
      "d": "2026-11-26",
-     "p": 29.66
+     "p": 326.85
     },
     {
-     "d": "2026-11-29",
-     "p": 29.66
+     "d": "2026-12-02",
+     "p": 268.04
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
    "seen": "2026-12-02",
    "updated": "2026-12-02",
-   "tags": "arbeitsspeicher ddr5 alphacool core ram module pieces black",
+   "tags": "ssds pcie 4.0 512 gb lenovo hynix ssd 512 2280 pcie nvme",
    "source": "crawler"
   },
   {
@@ -2135,162 +2213,6 @@
    "seen": "2026-12-02",
    "updated": "2026-12-02",
    "tags": "gehause lian vector v100 case midi tower atx rgb tempered glass white",
-   "source": "crawler"
-  },
-  {
-   "id": "c-inno3d-geforce-rtx-5070-twin-x2-12288-mb-gddr7",
-   "name": "INNO3D GeForce RTX 5070 Twin X2, 12288 MB GDDR7",
-   "cat": "Grafikkarten",
-   "price": 919,
-   "ref": 1049,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/inno3d-geforce-rtx-5070-twin-x2-12288-mb-gddr7/GCI3-300.html",
-   "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5070-twin-x2-12288-mb-gddr7/GCI3-300.html",
-   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 919
-    },
-    {
-     "d": "2026-10-31",
-     "p": 919
-    },
-    {
-     "d": "2026-11-02",
-     "p": 919
-    },
-    {
-     "d": "2026-11-04",
-     "p": 919
-    },
-    {
-     "d": "2026-11-06",
-     "p": 919
-    },
-    {
-     "d": "2026-11-08",
-     "p": 919
-    },
-    {
-     "d": "2026-11-10",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-12",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-14",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-17",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-19",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-21",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-24",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-26",
-     "p": 919
-    },
-    {
-     "d": "2026-11-29",
-     "p": 919
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-02",
-   "updated": "2026-12-02",
-   "tags": "grafikkarten geforce rtx 5070 inno3d geforce rtx 5070 twin 12288 gddr7",
-   "source": "crawler"
-  },
-  {
-   "id": "c-inno3d-geforce-rtx-5070-twin-x2-oc-12288-mb-gddr7",
-   "name": "INNO3D GeForce RTX 5070 Twin X2 OC, 12288 MB GDDR7",
-   "cat": "Grafikkarten",
-   "price": 919,
-   "ref": 1049,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/inno3d-geforce-rtx-5070-twin-x2-oc-12288-mb-gddr7/GCI3-301.html",
-   "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5070-twin-x2-oc-12288-mb-gddr7/GCI3-301.html",
-   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 949
-    },
-    {
-     "d": "2026-10-31",
-     "p": 949
-    },
-    {
-     "d": "2026-11-02",
-     "p": 949
-    },
-    {
-     "d": "2026-11-04",
-     "p": 949
-    },
-    {
-     "d": "2026-11-06",
-     "p": 949
-    },
-    {
-     "d": "2026-11-08",
-     "p": 949
-    },
-    {
-     "d": "2026-11-10",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-12",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-14",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-17",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-19",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-21",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-24",
-     "p": 1049
-    },
-    {
-     "d": "2026-11-26",
-     "p": 919
-    },
-    {
-     "d": "2026-11-29",
-     "p": 919
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-02",
-   "updated": "2026-12-02",
-   "tags": "grafikkarten geforce rtx 5070 inno3d geforce rtx 5070 twin 12288 gddr7",
    "source": "crawler"
   },
   {

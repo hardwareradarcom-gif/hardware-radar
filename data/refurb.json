@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:14:15.477Z",
+ "updated": "2026-12-02T08:55:18.939Z",
  "products": [
   {
    "id": "r-acer-b246hylbymiprx-23-8-full-hd-1920x1080-display-hdmi-disp",
@@ -4119,6 +4119,25 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "r-dell-optiplex-3070-sff-intel-core-i3-8100-8gb-ram-256gb-ssd-",
+   "cat": "PCs & Workstations",
+   "name": "Dell OptiPlex 3070 SFF, Intel Core i3 8100, 8GB RAM, 256GB SSD Windows 11 Pro",
+   "brand": "Dell",
+   "price": 259,
+   "ship": null,
+   "shop": "it-versand.com",
+   "url": "https://it-versand.com/products/dell-optiplex-3070-sff-intel-core-i3-8100-8gb-ram-256gb-ssd-windows-11-pro-norton-internet-security",
+   "avail": "Auf Lager",
+   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Dell-OptiPlex-3070-SFF-0.jpg?v=1741648575",
+   "hist": [
+    {
+     "d": "2026-12-02",
+     "p": 259
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
    "id": "r-fujitsu-esprimo-q558-intel-core-i5-8400t-8gb-ram-256gb-ssd-w",
    "cat": "PCs & Workstations",
    "name": "Fujitsu Esprimo Q558, Intel Core i5 8400T, 8GB RAM, 256GB SSD, Windows 11 Pro, ESET Internet Security",
@@ -4256,45 +4275,6 @@
     }
    ],
    "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "r-lenovo-thinkcentre-m920t-tower-intel-core-i5-8500-8gb-ram-25",
-   "cat": "PCs & Workstations",
-   "name": "Lenovo ThinkCentre M920t Tower, Intel Core i5 8500, 8GB RAM, 256GB SSD, Nvidia Quadro P620, Windows 11 Pro, ESET Internet Security",
-   "brand": "Lenovo",
-   "price": 279,
-   "ship": null,
-   "shop": "it-versand.com",
-   "url": "https://it-versand.com/products/lenovo-thinkcentre-m920t-tower-intel-core-i5-8500-8gb-ram-256gb-ssd-nvidia-quadro-p620-windows-11-pro-eset-internet-security",
-   "avail": "Auf Lager",
-   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkCentre-M920t-Tower-1.png?v=1770992651",
-   "hist": [
-    {
-     "d": "2026-11-24",
-     "p": 279
-    },
-    {
-     "d": "2026-11-25",
-     "p": 279
-    },
-    {
-     "d": "2026-11-26",
-     "p": 279
-    },
-    {
-     "d": "2026-11-27",
-     "p": 279
-    },
-    {
-     "d": "2026-11-28",
-     "p": 279
-    },
-    {
-     "d": "2026-11-29",
-     "p": 279
-    }
-   ],
-   "firstSeen": "2026-11-24"
   },
   {
    "id": "r-hp-prodesk-400-g4-desktop-mini-intel-core-i5-8500t-8gb-256gb",
@@ -23551,45 +23531,6 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "r-lenovo-thinkpad-x1-yoga-gen3-14-zoll-touch-display-full-hd-c",
-   "cat": "Laptops",
-   "name": "Lenovo ThinkPad X1 Yoga (GEN3) 14 Zoll Touch Display Full HD Core i7 256GB SSD 16GB Windows 11 Pro",
-   "brand": "Lenovo",
-   "price": 389,
-   "ship": null,
-   "shop": "it-versand.com",
-   "url": "https://it-versand.com/products/lenovo-thinkpad-x1-yoga-gen3-14-zoll-touch-display-full-hd-core-i7-256gb-ssd-16gb-windows-11-pro",
-   "avail": "Auf Lager",
-   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkPad-X1-Yoga-GEN3-2.jpg?v=1770996855",
-   "hist": [
-    {
-     "d": "2026-11-24",
-     "p": 389
-    },
-    {
-     "d": "2026-11-25",
-     "p": 389
-    },
-    {
-     "d": "2026-11-26",
-     "p": 389
-    },
-    {
-     "d": "2026-11-27",
-     "p": 389
-    },
-    {
-     "d": "2026-11-28",
-     "p": 389
-    },
-    {
-     "d": "2026-11-29",
-     "p": 389
-    }
-   ],
-   "firstSeen": "2026-11-24"
-  },
-  {
    "id": "r-lenovo-thinkcentre-m720s-sff-intel-core-i5-9400-8gb-ram-256g",
    "cat": "PCs & Workstations",
    "name": "Lenovo ThinkCentre M720s SFF, Intel Core i5 9400, 8GB RAM, 256GB SSD, Windows 11 Pro",
@@ -28366,113 +28307,6 @@
     },
     {
      "d": "2026-12-02",
-     "p": 419
-    }
-   ],
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "id": "r-lenovo-thinkpad-x13-yoga-gen-1-13-3-zoll-touch-display-intel",
-   "cat": "Laptops",
-   "name": "Lenovo ThinkPad X13 Yoga Gen 1 13,3 Zoll Touch Display Intel Core i7 256GB SSD 16GB Windows 11 Pro Webcam",
-   "brand": "Lenovo",
-   "price": 419,
-   "ship": null,
-   "shop": "it-versand.com",
-   "url": "https://it-versand.com/products/lenovo-thinkpad-x13-yoga-gen-1-13-3-zoll-touch-display-intel-core-i7-256gb-ssd-16gb-windows-11-pro-webcam-1",
-   "avail": "Auf Lager",
-   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkPad-X13-Yoga-Gen-1-0_72c575a4-d088-41ec-a785-9a66e4ba6ed5.jpg?v=1770991156",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 419
-    },
-    {
-     "d": "2026-10-31",
-     "p": 419
-    },
-    {
-     "d": "2026-11-01",
-     "p": 419
-    },
-    {
-     "d": "2026-11-02",
-     "p": 419
-    },
-    {
-     "d": "2026-11-03",
-     "p": 419
-    },
-    {
-     "d": "2026-11-04",
-     "p": 419
-    },
-    {
-     "d": "2026-11-05",
-     "p": 419
-    },
-    {
-     "d": "2026-11-06",
-     "p": 419
-    },
-    {
-     "d": "2026-11-10",
-     "p": 419
-    },
-    {
-     "d": "2026-11-16",
-     "p": 419
-    },
-    {
-     "d": "2026-11-17",
-     "p": 419
-    },
-    {
-     "d": "2026-11-18",
-     "p": 419
-    },
-    {
-     "d": "2026-11-19",
-     "p": 419
-    },
-    {
-     "d": "2026-11-20",
-     "p": 419
-    },
-    {
-     "d": "2026-11-21",
-     "p": 419
-    },
-    {
-     "d": "2026-11-22",
-     "p": 419
-    },
-    {
-     "d": "2026-11-23",
-     "p": 419
-    },
-    {
-     "d": "2026-11-24",
-     "p": 419
-    },
-    {
-     "d": "2026-11-25",
-     "p": 419
-    },
-    {
-     "d": "2026-11-26",
-     "p": 419
-    },
-    {
-     "d": "2026-11-27",
-     "p": 419
-    },
-    {
-     "d": "2026-11-28",
-     "p": 419
-    },
-    {
-     "d": "2026-11-29",
      "p": 419
     }
    ],
@@ -51500,145 +51334,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "r-lenovo-thinkpad-l14-gen-3-14-zoll-1920x1080-full-hd-amd-ryze",
-   "cat": "Laptops",
-   "name": "Lenovo ThinkPad L14 Gen 3 14 Zoll 1920x1080 Full HD AMD Ryzen 5 PRO 256GB SSD 16GB Windows 11 Pro Fingerprint",
-   "brand": "Lenovo",
-   "price": 518.99,
-   "ship": null,
-   "shop": "it-versand.com",
-   "url": "https://it-versand.com/products/lenovo-thinkpad-l14-gen-3-14-zoll-1920x1080-full-hd-amd-ryzen-5-pro-256gb-ssd-16gb-windows-11-pro-fingerprint",
-   "avail": "Auf Lager",
-   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkPad-L14-G3-1_a5e0f93c-0c90-4454-877b-6b46e031023a.png?v=1770992248",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 518.99
-    },
-    {
-     "d": "2026-10-31",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-01",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-02",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-03",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-04",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-05",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-06",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-07",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-08",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-09",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-10",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-11",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-12",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-13",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-14",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-15",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-16",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-17",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-18",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-19",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-20",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-21",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-22",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-23",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-24",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-25",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-26",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-27",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-28",
-     "p": 518.99
-    },
-    {
-     "d": "2026-11-29",
-     "p": 518.99
-    }
-   ],
-   "firstSeen": "2026-10-30"
-  },
-  {
    "id": "r-lenovo-thinkpad-p14s-gen-1-14-zoll-1920x1080-full-hd-intel-c",
    "cat": "Laptops",
    "name": "Lenovo ThinkPad P14s Gen 1 14 Zoll 1920x1080 Full HD Intel Core i5 512GB SSD 16GB Windows 11 Pro Nvidia Quadro P520",
@@ -53581,45 +53276,6 @@
     }
    ],
    "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "r-fujitsu-esprimo-p758-intel-core-i5-8400-256gb-ssd-2tb-hdd-16",
-   "cat": "PCs & Workstations",
-   "name": "Fujitsu Esprimo P758 Intel Core i5-8400 256GB SSD + 2TB HDD 16GB Windows 11 Pro DVD Brenner",
-   "brand": "Fujitsu",
-   "price": 519.01,
-   "ship": null,
-   "shop": "it-versand.com",
-   "url": "https://it-versand.com/products/fujitsu-esprimo-p758-intel-core-i5-8400-256gb-ssd-2tb-hdd-16gb-windows-11-pro-dvd-brenner",
-   "avail": "Auf Lager",
-   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Fujitsu-Esprimo-P758-0.jpg?v=1770992053",
-   "hist": [
-    {
-     "d": "2026-11-24",
-     "p": 519.01
-    },
-    {
-     "d": "2026-11-25",
-     "p": 519.01
-    },
-    {
-     "d": "2026-11-26",
-     "p": 519.01
-    },
-    {
-     "d": "2026-11-27",
-     "p": 519.01
-    },
-    {
-     "d": "2026-11-28",
-     "p": 519.01
-    },
-    {
-     "d": "2026-11-29",
-     "p": 519.01
-    }
-   ],
-   "firstSeen": "2026-11-24"
   },
   {
    "id": "r-dell-optiplex-5080-micro-mff-intel-core-i5-10500t-256gb-ssd-",
@@ -70504,6 +70160,25 @@
     }
    ],
    "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "r-lenovo-thinkpad-x1-yoga-gen-6-14-zoll-touch-display-intel-co",
+   "cat": "Laptops",
+   "name": "Lenovo ThinkPad X1 Yoga Gen 6 14 Zoll Touch Display Intel Core i5 512GB SSD 32GB Windows 11 Pro LTE",
+   "brand": "Lenovo",
+   "price": 599,
+   "ship": null,
+   "shop": "it-versand.com",
+   "url": "https://it-versand.com/products/lenovo-thinkpad-x1-yoga-gen-6-14-zoll-touch-display-intel-core-i5-512gb-ssd-32gb-windows-11-pro-lte-2",
+   "avail": "Auf Lager",
+   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkPad-X1-Yoga-Gen-6-2_9a787a16-185d-483e-b532-b102d21ee533.jpg?v=1770990611",
+   "hist": [
+    {
+     "d": "2026-12-02",
+     "p": 599
+    }
+   ],
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "r-hp-prodesk-400-g7-sff-intel-core-i5-10500-512gb-ssd-16gb-win",
@@ -87648,11 +87323,106 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "r-lenovo-thinkpad-x1-yoga-gen-6-14-touch-display-intel-core-i7",
+   "cat": "Laptops",
+   "name": "Lenovo ThinkPad X1 Yoga Gen 6, 14\" Touch Display, Intel Core i7 1185G7, 32GB RAM, 512GB SSD, Webcam, Windows 11 Pro",
+   "brand": "Lenovo",
+   "price": 899,
+   "ship": null,
+   "shop": "it-versand.com",
+   "url": "https://it-versand.com/products/lenovo-thinkpad-x1-yoga-gen-6-14-touch-display-intel-core-i7-1185g7-32gb-ram-512gb-ssd-webcam-windows-11-pro-5",
+   "avail": "Auf Lager",
+   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkPad-X1-Yoga-Gen-6-2_f3662243-33ed-4297-b022-a46fa7f209c1.jpg?v=1770990974",
+   "hist": [
+    {
+     "d": "2026-11-13",
+     "p": 899
+    },
+    {
+     "d": "2026-11-14",
+     "p": 899
+    },
+    {
+     "d": "2026-11-15",
+     "p": 899
+    },
+    {
+     "d": "2026-11-16",
+     "p": 899
+    },
+    {
+     "d": "2026-11-17",
+     "p": 899
+    },
+    {
+     "d": "2026-11-18",
+     "p": 899
+    },
+    {
+     "d": "2026-11-19",
+     "p": 899
+    },
+    {
+     "d": "2026-11-20",
+     "p": 899
+    },
+    {
+     "d": "2026-11-21",
+     "p": 899
+    },
+    {
+     "d": "2026-11-22",
+     "p": 899
+    },
+    {
+     "d": "2026-11-23",
+     "p": 899
+    },
+    {
+     "d": "2026-11-24",
+     "p": 899
+    },
+    {
+     "d": "2026-11-25",
+     "p": 899
+    },
+    {
+     "d": "2026-11-26",
+     "p": 899
+    },
+    {
+     "d": "2026-11-27",
+     "p": 899
+    },
+    {
+     "d": "2026-11-28",
+     "p": 899
+    },
+    {
+     "d": "2026-11-29",
+     "p": 899
+    },
+    {
+     "d": "2026-11-30",
+     "p": 899
+    },
+    {
+     "d": "2026-12-01",
+     "p": 899
+    },
+    {
+     "d": "2026-12-02",
+     "p": 899
+    }
+   ],
+   "firstSeen": "2026-11-13"
+  },
+  {
    "id": "r-hp-elitebook-850-g8-15-6-fhd-display-intel-core-i5-1145g7-32",
    "cat": "Laptops",
    "name": "HP EliteBook 850 G8, 15,6\" FHD Display, Intel Core i5 1145G7, 32GB RAM, 1TB SSD, Webcam, Windows 11 Pro",
    "brand": "HP",
-   "price": 889,
+   "price": 919,
    "ship": null,
    "shop": "it-versand.com",
    "url": "https://it-versand.com/products/hp-elitebook-850-g8-15-6-fhd-display-intel-core-i5-1145g7-16gb-ram-256gb-ssd-webcam-windows-11-pro-kopie",
@@ -87766,104 +87536,13 @@
     {
      "d": "2026-12-01",
      "p": 889
-    }
-   ],
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "id": "r-lenovo-thinkpad-x1-yoga-gen-6-14-touch-display-intel-core-i7",
-   "cat": "Laptops",
-   "name": "Lenovo ThinkPad X1 Yoga Gen 6, 14\" Touch Display, Intel Core i7 1185G7, 32GB RAM, 512GB SSD, Webcam, Windows 11 Pro",
-   "brand": "Lenovo",
-   "price": 899,
-   "ship": null,
-   "shop": "it-versand.com",
-   "url": "https://it-versand.com/products/lenovo-thinkpad-x1-yoga-gen-6-14-touch-display-intel-core-i7-1185g7-32gb-ram-512gb-ssd-webcam-windows-11-pro-5",
-   "avail": "Auf Lager",
-   "img": "https://cdn.shopify.com/s/files/1/0876/1792/9526/files/Lenovo-ThinkPad-X1-Yoga-Gen-6-2_f3662243-33ed-4297-b022-a46fa7f209c1.jpg?v=1770990974",
-   "hist": [
-    {
-     "d": "2026-11-13",
-     "p": 899
-    },
-    {
-     "d": "2026-11-14",
-     "p": 899
-    },
-    {
-     "d": "2026-11-15",
-     "p": 899
-    },
-    {
-     "d": "2026-11-16",
-     "p": 899
-    },
-    {
-     "d": "2026-11-17",
-     "p": 899
-    },
-    {
-     "d": "2026-11-18",
-     "p": 899
-    },
-    {
-     "d": "2026-11-19",
-     "p": 899
-    },
-    {
-     "d": "2026-11-20",
-     "p": 899
-    },
-    {
-     "d": "2026-11-21",
-     "p": 899
-    },
-    {
-     "d": "2026-11-22",
-     "p": 899
-    },
-    {
-     "d": "2026-11-23",
-     "p": 899
-    },
-    {
-     "d": "2026-11-24",
-     "p": 899
-    },
-    {
-     "d": "2026-11-25",
-     "p": 899
-    },
-    {
-     "d": "2026-11-26",
-     "p": 899
-    },
-    {
-     "d": "2026-11-27",
-     "p": 899
-    },
-    {
-     "d": "2026-11-28",
-     "p": 899
-    },
-    {
-     "d": "2026-11-29",
-     "p": 899
-    },
-    {
-     "d": "2026-11-30",
-     "p": 899
-    },
-    {
-     "d": "2026-12-01",
-     "p": 899
     },
     {
      "d": "2026-12-02",
-     "p": 899
+     "p": 919
     }
    ],
-   "firstSeen": "2026-11-13"
+   "firstSeen": "2026-11-05"
   },
   {
    "id": "r-dell-latitude-5430-rugged-14-touch-display-intel-core-i5-114",
