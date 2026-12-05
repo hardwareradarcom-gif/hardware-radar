@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:18:47.866Z",
+ "updated": "2026-12-05T22:47:00.593Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -2034,7 +2034,7 @@
   {
    "id": "c-asus-proart-lc-420-aio-cooler-black",
    "name": "ASUS ProArt LC 420 AIO Cooler - black",
-   "cat": "Prozessoren",
+   "cat": "Kühlung",
    "price": 268.59,
    "ref": 319.9,
    "shop": "Conrad",
@@ -2106,7 +2106,7 @@
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
    "seen": "2026-12-05",
    "updated": "2026-12-05",
-   "tags": "prozessoren asus proart 420 aio cooler black",
+   "tags": "kuhlung aio-wasserkuhlung asus proart 420 aio cooler black",
    "source": "crawler"
   },
   {
@@ -2756,6 +2756,88 @@
    "source": "crawler"
   },
   {
+   "id": "c-be-quiet-light-base-600-lx-midi-tower-tempered-glass-argb-sc",
+   "name": "be quiet! Light Base 600 LX Midi-Tower, Tempered Glass, ARGB - schwarz",
+   "cat": "Gehäuse",
+   "price": 118.91,
+   "ref": 139.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-light-base-600-lx-pc-case-mid-tower-tempered-glass-argb-black/GEBQ-086-A1.html",
+   "url": "https://www.caseking.de/en/be-quiet-light-base-600-lx-pc-case-mid-tower-tempered-glass-argb-black/GEBQ-086-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 139.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 139.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 118.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": "gehause quiet light base 600 midi tower tempered glass argb schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-lian-li-sx-series-80-plus-platinum-netzteil-vollmodular-pcie",
    "name": "Lian Li SX Series 80 PLUS Platinum Netzteil, vollmodular, PCIe 5.1, ATX 3.1 - 1.200 Watt, weiß",
    "cat": "Netzteile",
@@ -3023,6 +3105,92 @@
    "seen": "2026-12-05",
    "updated": "2026-12-05",
    "tags": "netzteile 850 w quiet dark power plus titanium netzteil atx pcie 850 watt",
+   "source": "crawler"
+  },
+  {
+   "id": "c-intel-core-i5-12600k-3-70-ghz-alder-lake-s-sockel-1700-boxed",
+   "name": "Intel Core i5-12600K 3,70 GHz (Alder Lake-S) Sockel 1700 - boxed",
+   "cat": "Prozessoren",
+   "price": 169.91,
+   "ref": 199.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/intel-core-i5-12600k-3.70-ghz-alder-lake-s-socket-1700-boxed/HPIT-743-B1.html",
+   "url": "https://www.caseking.de/en/intel-core-i5-12600k-3.70-ghz-alder-lake-s-socket-1700-boxed/HPIT-743-B1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 199.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 199.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 199.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 169.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": "prozessoren intel lga1700 intel core 12600k ghz alder lake sockel 1700 boxed",
    "source": "crawler"
   },
   {
