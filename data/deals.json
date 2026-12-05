@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:23:56.511Z",
+ "updated": "2026-12-05T01:45:26.101Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1022,6 +1022,114 @@
    "id": "xiaomi-g24i"
   },
   {
+   "id": "c-b-ware-b1-asus-tuf-gaming-1000w-gold-80-plus-gold-netzteil-m",
+   "name": "B-Ware B1 - ASUS TUF Gaming 1000W Gold, 80 PLUS Gold Netzteil, modular - 1000 Watt, weiß",
+   "cat": "Netzteile",
+   "price": 91.92,
+   "ref": 147.92,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-1000w-gold-white-edition/NEAS-033-B1.html",
+   "url": "https://www.caseking.de/en/asus-tuf-gaming-1000w-gold-white-edition/NEAS-033-B1.html",
+   "note": "38 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-25",
+     "p": 147.92
+    },
+    {
+     "d": "2026-11-27",
+     "p": 147.92
+    },
+    {
+     "d": "2026-12-04",
+     "p": 91.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": "netzteile 1000 w+ ware asus tuf gaming 1000w gold plus netzteil modular 1000 watt weiss",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-h610m-e-csm-intel-h610-mainboard-sockel-lga1700-d",
+   "name": "ASUS Prime H610M-E-CSM, Intel H610 Mainboard - Sockel LGA1700, DDR5",
+   "cat": "Mainboards",
+   "price": 69.9,
+   "ref": 104.34,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-h610m-e-csm-intel-h610-motherboard-lga1700-socket-ddr5/MBAS-758.html",
+   "url": "https://www.caseking.de/en/asus-prime-h610m-e-csm-intel-h610-motherboard-lga1700-socket-ddr5/MBAS-758.html",
+   "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-01",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-03",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-05",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-07",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-09",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-11",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-13",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-15",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-18",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-20",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-22",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-25",
+     "p": 104.34
+    },
+    {
+     "d": "2026-11-27",
+     "p": 104.34
+    },
+    {
+     "d": "2026-12-05",
+     "p": 69.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": "mainboards intel lga1700 h610 asus prime h610m csm intel h610 mainboard sockel lga1700 ddr5",
+   "source": "crawler"
+  },
+  {
    "id": "c-seasonic-prime-fanless-tx-netzteil-80-plus-titanium-modular-",
    "name": "Seasonic Prime Fanless TX Netzteil, 80 PLUS Titanium, modular - 700 Watt",
    "cat": "Netzteile",
@@ -1106,8 +1214,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 650 w seasonic prime fanless netzteil plus titanium modular 700 watt",
    "source": "crawler"
   },
@@ -1184,177 +1292,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "mainboards am5 a620 asus tuf gaming a620m plus amd a620 mainboard sockel am5 ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-supermicro-h12ssl-c-server-mainboard-atx-socket-sp3-amd-epyc",
-   "name": "Supermicro H12SSL-C Server-Mainboard ATX, Socket SP3, AMD EPYC, DDR4 ECC bis 2 TB",
-   "cat": "Mainboards",
-   "price": 821.85,
-   "ref": 1103.32,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/supermicro-h12ssl-c-server-mainboard-atx-socket-sp3-amd-epyc-ddr4-ecc-bis-2-tb-6484913/",
-   "url": "https://www.jacob.de/produkt/supermicro-h12ssl-c-server-mainboard-atx-socket-sp3-amd-epyc-ddr4-ecc-bis-2-tb-6484913/",
-   "note": "26 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 919.72
-    },
-    {
-     "d": "2026-10-31",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-01",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-02",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-03",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-05",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-07",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-10",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-12",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-14",
-     "p": 1103.32
-    },
-    {
-     "d": "2026-11-17",
-     "p": 821.85
-    },
-    {
-     "d": "2026-11-20",
-     "p": 821.85
-    },
-    {
-     "d": "2026-11-23",
-     "p": 821.85
-    },
-    {
-     "d": "2026-11-26",
-     "p": 821.85
-    },
-    {
-     "d": "2026-12-04",
-     "p": 821.85
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "mainboards supermicro h12ssl server mainboard atx socket sp3 amd epyc ddr4 ecc bis",
-   "source": "crawler"
-  },
-  {
-   "id": "c-western-digital-blue-sa510-m-2-ssd-sata-6g-1-tb",
-   "name": "Western Digital Blue SA510 M.2 SSD, SATA 6G - 1 TB",
-   "cat": "SSDs",
-   "price": 157.16,
-   "ref": 199.91,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/western-digital-blue-sa510-m.2-ssd-sata-6g-1-tb/SSWD-068-B1.html",
-   "url": "https://www.caseking.de/en/western-digital-blue-sa510-m.2-ssd-sata-6g-1-tb/SSWD-068-B1.html",
-   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 199.91
-    },
-    {
-     "d": "2026-10-31",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-02",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-04",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-06",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-08",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-10",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-12",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-15",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-17",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-20",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-22",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-24",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-25",
-     "p": 159.92
-    },
-    {
-     "d": "2026-11-26",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-27",
-     "p": 159.92
-    },
-    {
-     "d": "2026-12-01",
-     "p": 199.91
-    },
-    {
-     "d": "2026-12-04",
-     "p": 157.16
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "ssds sata 1 tb western digital blue sa510 ssd sata",
    "source": "crawler"
   },
   {
@@ -1446,8 +1386,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 650 w quiet pure power netzteil plus gold atx pcie 650 watt",
    "source": "crawler"
   },
@@ -1536,8 +1476,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 650 w lian series plus bronze netzteil teilmodular pcie atx 650 watt schwarz",
    "source": "crawler"
   },
@@ -1610,8 +1550,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile bis 600 w silverstone sst tx500 tfx netzteil plus gold 500 watt",
    "source": "crawler"
   },
@@ -1700,117 +1640,87 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "kuhlung luftkuhler bequiet pure rock pro black cpu kuhler mit lufter",
    "source": "crawler"
   },
   {
-   "id": "c-thermaltake-lcgs-toughliquid-ultra-280-rgb-aio-wasserkuhlung",
-   "name": "Thermaltake LCGS TOUGHLIQUID Ultra 280 RGB AIO Wasserkühlung",
-   "cat": "Kühlung",
-   "price": 139.49,
-   "ref": 169.7,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
+   "id": "c-asus-pro-a620m-dash-csm-amd-a620-motherboard-socket-am5-ddr5",
+   "name": "ASUS Pro A620M-DASH-CSM, AMD A620 motherboard, Socket AM5, DDR5",
+   "cat": "Mainboards",
+   "price": 84.9,
+   "ref": 104.77,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/asus-pro-a620m-dash-csm-amd-a620-mainboard-sockel-socket-am5-ddr5/MBAS-761.html",
+   "url": "https://www.caseking.de/asus-pro-a620m-dash-csm-amd-a620-mainboard-sockel-socket-am5-ddr5/MBAS-761.html",
+   "note": "19 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-11-26",
-     "p": 199.9
+     "d": "2026-10-30",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-01",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-03",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-05",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-07",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-09",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-11",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-13",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-15",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-18",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-20",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-22",
+     "p": 104.77
+    },
+    {
+     "d": "2026-11-25",
+     "p": 104.77
     },
     {
      "d": "2026-11-27",
-     "p": 199.9
+     "p": 104.77
     },
     {
-     "d": "2026-11-28",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 139.49
-    },
-    {
-     "d": "2026-12-01",
-     "p": 139.49
-    },
-    {
-     "d": "2026-12-02",
-     "p": 139.49
-    },
-    {
-     "d": "2026-12-03",
-     "p": 139.49
-    },
-    {
-     "d": "2026-12-04",
-     "p": 139.49
+     "d": "2026-12-05",
+     "p": 84.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 280 rgb aio wasserkuhlung",
-   "source": "crawler"
-  },
-  {
-   "id": "c-thermaltake-lcgs-toughliquid-ultra-420-rgb-aio-wasserkuhlung",
-   "name": "Thermaltake LCGS TOUGHLIQUID Ultra 420 RGB AIO Wasserkühlung",
-   "cat": "Kühlung",
-   "price": 174.49,
-   "ref": 212.2,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 174.49
-    },
-    {
-     "d": "2026-12-01",
-     "p": 174.49
-    },
-    {
-     "d": "2026-12-02",
-     "p": 174.49
-    },
-    {
-     "d": "2026-12-03",
-     "p": 174.49
-    },
-    {
-     "d": "2026-12-04",
-     "p": 174.49
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 420 rgb aio wasserkuhlung",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": "mainboards am5 a620 asus pro a620m dash csm amd a620 motherboard socket am5 ddr5",
    "source": "crawler"
   },
   {
@@ -1886,8 +1796,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "grafikkarten geforce rtx 5060 inno3d geforce rtx 5060 low profile 8192 gddr7",
    "source": "crawler"
   },
@@ -1976,9 +1886,103 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "kuhlung luftkuhler bequiet dark rock pro cpu kuhler passiv 135 2000 min",
+   "source": "crawler"
+  },
+  {
+   "id": "c-western-digital-blue-sa510-m-2-ssd-sata-6g-1-tb",
+   "name": "Western Digital Blue SA510 M.2 SSD, SATA 6G - 1 TB",
+   "cat": "SSDs",
+   "price": 166.41,
+   "ref": 199.91,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/western-digital-blue-sa510-m.2-ssd-sata-6g-1-tb/SSWD-068-A1.html",
+   "url": "https://www.caseking.de/western-digital-blue-sa510-m.2-ssd-sata-6g-1-tb/SSWD-068-A1.html",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 199.91
+    },
+    {
+     "d": "2026-10-31",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-02",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-04",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-06",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-08",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-10",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-12",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-15",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-17",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-20",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-22",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-24",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-25",
+     "p": 159.92
+    },
+    {
+     "d": "2026-11-26",
+     "p": 199.91
+    },
+    {
+     "d": "2026-11-27",
+     "p": 159.92
+    },
+    {
+     "d": "2026-12-01",
+     "p": 199.91
+    },
+    {
+     "d": "2026-12-04",
+     "p": 157.16
+    },
+    {
+     "d": "2026-12-05",
+     "p": 166.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": "ssds sata 1 tb western digital blue sa510 ssd sata",
    "source": "crawler"
   },
   {
@@ -2006,8 +2010,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "arbeitsspeicher ddr4 16 gb renkforce tuning kit intel core 12400 ghz ddr4 ram pcie micro atx",
    "source": "crawler"
   },
@@ -2165,11 +2169,15 @@
     {
      "d": "2026-12-04",
      "p": 302.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 302.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "ssds pcie 4.0 2 tb sandisk black sn770m ssd 2tb 2230 pcie gen4 nvme ware internes solid state module",
    "source": "crawler"
   },
@@ -2242,8 +2250,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "kuhlung aio-wasserkuhlung asus proart 420 aio cooler black",
    "source": "crawler"
   },
@@ -2320,8 +2328,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "grafikkarten geforce rtx 5090 zotac gaming geforce rtx 5090 solid white edition 32768 gddr7",
    "source": "crawler"
   },
@@ -2366,8 +2374,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "arbeitsspeicher ddr5 32 gb renkforce tuning kit amd ryzen 9800x3d ghz ddr5 ram atx",
    "source": "crawler"
   },
@@ -2432,8 +2440,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "gehause jonsbo mini tower micro atx weiss",
    "source": "crawler"
   },
@@ -2534,8 +2542,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile bis 600 w quiet system power plus bronze netzteil atx pcie 450 watt schwarz",
    "source": "crawler"
   },
@@ -2628,8 +2636,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 1000 w+ montech century plus gold netzteil vollmodular atx pcie 050 watt",
    "source": "crawler"
   },
@@ -2718,8 +2726,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 850 w phanteks amp 850w plus gold netzteil pcie atx 850 watt schwarz",
    "source": "crawler"
   },
@@ -2812,8 +2820,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 1000 w+ lian series plus platinum netzteil vollmodular pcie atx 200 watt weiss",
    "source": "crawler"
   },
@@ -2894,8 +2902,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile sfx silverstone sst sx700 netzteil plus platinum modular 700 watt",
    "source": "crawler"
   },
@@ -2988,8 +2996,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 850 w quiet dark power plus titanium netzteil atx pcie 850 watt",
    "source": "crawler"
   },
@@ -3018,8 +3026,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "arbeitsspeicher ddr4 16 gb renkforce tuning kit intel core 14600k ghz ddr4 ram micro atx",
    "source": "crawler"
   },
@@ -3064,8 +3072,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "arbeitsspeicher ddr4 renkforce tuning kit intel core 12400 ghz ram pcie nvme micro atx",
    "source": "crawler"
   },
@@ -3154,151 +3162,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile 850 w seasonic g12 plus gold netzteil 850 watt schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-th360-v3-argb-aio-wasserkuhlung-black",
-   "name": "TH360 V3 ARGB AIO Wasserkühlung - Black",
-   "cat": "Kühlung",
-   "price": 75.77,
-   "ref": 87.34,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835",
-   "url": "https://lcgs.thermaltake.de/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 79.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 79.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 79.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 79.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 94.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 75.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung th360 argb aio wasserkuhlung black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-verbatim-vi550-s3-ssd-1-tb-2-5-sata-iii-intern",
-   "name": "Verbatim Vi550 S3 SSD 1 TB 2.5\" SATA III intern",
-   "cat": "SSDs",
-   "price": 126.77,
-   "ref": 146.06,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/verbatim-vi550-s3-ssd-1-tb-2-5-sata-iii-intern-6118334/",
-   "url": "https://www.jacob.de/produkt/verbatim-vi550-s3-ssd-1-tb-2-5-sata-iii-intern-6118334/",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-20",
-     "p": 146.06
-    },
-    {
-     "d": "2026-11-23",
-     "p": 146.06
-    },
-    {
-     "d": "2026-11-26",
-     "p": 123.21
-    },
-    {
-     "d": "2026-12-04",
-     "p": 126.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "ssds sata 1 tb verbatim vi550 ssd sata iii intern",
-   "source": "crawler"
-  },
-  {
-   "id": "c-th360-s-v3-argb-aio-wasserkuhlung-segment-lcd-display-black",
-   "name": "TH360-S V3 ARGB AIO Wasserkühlung - Segment-LCD-Display - Black",
-   "cat": "Kühlung",
-   "price": 83.77,
-   "ref": 96.34,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515",
-   "url": "https://lcgs.thermaltake.de/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 87.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 87.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 87.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 87.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 104.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 83.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung th360 argb aio wasserkuhlung segment lcd display black",
    "source": "crawler"
   },
   {
@@ -3378,8 +3244,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile sfx sharkoon rebel p20 1000w netzteil",
    "source": "crawler"
   },
@@ -3424,8 +3290,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "arbeitsspeicher ddr4 renkforce tuning kit amd ryzen 5500 ghz ram micro atx",
    "source": "crawler"
   },
@@ -3502,8 +3368,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "grafikkarten geforce rtx 5060 ti zotac gaming geforce rtx 5060 amp 16384 gddr7",
    "source": "crawler"
   },
@@ -3576,341 +3442,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "ssds pcie 4.0 512 gb lenovo hynix ssd 512 2280 pcie nvme",
-   "source": "crawler"
-  },
-  {
-   "id": "c-th240-v3-argb-aio-wasserkuhlung-black",
-   "name": "TH240 V3 ARGB AIO Wasserkühlung - Black",
-   "cat": "Kühlung",
-   "price": 71.77,
-   "ref": 80.84,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
-   "url": "https://lcgs.thermaltake.de/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
-   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 71.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 71.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 71.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 71.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 89.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 89.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 89.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 71.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung th240 argb aio wasserkuhlung black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-th240-s-v3-argb-aio-wasserkuhlung-segment-lcd-display-black",
-   "name": "TH240-S V3 ARGB AIO Wasserkühlung - Segment-LCD-Display - Black",
-   "cat": "Kühlung",
-   "price": 79.77,
-   "ref": 89.84,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139",
-   "url": "https://lcgs.thermaltake.de/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139",
-   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 79.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 79.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 79.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 79.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 79.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung th240 argb aio wasserkuhlung segment lcd display black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-th360-v3-ultra-argb-aio-wasserkuhlung-lcd-display-black",
-   "name": "TH360 V3 Ultra ARGB AIO Wasserkühlung - LCD-Display - Black",
-   "cat": "Kühlung",
-   "price": 127.77,
-   "ref": 143.84,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051",
-   "url": "https://lcgs.thermaltake.de/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051",
-   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 127.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 127.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 127.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 127.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 159.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 159.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 159.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 127.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung th360 ultra argb aio wasserkuhlung lcd display black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-magcurve-360-ultra-argb-aio-wasserkuhlung-amoled-display-bla",
-   "name": "MAGCurve 360 Ultra ARGB AIO Wasserkühlung - AMOLED-Display - Black",
-   "cat": "Kühlung",
-   "price": 279.77,
-   "ref": 314.83,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123",
-   "url": "https://lcgs.thermaltake.de/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123",
-   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 279.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 279.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 279.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 279.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 349.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 349.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 349.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 279.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "kuhlung aio-wasserkuhlung magcurve 360 ultra argb aio wasserkuhlung amoled display black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-transcend-115s-ssd-500-gb-m-2-2280-pcie-gen3-x4-nvme",
-   "name": "Transcend 115S SSD 500 GB M.2 2280 PCIe Gen3 x4 NVMe",
-   "cat": "SSDs",
-   "price": 121.9,
-   "ref": 136.05,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/transcend-115s-ssd-500-gb-m-2-2280-pcie-gen3-x4-nvme-8484293/",
-   "url": "https://www.jacob.de/produkt/transcend-115s-ssd-500-gb-m-2-2280-pcie-gen3-x4-nvme-8484293/",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-20",
-     "p": 136.05
-    },
-    {
-     "d": "2026-11-23",
-     "p": 136.05
-    },
-    {
-     "d": "2026-11-26",
-     "p": 119.99
-    },
-    {
-     "d": "2026-12-04",
-     "p": 121.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "ssds nvme 500 gb transcend 115s ssd 500 2280 pcie gen3 nvme",
-   "source": "crawler"
-  },
-  {
-   "id": "c-seasonic-focus-gx-80-plus-gold-netzteil-modular-1000-watt-we",
-   "name": "Seasonic Focus GX 80 PLUS Gold Netzteil, modular - 1000 Watt, weiß",
-   "cat": "Netzteile",
-   "price": 174.9,
-   "ref": 194.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/seasonic-focus-gx-80-plus-gold-power-supply-modular-1000-watts-white/NESE-178.html",
-   "url": "https://www.caseking.de/en/seasonic-focus-gx-80-plus-gold-power-supply-modular-1000-watts-white/NESE-178.html",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 214.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 214.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 214.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 174.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 174.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 174.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 174.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 174.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 174.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "netzteile 1000 w+ seasonic focus plus gold netzteil modular 1000 watt weiss",
    "source": "crawler"
   },
   {
@@ -4010,8 +3544,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "mainboards intel lga1700 b760 asus prime b760m intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
@@ -4040,95 +3574,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
+   "seen": "2026-12-05",
+   "updated": "2026-12-05",
    "tags": "netzteile dell nfx6t server netzteil plus bronze",
-   "source": "crawler"
-  },
-  {
-   "id": "c-gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16384-mb-gddr7",
-   "name": "GIGABYTE GeForce RTX 5080 Aero OC SFF 16G, 16384 MB GDDR7",
-   "cat": "Grafikkarten",
-   "price": 2249.1,
-   "ref": 2499,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16384-mb-gddr7/GCGB-550-A1.html",
-   "url": "https://www.caseking.de/en/gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16384-mb-gddr7/GCGB-550-A1.html",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 2149
-    },
-    {
-     "d": "2026-10-30",
-     "p": 2149
-    },
-    {
-     "d": "2026-10-31",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-01",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-03",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-05",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-07",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-09",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-12",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-14",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-16",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-19",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-21",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-23",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-26",
-     "p": 2499
-    },
-    {
-     "d": "2026-11-28",
-     "p": 2499
-    },
-    {
-     "d": "2026-12-02",
-     "p": 2249.1
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-04",
-   "updated": "2026-12-04",
-   "tags": "grafikkarten geforce rtx 5080 gigabyte geforce rtx 5080 aero sff 16g 16384 gddr7",
    "source": "crawler"
   }
  ],
