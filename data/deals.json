@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:53:43.742Z",
+ "updated": "2026-12-06T23:17:49.708Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1134,68 +1134,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-thermaltake-lcgs-th280-v2-ultra-argb-aio-wasserkuhlung-lcd-d",
-   "name": "Thermaltake LCGS TH280 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
-   "cat": "Kühlung",
-   "price": 69.9,
-   "ref": 109.9,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-ultra-argb-aio-wasserkuhlung-lcd-display?variant=56159136874835",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-ultra-argb-aio-wasserkuhlung-lcd-display?variant=56159136874835",
-   "note": "36 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-06",
-     "p": 69.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 ultra argb aio wasserkuhlung lcd display",
-   "source": "crawler"
-  },
-  {
    "id": "c-asus-prime-h610m-e-csm-intel-h610-mainboard-sockel-lga1700-d",
    "name": "ASUS Prime H610M-E-CSM, Intel H610 Mainboard - Sockel LGA1700, DDR5",
    "cat": "Mainboards",
@@ -1442,6 +1380,52 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-rog-ryuo-iv-360-argb-all-in-one-cpu-wasserkuhlung-6-67-",
+   "name": "ASUS ROG RYUO IV 360 ARGB All-in-One CPU-Wasserkühlung 6,67\" AMOLED Schwarz",
+   "cat": "Kühlung",
+   "price": 305.56,
+   "ref": 412.86,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/asus-rog-ryuo-iv-360-argb-all-in-one-cpu-wasserkuehlung-6-67-amoled-schwarz-100692720/",
+   "url": "https://www.jacob.de/produkt/asus-rog-ryuo-iv-360-argb-all-in-one-cpu-wasserkuehlung-6-67-amoled-schwarz-100692720/",
+   "note": "26 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-12",
+     "p": 412.86
+    },
+    {
+     "d": "2026-11-15",
+     "p": 412.86
+    },
+    {
+     "d": "2026-11-17",
+     "p": 412.86
+    },
+    {
+     "d": "2026-11-20",
+     "p": 412.86
+    },
+    {
+     "d": "2026-11-23",
+     "p": 355.56
+    },
+    {
+     "d": "2026-11-26",
+     "p": 355.56
+    },
+    {
+     "d": "2026-12-06",
+     "p": 305.56
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "kuhlung aio-wasserkuhlung asus rog ryuo 360 argb all one cpu wasserkuhlung amoled schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fur-prozessorkuhl",
    "name": "Noctua SecuFirm2 NM-i17xx-MP83 Upgrade-Kit für Prozessorkühler (LGA1700) Silber",
    "cat": "Kühlung",
@@ -1481,68 +1465,6 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "kuhlung luftkuhler noctua secufirm2 i17xx mp83 upgrade kit fur prozessorkuhler lga1700 silber",
-   "source": "crawler"
-  },
-  {
-   "id": "c-thermaltake-lcgs-la360-argb-aio-wasserkuhlung",
-   "name": "Thermaltake LCGS LA360 ARGB AIO Wasserkühlung",
-   "cat": "Kühlung",
-   "price": 49.9,
-   "ref": 62.77,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-la360-argb-aio-wasserkuhlung?variant=56158754996563",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-la360-argb-aio-wasserkuhlung?variant=56158754996563",
-   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 62.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 62.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 62.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 62.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 69.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 69.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 69.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 62.77
-    },
-    {
-     "d": "2026-12-05",
-     "p": 62.77
-    },
-    {
-     "d": "2026-12-06",
-     "p": 49.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs la360 argb aio wasserkuhlung",
    "source": "crawler"
   },
   {
@@ -1801,6 +1723,84 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "netzteile bis 600 w silverstone sst tx500 tfx netzteil plus gold 500 watt",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schw",
+   "name": "Lenovo Legion R27s 27\" Full HD IPS Gaming-Monitor 144 Hz Schwarz",
+   "cat": "Monitore",
+   "price": 96,
+   "ref": 119.57,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schwarz-100701343/",
+   "url": "https://www.jacob.de/produkt/lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schwarz-100701343/",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 127.27
+    },
+    {
+     "d": "2026-10-31",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-01",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-02",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-03",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-05",
+     "p": 149.35
+    },
+    {
+     "d": "2026-11-08",
+     "p": 111.88
+    },
+    {
+     "d": "2026-11-10",
+     "p": 111.88
+    },
+    {
+     "d": "2026-11-13",
+     "p": 97.81
+    },
+    {
+     "d": "2026-11-15",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-18",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-21",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-23",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-26",
+     "p": 96
+    },
+    {
+     "d": "2026-12-06",
+     "p": 96
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "monitore 27\" lenovo legion r27s full ips gaming monitor 144 schwarz",
    "source": "crawler"
   },
   {
@@ -2381,72 +2381,6 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "arbeitsspeicher ddr5 32 gb renkforce tuning kit amd ryzen 9800x3d ghz ddr5 ram atx",
-   "source": "crawler"
-  },
-  {
-   "id": "c-jonsbo-c6-pc-gehause-mini-tower-micro-atx-weiss",
-   "name": "Jonsbo C6 PC-Gehäuse, Mini-Tower, Micro-ATX - weiß",
-   "cat": "Gehäuse",
-   "price": 38.16,
-   "ref": 44.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-white/GEJB-125-A1.html",
-   "url": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-white/GEJB-125-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-05",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 44.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 38.16
-    },
-    {
-     "d": "2026-11-27",
-     "p": 38.16
-    },
-    {
-     "d": "2026-12-04",
-     "p": 38.16
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "gehause jonsbo mini tower micro atx weiss",
    "source": "crawler"
   },
   {
@@ -3407,6 +3341,84 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "grafikkarten geforce rtx 5090 zotac gaming geforce rtx 5090 solid white edition 32768 gddr7",
+   "source": "crawler"
+  },
+  {
+   "id": "c-kingston-fury-beast-32-gb-ddr5-dimm-6000-mhz-cl30-weiss",
+   "name": "Kingston FURY Beast 32 GB DDR5 DIMM 6000 MHz CL30 Weiß",
+   "cat": "Arbeitsspeicher",
+   "price": 707.75,
+   "ref": 800.58,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/kingston-fury-beast-32-gb-ddr5-dimm-6000-mhz-cl30-weiss-100514595/",
+   "url": "https://www.jacob.de/produkt/kingston-fury-beast-32-gb-ddr5-dimm-6000-mhz-cl30-weiss-100514595/",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 788.76
+    },
+    {
+     "d": "2026-10-31",
+     "p": 788.76
+    },
+    {
+     "d": "2026-11-01",
+     "p": 788.76
+    },
+    {
+     "d": "2026-11-02",
+     "p": 788.76
+    },
+    {
+     "d": "2026-11-03",
+     "p": 789.55
+    },
+    {
+     "d": "2026-11-05",
+     "p": 784.73
+    },
+    {
+     "d": "2026-11-08",
+     "p": 788.07
+    },
+    {
+     "d": "2026-11-10",
+     "p": 787.19
+    },
+    {
+     "d": "2026-11-12",
+     "p": 797.67
+    },
+    {
+     "d": "2026-11-15",
+     "p": 798.48
+    },
+    {
+     "d": "2026-11-17",
+     "p": 802.67
+    },
+    {
+     "d": "2026-11-20",
+     "p": 805.12
+    },
+    {
+     "d": "2026-11-23",
+     "p": 804.15
+    },
+    {
+     "d": "2026-11-26",
+     "p": 805.37
+    },
+    {
+     "d": "2026-12-06",
+     "p": 707.75
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "arbeitsspeicher ddr5 32 gb kingston fury beast ddr5 dimm 6000 mhz cl30 weiss",
    "source": "crawler"
   },
   {
