@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:39:04.183Z",
+ "updated": "2026-12-06T16:19:28.505Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1380,6 +1380,48 @@
    "source": "crawler"
   },
   {
+   "id": "c-noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fur-prozessorkuhl",
+   "name": "Noctua SecuFirm2 NM-i17xx-MP83 Upgrade-Kit für Prozessorkühler (LGA1700) Silber",
+   "cat": "Kühlung",
+   "price": 17.64,
+   "ref": 22.41,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fuer-prozessorkuehler-lga1700-silber-7509962/",
+   "url": "https://www.jacob.de/produkt/noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fuer-prozessorkuehler-lga1700-silber-7509962/",
+   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-15",
+     "p": 23.61
+    },
+    {
+     "d": "2026-11-17",
+     "p": 22.41
+    },
+    {
+     "d": "2026-11-20",
+     "p": 22.41
+    },
+    {
+     "d": "2026-11-23",
+     "p": 17.64
+    },
+    {
+     "d": "2026-11-26",
+     "p": 17.64
+    },
+    {
+     "d": "2026-12-06",
+     "p": 17.64
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "kuhlung luftkuhler noctua secufirm2 i17xx mp83 upgrade kit fur prozessorkuhler lga1700 silber",
+   "source": "crawler"
+  },
+  {
    "id": "c-be-quiet-pure-power-12-netzteil-80-plus-gold-atx-3-1-pcie-5-",
    "name": "be quiet! Pure Power 12 Netzteil, 80 PLUS Gold, ATX 3.1, PCIe 5.1 - 650 Watt",
    "cat": "Netzteile",
@@ -2570,88 +2612,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-be-quiet-light-base-600-lx-midi-tower-tempered-glass-argb-sc",
-   "name": "be quiet! Light Base 600 LX Midi-Tower, Tempered Glass, ARGB - schwarz",
-   "cat": "Gehäuse",
-   "price": 118.91,
-   "ref": 139.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/be-quiet-light-base-600-lx-pc-case-mid-tower-tempered-glass-argb-black/GEBQ-086-A1.html",
-   "url": "https://www.caseking.de/en/be-quiet-light-base-600-lx-pc-case-mid-tower-tempered-glass-argb-black/GEBQ-086-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 139.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 139.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 139.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 118.91
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "gehause quiet light base 600 midi tower tempered glass argb schwarz",
-   "source": "crawler"
-  },
-  {
    "id": "c-lian-li-sx-series-80-plus-platinum-netzteil-vollmodular-pcie",
    "name": "Lian Li SX Series 80 PLUS Platinum Netzteil, vollmodular, PCIe 5.1, ATX 3.1 - 1.200 Watt, weiß",
    "cat": "Netzteile",
@@ -2743,88 +2703,6 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "netzteile 1000 w+ lian series plus platinum netzteil vollmodular pcie atx 200 watt weiss",
-   "source": "crawler"
-  },
-  {
-   "id": "c-silverstone-sst-sx700-pt-sfx-netzteil-80-plus-platinum-modul",
-   "name": "SilverStone SST-SX700-PT SFX Netzteil 80 PLUS Platinum, modular - 700 Watt",
-   "cat": "Netzteile",
-   "price": 135.91,
-   "ref": 159.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/silverstone-sst-sx700-pt-sfx-power-supply-80-plus-platinum-modular-700-watt/NEST-142-A1.html",
-   "url": "https://www.caseking.de/en/silverstone-sst-sx700-pt-sfx-power-supply-80-plus-platinum-modular-700-watt/NEST-142-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 159.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 159.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 135.91
-    },
-    {
-     "d": "2026-11-27",
-     "p": 135.91
-    },
-    {
-     "d": "2026-12-04",
-     "p": 135.91
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile sfx silverstone sst sx700 netzteil plus platinum modular 700 watt",
    "source": "crawler"
   },
   {
@@ -3008,6 +2886,150 @@
    "source": "crawler"
   },
   {
+   "id": "c-asrock-radeon-ai-pro-r9700-creator-32gb-grafikkarte-32768-mb",
+   "name": "ASRock Radeon AI Pro R9700 Creator 32GB Grafikkarte, 32768 MB GDDR6",
+   "cat": "Grafikkarten",
+   "price": 2299,
+   "ref": 2699,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asrock-radeon-ai-pro-r9700-creator-32gb-graphics-card-32768-mb-gddr6/GCAR-037.html",
+   "url": "https://www.caseking.de/en/asrock-radeon-ai-pro-r9700-creator-32gb-graphics-card-32768-mb-gddr6/GCAR-037.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 2399
+    },
+    {
+     "d": "2026-10-30",
+     "p": 2399
+    },
+    {
+     "d": "2026-11-01",
+     "p": 2399
+    },
+    {
+     "d": "2026-11-03",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-05",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-07",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-09",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-11",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-13",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-15",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-18",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-20",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-23",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-25",
+     "p": 2699
+    },
+    {
+     "d": "2026-11-27",
+     "p": 2699
+    },
+    {
+     "d": "2026-12-06",
+     "p": 2299
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "grafikkarten asrock radeon pro r9700 creator 32gb grafikkarte 32768 gddr6",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lenovo-ssd-256-gb-pcie-4-0-x4-nvme-m-2-2280-mit-opal-verschl",
+   "name": "Lenovo SSD 256 GB PCIe 4.0 x4 (NVMe) M.2 2280 mit OPAL-Verschlüsselung",
+   "cat": "SSDs",
+   "price": 163.11,
+   "ref": 189.25,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/lenovo-ssd-256-gb-pcie-4-0-x4-nvme-m-2-2280-mit-opal-verschluesselung-9227378/",
+   "url": "https://www.jacob.de/produkt/lenovo-ssd-256-gb-pcie-4-0-x4-nvme-m-2-2280-mit-opal-verschluesselung-9227378/",
+   "note": "14 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-03",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-05",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-07",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-09",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-12",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-14",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-17",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-20",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-23",
+     "p": 189.25
+    },
+    {
+     "d": "2026-11-26",
+     "p": 189.25
+    },
+    {
+     "d": "2026-12-06",
+     "p": 163.11
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "ssds pcie 4.0 256 gb lenovo ssd 256 pcie nvme 2280 mit opal verschlusselung",
+   "source": "crawler"
+  },
+  {
    "id": "c-renkforce-pc-tuning-kit-intel-core-i5-12400-4-40-ghz-ddr4-ra",
    "name": "Renkforce PC Tuning-Kit Intel® Core™ i5 12400 4.40 GHz DDR4-RAM M.2 PCIe NVMe 3.0 x4 Micro-ATX",
    "cat": "Arbeitsspeicher",
@@ -3055,96 +3077,6 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "arbeitsspeicher ddr4 renkforce tuning kit intel core 12400 ghz ram pcie nvme micro atx",
-   "source": "crawler"
-  },
-  {
-   "id": "c-seasonic-g12-gc-80-plus-gold-netzteil-850-watt-schwarz",
-   "name": "Seasonic G12 GC 80 PLUS Gold Netzteil - 850 Watt, schwarz",
-   "cat": "Netzteile",
-   "price": 77.9,
-   "ref": 89.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/seasonic-g12-gc-80-plus-gold-netzteil-850-watt-schwarz/NESE-187.html",
-   "url": "https://www.caseking.de/seasonic-g12-gc-80-plus-gold-netzteil-850-watt-schwarz/NESE-187.html",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 89.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 89.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 77.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 77.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 850 w seasonic g12 plus gold netzteil 850 watt schwarz",
    "source": "crawler"
   },
   {
@@ -3393,6 +3325,126 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "kuhlung luftkuhler akasa cc6601ep01 prozessor mini itx lga1700 aluminium schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermalright-peerless-assassin-140-prozessor-luftkuhler-dual",
+   "name": "Thermalright Peerless Assassin 140 Prozessor-Luftkühler Dual-Tower Schwarz",
+   "cat": "Kühlung",
+   "price": 52.87,
+   "ref": 59.69,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/thermalright-peerless-assassin-140-prozessor-luftkuehler-dual-tower-schwarz-100597783/",
+   "url": "https://www.jacob.de/produkt/thermalright-peerless-assassin-140-prozessor-luftkuehler-dual-tower-schwarz-100597783/",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-15",
+     "p": 59.68
+    },
+    {
+     "d": "2026-11-17",
+     "p": 59.69
+    },
+    {
+     "d": "2026-11-20",
+     "p": 60.25
+    },
+    {
+     "d": "2026-11-23",
+     "p": 60.26
+    },
+    {
+     "d": "2026-11-26",
+     "p": 56.54
+    },
+    {
+     "d": "2026-12-06",
+     "p": 52.87
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "kuhlung luftkuhler thermalright peerless assassin 140 prozessor dual tower schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-b760m-plus-intel-b760-mainboard-sockel-1700-ddr5",
+   "name": "ASUS Prime B760M-Plus, Intel B760 Mainboard, Sockel 1700, DDR5",
+   "cat": "Mainboards",
+   "price": 119.9,
+   "ref": 135.01,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-b760m-plus-intel-b760-motherboard-socket-1700-ddr5/MBAS-776.html",
+   "url": "https://www.caseking.de/en/asus-prime-b760m-plus-intel-b760-motherboard-socket-1700-ddr5/MBAS-776.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-01",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-03",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-05",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-07",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-09",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-11",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-13",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-15",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-18",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-20",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-23",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-25",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-27",
+     "p": 135.01
+    },
+    {
+     "d": "2026-12-06",
+     "p": 119.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "mainboards intel lga1700 b760 asus prime b760m plus intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
   {
