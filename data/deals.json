@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:19:28.505Z",
+ "updated": "2026-12-06T22:53:43.742Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1134,6 +1134,68 @@
    "source": "crawler"
   },
   {
+   "id": "c-thermaltake-lcgs-th280-v2-ultra-argb-aio-wasserkuhlung-lcd-d",
+   "name": "Thermaltake LCGS TH280 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
+   "cat": "Kühlung",
+   "price": 69.9,
+   "ref": 109.9,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-ultra-argb-aio-wasserkuhlung-lcd-display?variant=56159136874835",
+   "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-ultra-argb-aio-wasserkuhlung-lcd-display?variant=56159136874835",
+   "note": "36 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 69.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 ultra argb aio wasserkuhlung lcd display",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-prime-h610m-e-csm-intel-h610-mainboard-sockel-lga1700-d",
    "name": "ASUS Prime H610M-E-CSM, Intel H610 Mainboard - Sockel LGA1700, DDR5",
    "cat": "Mainboards",
@@ -1419,6 +1481,68 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "kuhlung luftkuhler noctua secufirm2 i17xx mp83 upgrade kit fur prozessorkuhler lga1700 silber",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-la360-argb-aio-wasserkuhlung",
+   "name": "Thermaltake LCGS LA360 ARGB AIO Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 49.9,
+   "ref": 62.77,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-la360-argb-aio-wasserkuhlung?variant=56158754996563",
+   "url": "https://lcgs.thermaltake.de/products/b-ware-la360-argb-aio-wasserkuhlung?variant=56158754996563",
+   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 62.77
+    },
+    {
+     "d": "2026-11-28",
+     "p": 62.77
+    },
+    {
+     "d": "2026-11-29",
+     "p": 62.77
+    },
+    {
+     "d": "2026-11-30",
+     "p": 62.77
+    },
+    {
+     "d": "2026-12-01",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 62.77
+    },
+    {
+     "d": "2026-12-05",
+     "p": 62.77
+    },
+    {
+     "d": "2026-12-06",
+     "p": 49.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs la360 argb aio wasserkuhlung",
    "source": "crawler"
   },
   {
@@ -3491,6 +3615,40 @@
    "seen": "2026-12-06",
    "updated": "2026-12-06",
    "tags": "kuhlung luftkuhler deepcool ak500 zero dark prozessor schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-montech-century-ii-1050w-atx-3-1-80-plus-gold-vollmodulares-",
+   "name": "Montech Century II 1050W ATX 3.1 80 PLUS Gold Vollmodulares PC-Netzteil Silber",
+   "cat": "Netzteile",
+   "price": 122.81,
+   "ref": 136.66,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/montech-century-ii-1050w-atx-3-1-80-plus-gold-vollmodulares-pc-netzteil-silber-100584328/",
+   "url": "https://www.jacob.de/produkt/montech-century-ii-1050w-atx-3-1-80-plus-gold-vollmodulares-pc-netzteil-silber-100584328/",
+   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-21",
+     "p": 136.66
+    },
+    {
+     "d": "2026-11-23",
+     "p": 136.66
+    },
+    {
+     "d": "2026-11-26",
+     "p": 121.74
+    },
+    {
+     "d": "2026-12-06",
+     "p": 122.81
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": "netzteile 1000 w+ montech century 1050w atx plus gold vollmodulares netzteil silber",
    "source": "crawler"
   },
   {
