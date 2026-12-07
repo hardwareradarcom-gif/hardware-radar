@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:17:49.708Z",
+ "updated": "2026-12-07T17:28:03.387Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1098,39 +1098,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "kuhlung luftkuhler jonsbo hx6280 cpu kuhler pwm rgb 130mm schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-b-ware-b1-asus-tuf-gaming-1000w-gold-80-plus-gold-netzteil-m",
-   "name": "B-Ware B1 - ASUS TUF Gaming 1000W Gold, 80 PLUS Gold Netzteil, modular - 1000 Watt, weiß",
-   "cat": "Netzteile",
-   "price": 91.92,
-   "ref": 147.92,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-1000w-gold-white-edition/NEAS-033-B1.html",
-   "url": "https://www.caseking.de/en/asus-tuf-gaming-1000w-gold-white-edition/NEAS-033-B1.html",
-   "note": "38 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-25",
-     "p": 147.92
-    },
-    {
-     "d": "2026-11-27",
-     "p": 147.92
-    },
-    {
-     "d": "2026-12-04",
-     "p": 91.92
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 1000 w+ ware asus tuf gaming 1000w gold plus netzteil modular 1000 watt weiss",
    "source": "crawler"
   },
   {
@@ -1206,177 +1176,141 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "mainboards intel lga1700 h610 asus prime h610m csm intel h610 mainboard sockel lga1700 ddr5",
    "source": "crawler"
   },
   {
-   "id": "c-seasonic-prime-fanless-tx-netzteil-80-plus-titanium-modular-",
-   "name": "Seasonic Prime Fanless TX Netzteil, 80 PLUS Titanium, modular - 700 Watt",
-   "cat": "Netzteile",
-   "price": 175.92,
-   "ref": 249.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/seasonic-prime-fanless-tx-power-supply-80-plus-titanium-modular-700-watt/NESE-133-B1.html",
-   "url": "https://www.caseking.de/en/seasonic-prime-fanless-tx-power-supply-80-plus-titanium-modular-700-watt/NESE-133-B1.html",
+   "id": "c-thermaltake-lcgs-th420-argb-aio-wasserkuhlung",
+   "name": "Thermaltake LCGS TH420 ARGB AIO Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 53.49,
+   "ref": 76.49,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-10-29",
-     "p": 249.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 249.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 199.92
+     "d": "2026-11-26",
+     "p": 76.49
     },
     {
      "d": "2026-11-27",
-     "p": 175.92
+     "p": 76.49
+    },
+    {
+     "d": "2026-11-28",
+     "p": 76.49
+    },
+    {
+     "d": "2026-11-29",
+     "p": 76.49
+    },
+    {
+     "d": "2026-11-30",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-01",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-02",
+     "p": 76.49
     },
     {
      "d": "2026-12-03",
-     "p": 219.9
+     "p": 76.49
     },
     {
      "d": "2026-12-04",
-     "p": 175.92
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-05",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-06",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-07",
+     "p": 53.49
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 650 w seasonic prime fanless netzteil plus titanium modular 700 watt",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th420 argb aio wasserkuhlung",
    "source": "crawler"
   },
   {
-   "id": "c-asus-tuf-gaming-a620m-plus-amd-a620-mainboard-sockel-am5-ddr",
-   "name": "ASUS TUF Gaming A620M-Plus, AMD A620 Mainboard - Sockel AM5, DDR5",
-   "cat": "Mainboards",
-   "price": 79.9,
-   "ref": 109.06,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-a620m-plus-amd-a620-motherboard-socket-am5-ddr5/MBAS-685.html",
-   "url": "https://www.caseking.de/en/asus-tuf-gaming-a620m-plus-amd-a620-motherboard-socket-am5-ddr5/MBAS-685.html",
-   "note": "27 % unter dem mittleren Preis der letzten 30 Tage.",
+   "id": "c-thermaltake-lcgs-th420-argb-snow-white-aio-wasserkuhlung",
+   "name": "Thermaltake LCGS TH420 ARGB Snow White AIO Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 53.49,
+   "ref": 76.49,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-10-30",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-01",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-02",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-04",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-06",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-08",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-11",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-13",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-15",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-18",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-20",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-22",
-     "p": 109.06
-    },
-    {
-     "d": "2026-11-24",
-     "p": 109.06
+     "d": "2026-11-26",
+     "p": 76.49
     },
     {
      "d": "2026-11-27",
-     "p": 109.06
+     "p": 76.49
+    },
+    {
+     "d": "2026-11-28",
+     "p": 76.49
+    },
+    {
+     "d": "2026-11-29",
+     "p": 76.49
+    },
+    {
+     "d": "2026-11-30",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-01",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-02",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-03",
+     "p": 76.49
     },
     {
      "d": "2026-12-04",
-     "p": 79.9
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-05",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-06",
+     "p": 76.49
+    },
+    {
+     "d": "2026-12-07",
+     "p": 53.49
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "mainboards am5 a620 asus tuf gaming a620m plus amd a620 mainboard sockel am5 ddr5",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th420 argb snow white aio wasserkuhlung",
    "source": "crawler"
   },
   {
@@ -1420,235 +1354,133 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "kuhlung aio-wasserkuhlung asus rog ryuo 360 argb all one cpu wasserkuhlung amoled schwarz",
    "source": "crawler"
   },
   {
-   "id": "c-noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fur-prozessorkuhl",
-   "name": "Noctua SecuFirm2 NM-i17xx-MP83 Upgrade-Kit für Prozessorkühler (LGA1700) Silber",
+   "id": "c-thermaltake-lcgs-ux400-cpu-kuhler",
+   "name": "Thermaltake LCGS UX400 CPU Kühler",
    "cat": "Kühlung",
-   "price": 17.64,
-   "ref": 22.41,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fuer-prozessorkuehler-lga1700-silber-7509962/",
-   "url": "https://www.jacob.de/produkt/noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fuer-prozessorkuehler-lga1700-silber-7509962/",
+   "price": 15.77,
+   "ref": 19.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403",
+   "url": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403",
    "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-11-15",
-     "p": 23.61
-    },
-    {
-     "d": "2026-11-17",
-     "p": 22.41
-    },
-    {
-     "d": "2026-11-20",
-     "p": 22.41
-    },
-    {
-     "d": "2026-11-23",
-     "p": 17.64
-    },
-    {
      "d": "2026-11-26",
-     "p": 17.64
-    },
-    {
-     "d": "2026-12-06",
-     "p": 17.64
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "kuhlung luftkuhler noctua secufirm2 i17xx mp83 upgrade kit fur prozessorkuhler lga1700 silber",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-pure-power-12-netzteil-80-plus-gold-atx-3-1-pcie-5-",
-   "name": "be quiet! Pure Power 12 Netzteil, 80 PLUS Gold, ATX 3.1, PCIe 5.1 - 650 Watt",
-   "cat": "Netzteile",
-   "price": 71.92,
-   "ref": 89.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/be-quiet-pure-power-12-power-supply-80-plus-gold-atx-3.1-pcie-5.1-650-watts/NEBE-248-B1.html",
-   "url": "https://www.caseking.de/en/be-quiet-pure-power-12-power-supply-80-plus-gold-atx-3.1-pcie-5.1-650-watts/NEBE-248-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 72.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 72.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 72.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 71.92
-    },
-    {
-     "d": "2026-11-26",
-     "p": 89.9
+     "p": 15.77
     },
     {
      "d": "2026-11-27",
-     "p": 71.92
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 19.99
     },
     {
      "d": "2026-11-29",
-     "p": 89.9
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 19.99
     },
     {
      "d": "2026-12-04",
-     "p": 71.92
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 15.77
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 650 w quiet pure power netzteil plus gold atx pcie 650 watt",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler thermaltake lcgs ux400 cpu kuhler",
    "source": "crawler"
   },
   {
-   "id": "c-lian-li-rb-series-80-plus-bronze-netzteil-teilmodular-pcie-5",
-   "name": "Lian Li RB Series 80 PLUS Bronze Netzteil, teilmodular, PCIe 5.1, ATX 3.1 - 650 Watt, schwarz",
-   "cat": "Netzteile",
-   "price": 51.92,
-   "ref": 64.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/lian-li-rb-series-80-plus-bronze-power-supply-semi-modular-pcie-5.1-atx-3.1-650-watts-black/NELI-038-B1.html",
-   "url": "https://www.caseking.de/en/lian-li-rb-series-80-plus-bronze-power-supply-semi-modular-pcie-5.1-atx-3.1-650-watts-black/NELI-038-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "id": "c-thermaltake-lcgs-gravity-i3-intel-95w-cpu-kuhler",
+   "name": "Thermaltake LCGS Gravity i3 Intel 95W CPU Kühler",
+   "cat": "Kühlung",
+   "price": 15.77,
+   "ref": 19.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "url": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-10-29",
-     "p": 64.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 64.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 64.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 51.92
+     "d": "2026-11-26",
+     "p": 15.77
     },
     {
      "d": "2026-11-27",
-     "p": 51.92
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-29",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-01",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 19.99
     },
     {
      "d": "2026-12-03",
-     "p": 64.9
+     "p": 19.99
     },
     {
      "d": "2026-12-04",
-     "p": 51.92
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 15.77
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 650 w lian series plus bronze netzteil teilmodular pcie atx 650 watt schwarz",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler thermaltake lcgs gravity intel 95w cpu kuhler",
    "source": "crawler"
   },
   {
@@ -1720,87 +1552,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "netzteile bis 600 w silverstone sst tx500 tfx netzteil plus gold 500 watt",
-   "source": "crawler"
-  },
-  {
-   "id": "c-lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schw",
-   "name": "Lenovo Legion R27s 27\" Full HD IPS Gaming-Monitor 144 Hz Schwarz",
-   "cat": "Monitore",
-   "price": 96,
-   "ref": 119.57,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schwarz-100701343/",
-   "url": "https://www.jacob.de/produkt/lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schwarz-100701343/",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 127.27
-    },
-    {
-     "d": "2026-10-31",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-01",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-02",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-03",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-05",
-     "p": 149.35
-    },
-    {
-     "d": "2026-11-08",
-     "p": 111.88
-    },
-    {
-     "d": "2026-11-10",
-     "p": 111.88
-    },
-    {
-     "d": "2026-11-13",
-     "p": 97.81
-    },
-    {
-     "d": "2026-11-15",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-18",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-21",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-23",
-     "p": 127.27
-    },
-    {
-     "d": "2026-11-26",
-     "p": 96
-    },
-    {
-     "d": "2026-12-06",
-     "p": 96
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "monitore 27\" lenovo legion r27s full ips gaming monitor 144 schwarz",
    "source": "crawler"
   },
   {
@@ -1892,8 +1646,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "kuhlung luftkuhler bequiet pure rock pro black cpu kuhler mit lufter",
    "source": "crawler"
   },
@@ -1970,8 +1724,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "mainboards am5 a620 asus pro a620m dash csm amd a620 motherboard socket am5 ddr5",
    "source": "crawler"
   },
@@ -2064,8 +1818,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "kuhlung luftkuhler bequiet dark rock pro cpu kuhler passiv 135 2000 min",
    "source": "crawler"
   },
@@ -2158,8 +1912,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "ssds sata 1 tb western digital blue sa510 ssd sata",
    "source": "crawler"
   },
@@ -2325,11 +2079,15 @@
     {
      "d": "2026-12-06",
      "p": 302.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 302.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "ssds pcie 4.0 2 tb sandisk black sn770m ssd 2tb 2230 pcie gen4 nvme ware internes solid state module",
    "source": "crawler"
   },
@@ -2378,483 +2136,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "arbeitsspeicher ddr5 32 gb renkforce tuning kit amd ryzen 9800x3d ghz ddr5 ram atx",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-system-power-11-80-plus-bronze-netzteil-atx-3-1-pci",
-   "name": "be quiet! System Power 11 80 PLUS Bronze Netzteil, ATX 3.1, PCIe 5.1 - 450 Watt, schwarz",
-   "cat": "Netzteile",
-   "price": 42.41,
-   "ref": 49.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/be-quiet-system-power-11-80-plus-bronze-power-supply-atx-3.1-pcie-5.1-450-watts-black/NEBE-255-A1.html",
-   "url": "https://www.caseking.de/en/be-quiet-system-power-11-80-plus-bronze-power-supply-atx-3.1-pcie-5.1-450-watts-black/NEBE-255-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 49.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 49.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 42.41
-    },
-    {
-     "d": "2026-11-26",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 42.41
-    },
-    {
-     "d": "2026-11-29",
-     "p": 49.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 42.41
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile bis 600 w quiet system power plus bronze netzteil atx pcie 450 watt schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-montech-century-ii-80-plus-gold-netzteil-vollmodular-atx-3-1",
-   "name": "Montech Century II 80 PLUS Gold Netzteil, vollmodular, ATX 3.1, PCIe 5.1 - 1.050 Watt",
-   "cat": "Netzteile",
-   "price": 93.41,
-   "ref": 109.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/montech-century-ii-80-plus-gold-power-supply-fully-modular-atx-3.1-pcie-5.1-1-050-watts/NEMT-011-A1.html",
-   "url": "https://www.caseking.de/en/montech-century-ii-80-plus-gold-power-supply-fully-modular-atx-3.1-pcie-5.1-1-050-watts/NEMT-011-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 93.41
-    },
-    {
-     "d": "2026-11-26",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 93.41
-    },
-    {
-     "d": "2026-11-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 93.41
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 1000 w+ montech century plus gold netzteil vollmodular atx pcie 050 watt",
-   "source": "crawler"
-  },
-  {
-   "id": "c-phanteks-amp-gh-850w-80-plus-gold-netzteil-pcie-5-1-atx-3-1-",
-   "name": "Phanteks AMP GH 850W 80 PLUS Gold Netzteil, PCIe 5.1, ATX 3.1 - 850 Watt, schwarz",
-   "cat": "Netzteile",
-   "price": 93.41,
-   "ref": 109.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/phanteks-amp-gh-850w-80-plus-gold-power-supply-pcie-5.1-atx-3.1-850-watt-black/NEPH-024-A1.html",
-   "url": "https://www.caseking.de/en/phanteks-amp-gh-850w-80-plus-gold-power-supply-pcie-5.1-atx-3.1-850-watt-black/NEPH-024-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 93.41
-    },
-    {
-     "d": "2026-11-27",
-     "p": 93.41
-    },
-    {
-     "d": "2026-12-03",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 93.41
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 850 w phanteks amp 850w plus gold netzteil pcie atx 850 watt schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-lian-li-sx-series-80-plus-platinum-netzteil-vollmodular-pcie",
-   "name": "Lian Li SX Series 80 PLUS Platinum Netzteil, vollmodular, PCIe 5.1, ATX 3.1 - 1.200 Watt, weiß",
-   "cat": "Netzteile",
-   "price": 135.91,
-   "ref": 159.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/lian-li-sx-series-80-plus-platinum-power-supply-fully-modular-pcie-5.1-atx-3.1-1-200-watts-white/NELI-048-A1.html",
-   "url": "https://www.caseking.de/en/lian-li-sx-series-80-plus-platinum-power-supply-fully-modular-pcie-5.1-atx-3.1-1-200-watts-white/NELI-048-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 159.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 159.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 135.91
-    },
-    {
-     "d": "2026-11-26",
-     "p": 159.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 135.91
-    },
-    {
-     "d": "2026-11-29",
-     "p": 159.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 135.91
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 1000 w+ lian series plus platinum netzteil vollmodular pcie atx 200 watt weiss",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-dark-power-14-80-plus-titanium-netzteil-atx-3-1-pci",
-   "name": "be quiet! Dark Power 14 80 PLUS Titanium Netzteil, ATX 3.1, PCIe 5.1 - 850 Watt",
-   "cat": "Netzteile",
-   "price": 164.81,
-   "ref": 193.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/be-quiet-dark-power-14-80-plus-titanium-power-supply-atx-3.1-pcie-5.1-850-watts/NEBE-266-A1.html",
-   "url": "https://www.caseking.de/en/be-quiet-dark-power-14-80-plus-titanium-power-supply-atx-3.1-pcie-5.1-850-watts/NEBE-266-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 193.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 193.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 193.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 164.81
-    },
-    {
-     "d": "2026-11-27",
-     "p": 164.81
-    },
-    {
-     "d": "2026-12-02",
-     "p": 193.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 193.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 164.81
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 850 w quiet dark power plus titanium netzteil atx pcie 850 watt",
    "source": "crawler"
   },
   {
@@ -2938,8 +2222,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "prozessoren intel lga1700 intel core 12600k ghz alder lake sockel 1700 boxed",
    "source": "crawler"
   },
@@ -3020,9 +2304,87 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "grafikkarten asrock radeon pro r9700 creator 32gb grafikkarte 32768 gddr6",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schw",
+   "name": "Lenovo Legion R27s 27\" Full HD IPS Gaming-Monitor 144 Hz Schwarz",
+   "cat": "Monitore",
+   "price": 96,
+   "ref": 111.88,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schwarz-100701343/",
+   "url": "https://www.jacob.de/produkt/lenovo-legion-r27s-27-full-hd-ips-gaming-monitor-144-hz-schwarz-100701343/",
+   "note": "14 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 127.27
+    },
+    {
+     "d": "2026-10-31",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-01",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-02",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-03",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-05",
+     "p": 149.35
+    },
+    {
+     "d": "2026-11-08",
+     "p": 111.88
+    },
+    {
+     "d": "2026-11-10",
+     "p": 111.88
+    },
+    {
+     "d": "2026-11-13",
+     "p": 97.81
+    },
+    {
+     "d": "2026-11-15",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-18",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-21",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-23",
+     "p": 127.27
+    },
+    {
+     "d": "2026-11-26",
+     "p": 96
+    },
+    {
+     "d": "2026-12-06",
+     "p": 96
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "monitore 27\" lenovo legion r27s full ips gaming monitor 144 schwarz",
    "source": "crawler"
   },
   {
@@ -3082,8 +2444,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "ssds pcie 4.0 256 gb lenovo ssd 256 pcie nvme 2280 mit opal verschlusselung",
    "source": "crawler"
   },
@@ -3132,8 +2494,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "arbeitsspeicher ddr4 renkforce tuning kit intel core 12400 ghz ram pcie nvme micro atx",
    "source": "crawler"
   },
@@ -3182,8 +2544,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "arbeitsspeicher ddr4 renkforce tuning kit amd ryzen 5500 ghz ram micro atx",
    "source": "crawler"
   },
@@ -3260,9 +2622,51 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "grafikkarten geforce rtx 5060 ti zotac gaming geforce rtx 5060 amp 16384 gddr7",
+   "source": "crawler"
+  },
+  {
+   "id": "c-noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fur-prozessorkuhl",
+   "name": "Noctua SecuFirm2 NM-i17xx-MP83 Upgrade-Kit für Prozessorkühler (LGA1700) Silber",
+   "cat": "Kühlung",
+   "price": 17.64,
+   "ref": 20.02,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fuer-prozessorkuehler-lga1700-silber-7509962/",
+   "url": "https://www.jacob.de/produkt/noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fuer-prozessorkuehler-lga1700-silber-7509962/",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-15",
+     "p": 23.61
+    },
+    {
+     "d": "2026-11-17",
+     "p": 22.41
+    },
+    {
+     "d": "2026-11-20",
+     "p": 22.41
+    },
+    {
+     "d": "2026-11-23",
+     "p": 17.64
+    },
+    {
+     "d": "2026-11-26",
+     "p": 17.64
+    },
+    {
+     "d": "2026-12-06",
+     "p": 17.64
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler noctua secufirm2 i17xx mp83 upgrade kit fur prozessorkuhler lga1700 silber",
    "source": "crawler"
   },
   {
@@ -3338,9 +2742,93 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "grafikkarten geforce rtx 5090 zotac gaming geforce rtx 5090 solid white edition 32768 gddr7",
+   "source": "crawler"
+  },
+  {
+   "id": "c-akasa-ak-cc6601ep01-prozessor-luftkuhler-mini-itx-lga1700-75",
+   "name": "Akasa AK-CC6601EP01 Prozessor-Luftkühler Mini-ITX LGA1700 75 mm Aluminium Schwarz",
+   "cat": "Kühlung",
+   "price": 28.44,
+   "ref": 32.14,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/akasa-ak-cc6601ep01-prozessor-luftkuehler-mini-itx-lga1700-75-mm-aluminium-schwarz-7749101/",
+   "url": "https://www.jacob.de/produkt/akasa-ak-cc6601ep01-prozessor-luftkuehler-mini-itx-lga1700-75-mm-aluminium-schwarz-7749101/",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-15",
+     "p": 32.14
+    },
+    {
+     "d": "2026-11-17",
+     "p": 32.14
+    },
+    {
+     "d": "2026-11-20",
+     "p": 32.14
+    },
+    {
+     "d": "2026-11-23",
+     "p": 32.14
+    },
+    {
+     "d": "2026-11-26",
+     "p": 31.09
+    },
+    {
+     "d": "2026-12-05",
+     "p": 28.44
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler akasa cc6601ep01 prozessor mini itx lga1700 aluminium schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermalright-peerless-assassin-140-prozessor-luftkuhler-dual",
+   "name": "Thermalright Peerless Assassin 140 Prozessor-Luftkühler Dual-Tower Schwarz",
+   "cat": "Kühlung",
+   "price": 52.87,
+   "ref": 59.69,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/thermalright-peerless-assassin-140-prozessor-luftkuehler-dual-tower-schwarz-100597783/",
+   "url": "https://www.jacob.de/produkt/thermalright-peerless-assassin-140-prozessor-luftkuehler-dual-tower-schwarz-100597783/",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-15",
+     "p": 59.68
+    },
+    {
+     "d": "2026-11-17",
+     "p": 59.69
+    },
+    {
+     "d": "2026-11-20",
+     "p": 60.25
+    },
+    {
+     "d": "2026-11-23",
+     "p": 60.26
+    },
+    {
+     "d": "2026-11-26",
+     "p": 56.54
+    },
+    {
+     "d": "2026-12-06",
+     "p": 52.87
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler thermalright peerless assassin 140 prozessor dual tower schwarz",
    "source": "crawler"
   },
   {
@@ -3348,11 +2836,11 @@
    "name": "Kingston FURY Beast 32 GB DDR5 DIMM 6000 MHz CL30 Weiß",
    "cat": "Arbeitsspeicher",
    "price": 707.75,
-   "ref": 800.58,
+   "ref": 798.48,
    "shop": "JACOB Elektronik GmbH",
    "shopUrl": "https://www.jacob.de/produkt/kingston-fury-beast-32-gb-ddr5-dimm-6000-mhz-cl30-weiss-100514595/",
    "url": "https://www.jacob.de/produkt/kingston-fury-beast-32-gb-ddr5-dimm-6000-mhz-cl30-weiss-100514595/",
-   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-10-30",
@@ -3416,93 +2904,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "arbeitsspeicher ddr5 32 gb kingston fury beast ddr5 dimm 6000 mhz cl30 weiss",
-   "source": "crawler"
-  },
-  {
-   "id": "c-akasa-ak-cc6601ep01-prozessor-luftkuhler-mini-itx-lga1700-75",
-   "name": "Akasa AK-CC6601EP01 Prozessor-Luftkühler Mini-ITX LGA1700 75 mm Aluminium Schwarz",
-   "cat": "Kühlung",
-   "price": 28.44,
-   "ref": 32.14,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/akasa-ak-cc6601ep01-prozessor-luftkuehler-mini-itx-lga1700-75-mm-aluminium-schwarz-7749101/",
-   "url": "https://www.jacob.de/produkt/akasa-ak-cc6601ep01-prozessor-luftkuehler-mini-itx-lga1700-75-mm-aluminium-schwarz-7749101/",
-   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-15",
-     "p": 32.14
-    },
-    {
-     "d": "2026-11-17",
-     "p": 32.14
-    },
-    {
-     "d": "2026-11-20",
-     "p": 32.14
-    },
-    {
-     "d": "2026-11-23",
-     "p": 32.14
-    },
-    {
-     "d": "2026-11-26",
-     "p": 31.09
-    },
-    {
-     "d": "2026-12-05",
-     "p": 28.44
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "kuhlung luftkuhler akasa cc6601ep01 prozessor mini itx lga1700 aluminium schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-thermalright-peerless-assassin-140-prozessor-luftkuhler-dual",
-   "name": "Thermalright Peerless Assassin 140 Prozessor-Luftkühler Dual-Tower Schwarz",
-   "cat": "Kühlung",
-   "price": 52.87,
-   "ref": 59.69,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/thermalright-peerless-assassin-140-prozessor-luftkuehler-dual-tower-schwarz-100597783/",
-   "url": "https://www.jacob.de/produkt/thermalright-peerless-assassin-140-prozessor-luftkuehler-dual-tower-schwarz-100597783/",
-   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-15",
-     "p": 59.68
-    },
-    {
-     "d": "2026-11-17",
-     "p": 59.69
-    },
-    {
-     "d": "2026-11-20",
-     "p": 60.25
-    },
-    {
-     "d": "2026-11-23",
-     "p": 60.26
-    },
-    {
-     "d": "2026-11-26",
-     "p": 56.54
-    },
-    {
-     "d": "2026-12-06",
-     "p": 52.87
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "kuhlung luftkuhler thermalright peerless assassin 140 prozessor dual tower schwarz",
    "source": "crawler"
   },
   {
@@ -3578,8 +2982,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "mainboards intel lga1700 b760 asus prime b760m plus intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
@@ -3624,43 +3028,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "kuhlung luftkuhler deepcool ak500 zero dark prozessor schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-montech-century-ii-1050w-atx-3-1-80-plus-gold-vollmodulares-",
-   "name": "Montech Century II 1050W ATX 3.1 80 PLUS Gold Vollmodulares PC-Netzteil Silber",
-   "cat": "Netzteile",
-   "price": 122.81,
-   "ref": 136.66,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/montech-century-ii-1050w-atx-3-1-80-plus-gold-vollmodulares-pc-netzteil-silber-100584328/",
-   "url": "https://www.jacob.de/produkt/montech-century-ii-1050w-atx-3-1-80-plus-gold-vollmodulares-pc-netzteil-silber-100584328/",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-21",
-     "p": 136.66
-    },
-    {
-     "d": "2026-11-23",
-     "p": 136.66
-    },
-    {
-     "d": "2026-11-26",
-     "p": 121.74
-    },
-    {
-     "d": "2026-12-06",
-     "p": 122.81
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "tags": "netzteile 1000 w+ montech century 1050w atx plus gold vollmodulares netzteil silber",
    "source": "crawler"
   },
   {
@@ -3760,8 +3130,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-06",
-   "updated": "2026-12-06",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
    "tags": "mainboards intel lga1700 b760 asus prime b760m intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   }
