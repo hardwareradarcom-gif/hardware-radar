@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:28:03.387Z",
+ "updated": "2026-12-07T20:42:51.712Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1188,8 +1188,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
-   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1254,8 +1254,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1360,6 +1360,84 @@
    "source": "crawler"
   },
   {
+   "id": "c-kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr4-3600-cl18-dimm-",
+   "name": "Kingston FURY Beast RGB 32 GB (2 x 16 GB) DDR4-3600 CL18 DIMM Schwarz",
+   "cat": "Arbeitsspeicher",
+   "price": 446.95,
+   "ref": 586.9,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr4-3600-cl18-dimm-schwarz-100049101/",
+   "url": "https://www.jacob.de/produkt/kingston-fury-beast-rgb-32-gb-2-x-16-gb-ddr4-3600-cl18-dimm-schwarz-100049101/",
+   "note": "24 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 579.51
+    },
+    {
+     "d": "2026-10-31",
+     "p": 579.52
+    },
+    {
+     "d": "2026-11-01",
+     "p": 579.52
+    },
+    {
+     "d": "2026-11-02",
+     "p": 579.52
+    },
+    {
+     "d": "2026-11-03",
+     "p": 577.45
+    },
+    {
+     "d": "2026-11-05",
+     "p": 575.48
+    },
+    {
+     "d": "2026-11-07",
+     "p": 576.08
+    },
+    {
+     "d": "2026-11-10",
+     "p": 576.07
+    },
+    {
+     "d": "2026-11-12",
+     "p": 582.22
+    },
+    {
+     "d": "2026-11-15",
+     "p": 582.99
+    },
+    {
+     "d": "2026-11-18",
+     "p": 586.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 588.4
+    },
+    {
+     "d": "2026-11-23",
+     "p": 588.13
+    },
+    {
+     "d": "2026-11-26",
+     "p": 588.85
+    },
+    {
+     "d": "2026-12-07",
+     "p": 446.95
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "arbeitsspeicher ddr4 32 gb kingston fury beast rgb ddr4 3600 cl18 dimm schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-ux400-cpu-kuhler",
    "name": "Thermaltake LCGS UX400 CPU Kühler",
    "cat": "Kühlung",
@@ -1424,8 +1502,8 @@
    "price": 15.77,
    "ref": 19.99,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
-   "url": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "shopUrl": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "url": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
    "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1484,77 +1562,675 @@
    "source": "crawler"
   },
   {
-   "id": "c-silverstone-sst-tx500-g-tfx-netzteil-80-plus-gold-500-watt",
-   "name": "SilverStone SST-TX500-G TFX Netzteil, 80 PLUS Gold - 500 Watt",
-   "cat": "Netzteile",
-   "price": 91.92,
-   "ref": 114.9,
+   "id": "c-jonsbo-c6-pc-gehause-mini-tower-micro-atx-schwarz",
+   "name": "Jonsbo C6 PC-Gehäuse, Mini-Tower, Micro-ATX - schwarz",
+   "cat": "Gehäuse",
+   "price": 35.91,
+   "ref": 44.9,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/silverstone-sst-tx500-g-tfx-power-supply-80-plus-gold-500-watt/NEST-165-B1.html",
-   "url": "https://www.caseking.de/en/silverstone-sst-tx500-g-tfx-power-supply-80-plus-gold-500-watt/NEST-165-B1.html",
+   "shopUrl": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-black/GEJB-124-B1.html",
+   "url": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-black/GEJB-124-B1.html",
    "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-11-05",
-     "p": 114.9
+     "p": 44.9
     },
     {
      "d": "2026-11-07",
-     "p": 114.9
+     "p": 44.9
     },
     {
      "d": "2026-11-09",
-     "p": 114.9
+     "p": 44.9
     },
     {
      "d": "2026-11-11",
-     "p": 114.9
+     "p": 44.9
     },
     {
-     "d": "2026-11-14",
-     "p": 114.9
+     "d": "2026-11-13",
+     "p": 44.9
     },
     {
      "d": "2026-11-16",
-     "p": 114.9
+     "p": 44.9
     },
     {
-     "d": "2026-11-19",
-     "p": 114.9
+     "d": "2026-11-18",
+     "p": 44.9
     },
     {
-     "d": "2026-11-21",
-     "p": 114.9
+     "d": "2026-11-20",
+     "p": 44.9
     },
     {
      "d": "2026-11-23",
-     "p": 114.9
+     "p": 44.9
     },
     {
      "d": "2026-11-25",
-     "p": 91.92
-    },
-    {
-     "d": "2026-11-26",
-     "p": 114.9
+     "p": 44.9
     },
     {
      "d": "2026-11-27",
-     "p": 91.92
+     "p": 44.9
     },
     {
      "d": "2026-11-28",
-     "p": 114.9
+     "p": 35.91
     },
     {
-     "d": "2026-12-04",
-     "p": 91.92
+     "d": "2026-12-06",
+     "p": 44.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 35.91
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
    "seen": "2026-12-07",
    "updated": "2026-12-07",
-   "tags": "netzteile bis 600 w silverstone sst tx500 tfx netzteil plus gold 500 watt",
+   "tags": "gehause jonsbo mini tower micro atx schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-kolink-observatory-hf-glass-argb-midi-tower-schwarz",
+   "name": "Kolink Observatory HF Glass ARGB Midi-Tower - schwarz",
+   "cat": "Gehäuse",
+   "price": 43.91,
+   "ref": 54.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/kolink-observatory-hf-glass-argb-mid-tower-black/GEKL-129-B1.html",
+   "url": "https://www.caseking.de/en/kolink-observatory-hf-glass-argb-mid-tower-black/GEKL-129-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 54.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 43.91
+    },
+    {
+     "d": "2026-11-29",
+     "p": 54.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 43.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause kolink observatory glass argb midi tower schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-noctua-nh-l9i-chromax-black-cpu-kuhler-92mm",
+   "name": "Noctua NH-L9i chromax.black CPU-Kühler - 92mm",
+   "cat": "Kühlung",
+   "price": 47.91,
+   "ref": 59.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/noctua-nh-l9i-chromax.black-cpu-cooler-92mm/CPNA-060-B1.html",
+   "url": "https://www.caseking.de/en/noctua-nh-l9i-chromax.black-cpu-cooler-92mm/CPNA-060-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 59.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 47.91
+    },
+    {
+     "d": "2026-12-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 47.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler noctua l9i chromax black cpu kuhler 92mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-corsair-frame-5000d-rs-argb-pc-gehause-midi-tower-e-atx-rgb-",
+   "name": "Corsair Frame 5000D RS ARGB PC-Gehäuse, Midi-Tower, E-ATX, RGB, Tempered Glass - schwarz",
+   "cat": "Gehäuse",
+   "price": 115.92,
+   "ref": 144.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/corsair-frame-5000d-rs-argb-pc-gehaeuse-midi-tower-e-atx-rgb-tempered-glass-schwarz/GECS-209-B1.html",
+   "url": "https://www.caseking.de/corsair-frame-5000d-rs-argb-pc-gehaeuse-midi-tower-e-atx-rgb-tempered-glass-schwarz/GECS-209-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 154.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 154.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 115.92
+    },
+    {
+     "d": "2026-12-06",
+     "p": 144.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 115.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause corsair frame 5000d argb midi tower atx rgb tempered glass schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-fractal-design-north-midi-tower-schwarz",
+   "name": "Fractal Design North Midi-Tower - schwarz",
+   "cat": "Gehäuse",
+   "price": 115.92,
+   "ref": 144.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/fractal-design-north-mid-tower-black/GEFD-152-B1.html",
+   "url": "https://www.caseking.de/en/fractal-design-north-mid-tower-black/GEFD-152-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 144.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 115.92
+    },
+    {
+     "d": "2026-12-06",
+     "p": 144.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 115.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause fractal design north midi tower schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-fractal-design-meshify-3-rgb-tg-light-pc-gehause-midi-tower-",
+   "name": "Fractal Design Meshify 3 RGB TG Light PC-Gehäuse, Midi-Tower, E-ATX - schwarz",
+   "cat": "Gehäuse",
+   "price": 127.92,
+   "ref": 159.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/fractal-design-meshify-3-rgb-tg-light-pc-case-mid-tower-e-atx-black/GEFD-196-B1.html",
+   "url": "https://www.caseking.de/en/fractal-design-meshify-3-rgb-tg-light-pc-case-mid-tower-e-atx-black/GEFD-196-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 167.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 167.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 127.92
+    },
+    {
+     "d": "2026-12-06",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 127.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause fractal design meshify rgb light midi tower atx schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-fractal-design-north-xl-rc-charcoal-tg-dark-pc-gehause-midi-",
+   "name": "Fractal Design North XL RC Charcoal TG Dark PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - schwarz",
+   "cat": "Gehäuse",
+   "price": 159.92,
+   "ref": 199.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/fractal-design-north-xl-pc-case-mid-tower-atx-tempered-glass-black/GEFD-204-B1.html",
+   "url": "https://www.caseking.de/en/fractal-design-north-xl-pc-case-mid-tower-atx-tempered-glass-black/GEFD-204-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 199.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 159.92
+    },
+    {
+     "d": "2026-12-05",
+     "p": 199.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 159.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause fractal design north charcoal dark midi tower atx tempered glass schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lian-li-o11-vision-m-pc-gehause-micro-atx-tempered-glass-sch",
+   "name": "Lian Li O11 Vision-M PC-Gehäuse, Micro-ATX, Tempered Glass - schwarz",
+   "cat": "Gehäuse",
+   "price": 55.92,
+   "ref": 69.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/lian-li-o11-vision-m-pc-case-micro-atx-tempered-glass-black/GELI-995-B1.html",
+   "url": "https://www.caseking.de/en/lian-li-o11-vision-m-pc-case-micro-atx-tempered-glass-black/GELI-995-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 55.92
+    },
+    {
+     "d": "2026-12-07",
+     "p": 55.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause lian o11 vision micro atx tempered glass schwarz",
    "source": "crawler"
   },
   {
@@ -1918,6 +2594,174 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-rog-hyperion-gr701-big-tower-tempered-glass-weiss",
+   "name": "ASUS ROG Hyperion GR701 Big-Tower, Tempered Glass - weiß",
+   "cat": "Gehäuse",
+   "price": 299.9,
+   "ref": 359.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-hyperion-gr701-full-tower-tempered-glass-white/GEAS-034-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-hyperion-gr701-full-tower-tempered-glass-white/GEAS-034-B1.html",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 359.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 287.91
+    },
+    {
+     "d": "2026-11-29",
+     "p": 359.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 299.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause asus rog hyperion gr701 big tower tempered glass weiss",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-astral-geforce-rtx-5090-oc-edition-32-768-mb-gddr7",
+   "name": "ASUS ROG Astral GeForce RTX 5090 OC Edition, 32,768 MB GDDR7",
+   "cat": "Grafikkarten",
+   "price": 7143.24,
+   "ref": 8499,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-astral-geforce-rtx-5090-oc-edition-32-768-mb-gddr7/GCAS-699-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-astral-geforce-rtx-5090-oc-edition-32-768-mb-gddr7/GCAS-699-B1.html",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 9399
+    },
+    {
+     "d": "2026-10-30",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-01",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-03",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-05",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-07",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-09",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-11",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-14",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-16",
+     "p": 9399
+    },
+    {
+     "d": "2026-11-19",
+     "p": 8499
+    },
+    {
+     "d": "2026-11-21",
+     "p": 8199
+    },
+    {
+     "d": "2026-11-23",
+     "p": 8199
+    },
+    {
+     "d": "2026-11-26",
+     "p": 7699
+    },
+    {
+     "d": "2026-11-28",
+     "p": 7699
+    },
+    {
+     "d": "2026-12-07",
+     "p": 7143.24
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "grafikkarten geforce rtx 5090 asus rog astral geforce rtx 5090 edition 768 gddr7",
+   "source": "crawler"
+  },
+  {
    "id": "c-sandisk-wd-black-sn770m-ssd-2tb-m-2-2230-pcie-gen4-nvme-b-wa",
    "name": "SanDisk WD_BLACK SN770M SSD 2TB M.2 2230 PCIe Gen4 NVMe B-Ware Internes Solid-State-Module",
    "cat": "SSDs",
@@ -2142,6 +2986,880 @@
    "source": "crawler"
   },
   {
+   "id": "c-kolink-umbra-ex180-black-edition-cpu-kuhler-120mm",
+   "name": "Kolink Umbra EX180 Black Edition CPU-Kühler - 120mm",
+   "cat": "Kühlung",
+   "price": 25.41,
+   "ref": 29.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/kolink-umbra-ex180-black-edition-cpu-cooler-120mm/CPKL-002-A1.html",
+   "url": "https://www.caseking.de/en/kolink-umbra-ex180-black-edition-cpu-cooler-120mm/CPKL-002-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 29.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 25.41
+    },
+    {
+     "d": "2026-12-05",
+     "p": 29.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 25.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler kolink umbra ex180 black edition cpu kuhler 120mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-alpenfohn-brocken-4-cpu-kuhler-120mm",
+   "name": "Alpenföhn Brocken 4 CPU-Kühler - 120mm",
+   "cat": "Kühlung",
+   "price": 29.66,
+   "ref": 34.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/alpenfoehn-brocken-4-cpu-cooler-120mm/CPAF-056-A1.html",
+   "url": "https://www.caseking.de/en/alpenfoehn-brocken-4-cpu-cooler-120mm/CPAF-056-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 34.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 29.66
+    },
+    {
+     "d": "2026-12-04",
+     "p": 34.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 29.66
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler alpenfohn brocken cpu kuhler 120mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-jonsbo-cr-3000e-cpu-kuhler-dual-tower-rgb-260w-tdp-schwarz-1",
+   "name": "Jonsbo CR-3000E CPU-Kühler, Dual-Tower, RGB, 260W TDP - schwarz, 120mm",
+   "cat": "Kühlung",
+   "price": 38.16,
+   "ref": 44.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/jonsbo-cr-3000e-cpu-cooler-dual-tower-rgb-260w-tdp-black-120mm/CPJB-062-A1.html",
+   "url": "https://www.caseking.de/en/jonsbo-cr-3000e-cpu-cooler-dual-tower-rgb-260w-tdp-black-120mm/CPJB-062-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 44.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 38.16
+    },
+    {
+     "d": "2026-12-05",
+     "p": 44.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 38.16
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler jonsbo 3000e cpu kuhler dual tower rgb 260w tdp schwarz 120mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-jonsbo-c6-pc-gehause-mini-tower-micro-atx-mit-tragegriff-sch",
+   "name": "Jonsbo C6 PC-Gehäuse, Mini-Tower, Micro-ATX, mit Tragegriff - schwarz",
+   "cat": "Gehäuse",
+   "price": 42.41,
+   "ref": 49.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-with-carrying-handle-black/GEJB-133-A1.html",
+   "url": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-with-carrying-handle-black/GEJB-133-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 42.41
+    },
+    {
+     "d": "2026-12-06",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 42.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause jonsbo mini tower micro atx mit tragegriff schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-noctua-nh-l9i-cpu-kuhler-92mm",
+   "name": "Noctua NH-L9i CPU-Kühler - 92mm",
+   "cat": "Kühlung",
+   "price": 42.41,
+   "ref": 49.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/noctua-nh-l9i-cpu-kuehler-92mm/CPNA-027-A1.html",
+   "url": "https://www.caseking.de/en/noctua-nh-l9i-cpu-kuehler-92mm/CPNA-027-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-21",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 42.41
+    },
+    {
+     "d": "2026-12-07",
+     "p": 42.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler noctua l9i cpu kuhler 92mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-silverstone-sst-ps13b-precision-midi-tower-schwarz",
+   "name": "SilverStone SST-PS13B Precision Midi-Tower - schwarz",
+   "cat": "Gehäuse",
+   "price": 45.81,
+   "ref": 53.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/silverstone-sst-ps13b-precision-midi-tower-schwarz/GESV-393-A1.html",
+   "url": "https://www.caseking.de/silverstone-sst-ps13b-precision-midi-tower-schwarz/GESV-393-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 53.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 45.81
+    },
+    {
+     "d": "2026-12-04",
+     "p": 53.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 45.81
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause silverstone sst ps13b precision midi tower schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-noctua-nh-l9i-17xx-chromax-black-cpu-kuhler-92mm",
+   "name": "Noctua NH-L9i-17xx chromax.black CPU-Kühler - 92mm",
+   "cat": "Kühlung",
+   "price": 50.91,
+   "ref": 59.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/noctua-nh-l9i-17xx-chromax.black-cpu-cooler-92mm/CPNA-081-A1.html",
+   "url": "https://www.caseking.de/en/noctua-nh-l9i-17xx-chromax.black-cpu-cooler-92mm/CPNA-081-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 59.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 50.91
+    },
+    {
+     "d": "2026-12-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 50.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "kuhlung luftkuhler noctua l9i 17xx chromax black cpu kuhler 92mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-jonsbo-n10-pc-gehause-mini-tower-mini-itx-silber",
+   "name": "Jonsbo N10 PC-Gehäuse, Mini-Tower, Mini-ITX - silber",
+   "cat": "Gehäuse",
+   "price": 55.16,
+   "ref": 64.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/jonsbo-n10-pc-case-mini-tower-itx-silver/GEJB-162-A1.html",
+   "url": "https://www.caseking.de/en/jonsbo-n10-pc-case-mini-tower-itx-silver/GEJB-162-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 55.16
+    },
+    {
+     "d": "2026-12-07",
+     "p": 55.16
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause jonsbo n10 mini tower itx silber",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-a31-plus-tg-argb-pc-case-midi-tower-atx-tempered-glass-",
+   "name": "ASUS A31 Plus TG ARGB PC case, Midi Tower, ATX, Tempered Glass - black",
+   "cat": "Gehäuse",
+   "price": 84.91,
+   "ref": 99.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-a31-plus-tg-argb-pc-case-midi-tower-atx-tempered-glass-black/GEAS-052-A1.html",
+   "url": "https://www.caseking.de/en/asus-a31-plus-tg-argb-pc-case-midi-tower-atx-tempered-glass-black/GEAS-052-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 84.91
+    },
+    {
+     "d": "2026-12-01",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 84.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause asus a31 plus argb case midi tower atx tempered glass black",
+   "source": "crawler"
+  },
+  {
+   "id": "c-hyte-x50-midi-tower-taro-milk",
+   "name": "HYTE X50 Midi Tower - Taro Milk",
+   "cat": "Gehäuse",
+   "price": 110.41,
+   "ref": 129.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/hyte-x50-midi-tower-taro-milk/GEHY-056-A1.html",
+   "url": "https://www.caseking.de/en/hyte-x50-midi-tower-taro-milk/GEHY-056-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 110.41
+    },
+    {
+     "d": "2026-12-07",
+     "p": 110.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause hyte x50 midi tower taro milk",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-tuf-gaming-gt502-horizon-pc-gehause-midi-tower-atx-temp",
+   "name": "ASUS TUF Gaming GT502 Horizon PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - weiß",
+   "cat": "Gehäuse",
+   "price": 127.41,
+   "ref": 149.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-gt502-horizon-pc-case-mid-tower-atx-tempered-glass-white/GEAS-050-A1.html",
+   "url": "https://www.caseking.de/en/asus-tuf-gaming-gt502-horizon-pc-case-mid-tower-atx-tempered-glass-white/GEAS-050-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 149.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 127.41
+    },
+    {
+     "d": "2026-12-01",
+     "p": 149.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 127.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause asus tuf gaming gt502 horizon midi tower atx tempered glass weiss",
+   "source": "crawler"
+  },
+  {
    "id": "c-intel-core-i5-12600k-3-70-ghz-alder-lake-s-sockel-1700-boxed",
    "name": "Intel Core i5-12600K 3,70 GHz (Alder Lake-S) Sockel 1700 - boxed",
    "cat": "Prozessoren",
@@ -2228,6 +3946,174 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-proart-pa602-midi-tower-pc-gehause-e-atx-echtholz-tempe",
+   "name": "ASUS ProArt PA602 Midi-Tower PC-Gehäuse, E-ATX, Echtholz, Tempered Glass – Schwarz",
+   "cat": "Gehäuse",
+   "price": 182.66,
+   "ref": 214.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-proart-pa602-pc-case-mid-tower-e-atx-real-wood-tempered-glass-black/GEAS-042-A1.html",
+   "url": "https://www.caseking.de/en/asus-proart-pa602-pc-case-mid-tower-e-atx-real-wood-tempered-glass-black/GEAS-042-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 182.66
+    },
+    {
+     "d": "2026-11-29",
+     "p": 214.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 182.66
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause asus proart pa602 midi tower atx echtholz tempered glass schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lian-li-o11-dynamic-evo-xl-big-tower-schwarz",
+   "name": "Lian Li O11 Dynamic EVO XL Big-Tower - schwarz",
+   "cat": "Gehäuse",
+   "price": 203.91,
+   "ref": 239.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/lian-li-o11-dynamic-evo-xl-full-tower-black/GELI-930-A1.html",
+   "url": "https://www.caseking.de/en/lian-li-o11-dynamic-evo-xl-full-tower-black/GELI-930-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 203.91
+    },
+    {
+     "d": "2026-11-29",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 203.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause lian o11 dynamic evo big tower schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-asrock-radeon-ai-pro-r9700-creator-32gb-grafikkarte-32768-mb",
    "name": "ASRock Radeon AI Pro R9700 Creator 32GB Grafikkarte, 32768 MB GDDR6",
    "cat": "Grafikkarten",
@@ -2307,6 +4193,84 @@
    "seen": "2026-12-07",
    "updated": "2026-12-07",
    "tags": "grafikkarten asrock radeon pro r9700 creator 32gb grafikkarte 32768 gddr6",
+   "source": "crawler"
+  },
+  {
+   "id": "c-jonsplus-bo400-pc-gehause-midi-tower-atx-tempered-glass-gunm",
+   "name": "Jonsplus BO400 PC-Gehäuse, Midi-Tower, ATX, Tempered Glass – gunmetal grey",
+   "cat": "Gehäuse",
+   "price": 239.9,
+   "ref": 279.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/jonsplus-bo400-pc-gehaeuse-midi-tower-atx-tempered-glass-gunmetal-grey/GEJB-167-A1.html",
+   "url": "https://www.caseking.de/jonsplus-bo400-pc-gehaeuse-midi-tower-atx-tempered-glass-gunmetal-grey/GEJB-167-A1.html",
+   "note": "14 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 237.91
+    },
+    {
+     "d": "2026-12-07",
+     "p": 239.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": "gehause jonsplus bo400 midi tower atx tempered glass gunmetal grey",
    "source": "crawler"
   },
   {
@@ -2550,84 +4514,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-zotac-gaming-geforce-rtx-5060-ti-amp-16384-mb-gddr7",
-   "name": "ZOTAC GAMING GeForce RTX 5060 Ti AMP, 16384 MB GDDR7",
-   "cat": "Grafikkarten",
-   "price": 879,
-   "ref": 999,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5060-ti-amp-16384-mb-gddr7/GCZT-285.html",
-   "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5060-ti-amp-16384-mb-gddr7/GCZT-285.html",
-   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 919
-    },
-    {
-     "d": "2026-10-31",
-     "p": 919
-    },
-    {
-     "d": "2026-11-02",
-     "p": 919
-    },
-    {
-     "d": "2026-11-04",
-     "p": 919
-    },
-    {
-     "d": "2026-11-06",
-     "p": 919
-    },
-    {
-     "d": "2026-11-08",
-     "p": 919
-    },
-    {
-     "d": "2026-11-10",
-     "p": 999
-    },
-    {
-     "d": "2026-11-13",
-     "p": 999
-    },
-    {
-     "d": "2026-11-15",
-     "p": 999
-    },
-    {
-     "d": "2026-11-18",
-     "p": 999
-    },
-    {
-     "d": "2026-11-20",
-     "p": 999
-    },
-    {
-     "d": "2026-11-22",
-     "p": 999
-    },
-    {
-     "d": "2026-11-25",
-     "p": 879
-    },
-    {
-     "d": "2026-11-27",
-     "p": 879
-    },
-    {
-     "d": "2026-12-04",
-     "p": 879
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-07",
-   "updated": "2026-12-07",
-   "tags": "grafikkarten geforce rtx 5060 ti zotac gaming geforce rtx 5060 amp 16384 gddr7",
-   "source": "crawler"
-  },
-  {
    "id": "c-noctua-secufirm2-nm-i17xx-mp83-upgrade-kit-fur-prozessorkuhl",
    "name": "Noctua SecuFirm2 NM-i17xx-MP83 Upgrade-Kit für Prozessorkühler (LGA1700) Silber",
    "cat": "Kühlung",
@@ -2667,84 +4553,6 @@
    "seen": "2026-12-07",
    "updated": "2026-12-07",
    "tags": "kuhlung luftkuhler noctua secufirm2 i17xx mp83 upgrade kit fur prozessorkuhler lga1700 silber",
-   "source": "crawler"
-  },
-  {
-   "id": "c-zotac-gaming-geforce-rtx-5090-solid-oc-white-edition-32768-m",
-   "name": "ZOTAC GAMING GeForce RTX 5090 Solid OC White Edition, 32768 MB GDDR7",
-   "cat": "Grafikkarten",
-   "price": 7599,
-   "ref": 8599,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5090-solid-oc-white-edition-32768-mb-gddr7/GCZT-279.html",
-   "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5090-solid-oc-white-edition-32768-mb-gddr7/GCZT-279.html",
-   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 8499
-    },
-    {
-     "d": "2026-10-31",
-     "p": 8499
-    },
-    {
-     "d": "2026-11-02",
-     "p": 8499
-    },
-    {
-     "d": "2026-11-04",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-06",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-08",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-10",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-13",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-15",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-18",
-     "p": 8199
-    },
-    {
-     "d": "2026-11-20",
-     "p": 7999
-    },
-    {
-     "d": "2026-11-22",
-     "p": 7999
-    },
-    {
-     "d": "2026-11-25",
-     "p": 8999
-    },
-    {
-     "d": "2026-11-27",
-     "p": 7299
-    },
-    {
-     "d": "2026-12-04",
-     "p": 7599
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-07",
-   "updated": "2026-12-07",
-   "tags": "grafikkarten geforce rtx 5090 zotac gaming geforce rtx 5090 solid white edition 32768 gddr7",
    "source": "crawler"
   },
   {
@@ -3031,108 +4839,6 @@
    "seen": "2026-12-07",
    "updated": "2026-12-07",
    "tags": "kuhlung luftkuhler deepcool ak500 zero dark prozessor schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-asus-prime-b760m-k-intel-b760-mainboard-sockel-1700-ddr5",
-   "name": "ASUS Prime B760M-K, Intel B760 Mainboard, Sockel 1700, DDR5",
-   "cat": "Mainboards",
-   "price": 89.9,
-   "ref": 99.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/asus-prime-b760m-k-intel-b760-mainboard-sockel-1700-ddr5/MBAS-701.html",
-   "url": "https://www.caseking.de/asus-prime-b760m-k-intel-b760-mainboard-sockel-1700-ddr5/MBAS-701.html",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 89.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-07",
-   "updated": "2026-12-07",
-   "tags": "mainboards intel lga1700 b760 asus prime b760m intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   }
  ],
