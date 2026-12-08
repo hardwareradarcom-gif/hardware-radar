@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:05:43.218Z",
+ "updated": "2026-12-08T19:29:32.985Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1110,8 +1110,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
-   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1180,8 +1180,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "url": "https://lcgs.thermaltake.de/en/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1241,6 +1241,88 @@
    "seen": "2026-12-08",
    "updated": "2026-12-08",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th420 argb snow white aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-sapphire-b650m-e-mainboard-sockel-am5-amd-b650-matx-ddr5",
+   "name": "Sapphire B650M-E Mainboard, Sockel AM5, AMD B650, mATX, DDR5",
+   "cat": "Mainboards",
+   "price": 84.9,
+   "ref": 119.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/sapphire-b650m-e-motherboard-socket-am5-amd-b650-matx-ddr5/MBSP-017.html",
+   "url": "https://www.caseking.de/en/sapphire-b650m-e-motherboard-socket-am5-amd-b650-matx-ddr5/MBSP-017.html",
+   "note": "29 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 119.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 119.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 84.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "mainboards am5 b650 sapphire b650m mainboard sockel am5 amd b650 matx ddr5",
    "source": "crawler"
   },
   {
@@ -2130,88 +2212,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-sapphire-pure-b850m-wifi-mainboard-sockel-am5-amd-b850-matx-",
-   "name": "Sapphire Pure B850M WiFi Mainboard, Sockel AM5, AMD B850, mATX, DDR5",
-   "cat": "Mainboards",
-   "price": 130.81,
-   "ref": 163.52,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/sapphire-pure-b850m-wifi-motherboard-socket-am5-amd-b850-matx-ddr5/MBSP-015-B1.html",
-   "url": "https://www.caseking.de/en/sapphire-pure-b850m-wifi-motherboard-socket-am5-amd-b850-matx-ddr5/MBSP-015-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 163.52
-    },
-    {
-     "d": "2026-10-31",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-01",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-03",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-05",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-07",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-09",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-11",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-14",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-16",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-18",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-21",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-23",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-25",
-     "p": 163.52
-    },
-    {
-     "d": "2026-11-28",
-     "p": 130.81
-    },
-    {
-     "d": "2026-12-08",
-     "p": 130.81
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-08",
-   "updated": "2026-12-08",
-   "tags": "mainboards am5 b850 sapphire pure b850m wifi mainboard sockel am5 amd b850 matx ddr5",
-   "source": "crawler"
-  },
-  {
    "id": "c-msi-pro-b850-p-wifi-mainboard-sockel-am5-amd-b850-atx-ddr5",
    "name": "MSI PRO B850-P WiFi Mainboard, Sockel AM5, AMD B850, ATX, DDR5",
    "cat": "Mainboards",
@@ -2299,88 +2299,6 @@
    "seen": "2026-12-08",
    "updated": "2026-12-08",
    "tags": "mainboards am5 b850 msi pro b850 wifi mainboard sockel am5 amd atx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-sapphire-pure-b850a-wifi7-mainboard-amd-b850-sockel-am5-ddr5",
-   "name": "Sapphire Pure B850A WiFi7 Mainboard, AMD B850, Sockel AM5, DDR5",
-   "cat": "Mainboards",
-   "price": 162.99,
-   "ref": 203.74,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/sapphire-pure-b850a-wifi7-mainboard-amd-b850-sockel-am5-ddr5/MBSP-013-B1.html",
-   "url": "https://www.caseking.de/en/sapphire-pure-b850a-wifi7-mainboard-amd-b850-sockel-am5-ddr5/MBSP-013-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 203.74
-    },
-    {
-     "d": "2026-10-31",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-01",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-03",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-05",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-07",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-09",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-11",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-14",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-16",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-18",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-21",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-23",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-25",
-     "p": 203.74
-    },
-    {
-     "d": "2026-11-28",
-     "p": 162.99
-    },
-    {
-     "d": "2026-12-08",
-     "p": 162.99
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-08",
-   "updated": "2026-12-08",
-   "tags": "mainboards am5 b850 sapphire pure b850a wifi7 mainboard amd b850 sockel am5 ddr5",
    "source": "crawler"
   },
   {
@@ -2663,6 +2581,96 @@
    "seen": "2026-12-08",
    "updated": "2026-12-08",
    "tags": "netzteile 1000 w+ quiet power zone plus platinum netzteil vollmodular atx pcie 000 watt schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-phanteks-amp-gh-850w-80-plus-gold-netzteil-pcie-5-1-atx-3-1-",
+   "name": "Phanteks AMP GH 850W 80 PLUS Gold Netzteil, PCIe 5.1, ATX 3.1 - 850 Watt, weiß",
+   "cat": "Netzteile",
+   "price": 87.92,
+   "ref": 109.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/phanteks-amp-gh-850w-80-plus-gold-power-supply-pcie-5.1-atx-3.1-850-watt-white/NEPH-025-B1.html",
+   "url": "https://www.caseking.de/en/phanteks-amp-gh-850w-80-plus-gold-power-supply-pcie-5.1-atx-3.1-850-watt-white/NEPH-025-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 109.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 109.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 109.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 87.92
+    },
+    {
+     "d": "2026-12-03",
+     "p": 109.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 87.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "netzteile 850 w phanteks amp 850w plus gold netzteil pcie atx 850 watt weiss",
    "source": "crawler"
   },
   {
@@ -3374,6 +3382,84 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-wasserkuhlung-",
+   "name": "ASUS ROG Strix LC III 360 ARGB LCD All-in-One-Wasserkühlung - 360mm, schwarz",
+   "cat": "Kühlung",
+   "price": 191.92,
+   "ref": 239.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-water-cooling-360mm-black/WASE-889-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-water-cooling-360mm-black/WASE-889-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-02",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 191.92
+    },
+    {
+     "d": "2026-11-29",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 191.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "kuhlung aio-wasserkuhlung asus rog strix iii 360 argb lcd all one wasserkuhlung 360mm schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-rog-strix-b550-f-gaming-mainboard-sockel-am4-amd-b550-a",
    "name": "ASUS ROG STRIX B550-F Gaming Mainboard, Sockel AM4, AMD B550, ATX, DDR4",
    "cat": "Mainboards",
@@ -3715,6 +3801,76 @@
    "seen": "2026-12-08",
    "updated": "2026-12-08",
    "tags": "gehause lian o11 vision micro atx tempered glass schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-be-quiet-pure-loop-3-lx-aio-cooler-360-mm",
+   "name": "be quiet! Pure Loop 3 LX AIO Cooler - 360 mm",
+   "cat": "Kühlung",
+   "price": 83.92,
+   "ref": 104.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-pure-loop-3-lx-aio-cooler-360-mm/WASE-1008-B1.html",
+   "url": "https://www.caseking.de/en/be-quiet-pure-loop-3-lx-aio-cooler-360-mm/WASE-1008-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-06",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 83.92
+    },
+    {
+     "d": "2026-11-29",
+     "p": 104.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 83.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "kuhlung aio-wasserkuhlung quiet pure loop aio cooler 360",
    "source": "crawler"
   },
   {
@@ -4374,6 +4530,88 @@
    "source": "crawler"
   },
   {
+   "id": "c-sapphire-pulse-a520m-e-mainboard-sockel-am4-amd-a520-matx-dd",
+   "name": "Sapphire Pulse A520M-E Mainboard, Sockel AM4, AMD A520, mATX, DDR4",
+   "cat": "Mainboards",
+   "price": 52.9,
+   "ref": 62.52,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/sapphire-pulse-a520m-e-motherboard-socket-am4-amd-a520-matx-ddr4/MBSP-019.html",
+   "url": "https://www.caseking.de/en/sapphire-pulse-a520m-e-motherboard-socket-am4-amd-a520-matx-ddr4/MBSP-019.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 62.52
+    },
+    {
+     "d": "2026-10-31",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-01",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-03",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-05",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-07",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-09",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-11",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-14",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-16",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-18",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-21",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-23",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-25",
+     "p": 62.52
+    },
+    {
+     "d": "2026-11-28",
+     "p": 62.52
+    },
+    {
+     "d": "2026-12-08",
+     "p": 52.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "mainboards am4 a520 sapphire pulse a520m mainboard sockel am4 amd a520 matx ddr4",
+   "source": "crawler"
+  },
+  {
    "id": "c-kolink-umbra-ex180-black-edition-cpu-kuhler-120mm",
    "name": "Kolink Umbra EX180 Black Edition CPU-Kühler - 120mm",
    "cat": "Kühlung",
@@ -4998,6 +5236,96 @@
    "source": "crawler"
   },
   {
+   "id": "c-kolink-regulator-80-plus-gold-psu-atx-3-0-pcie-5-0-modular-7",
+   "name": "Kolink Regulator 80 PLUS Gold PSU, ATX 3.0, PCIe 5.0, modular - 750 Watts",
+   "cat": "Netzteile",
+   "price": 59.41,
+   "ref": 69.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/kolink-regulator-80-plus-gold-psu-atx-3.0-pcie-5.0-modular-750-watts/NEKL-047-A1.html",
+   "url": "https://www.caseking.de/en/kolink-regulator-80-plus-gold-psu-atx-3.0-pcie-5.0-modular-750-watts/NEKL-047-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 99.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 99.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 59.41
+    },
+    {
+     "d": "2026-12-02",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 59.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "netzteile 750 w kolink regulator plus gold psu atx pcie modular 750 watts",
+   "source": "crawler"
+  },
+  {
    "id": "c-be-quiet-system-power-11-80-plus-bronze-netzteil-atx-3-1-pci",
    "name": "be quiet! System Power 11 80 PLUS Bronze Netzteil, ATX 3.1, PCIe 5.1 - 750 Watt, schwarz",
    "cat": "Netzteile",
@@ -5331,6 +5659,186 @@
    "seen": "2026-12-08",
    "updated": "2026-12-08",
    "tags": "gehause zalman p30 mini tower matx tempered glass schwarz weiss",
+   "source": "crawler"
+  },
+  {
+   "id": "c-alphacool-core-1-aurora-cpu-cooler-argb-black",
+   "name": "Alphacool Core 1 Aurora CPU cooler, ARGB - Black",
+   "cat": "Kühlung",
+   "price": 101.91,
+   "ref": 119.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/alphacool-core-1-aurora-cpu-cooler-argb-black/WACP-536-A1.html",
+   "url": "https://www.caseking.de/en/alphacool-core-1-aurora-cpu-cooler-argb-black/WACP-536-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 119.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 101.91
+    },
+    {
+     "d": "2026-11-25",
+     "p": 101.91
+    },
+    {
+     "d": "2026-11-27",
+     "p": 101.91
+    },
+    {
+     "d": "2026-11-28",
+     "p": 86.62
+    },
+    {
+     "d": "2026-12-05",
+     "p": 119.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 119.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 101.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "kuhlung luftkuhler alphacool core aurora cpu cooler argb black",
+   "source": "crawler"
+  },
+  {
+   "id": "c-gigabyte-g25f2a-24-5-zoll-fhd-gaming-monitor-240hz-ss-ips-pa",
+   "name": "GIGABYTE G25F2A 24,5 Zoll FHD Gaming-Monitor, 240Hz, SS-IPS-Panel, Freesync Premium",
+   "cat": "Monitore",
+   "price": 110.41,
+   "ref": 129.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/gigabyte-g25f2a-24.5-inch-fhd-gaming-monitor-240hz-ss-ips-panel-freesync-premium/TFGB-078-A1.html",
+   "url": "https://www.caseking.de/en/gigabyte-g25f2a-24.5-inch-fhd-gaming-monitor-240hz-ss-ips-panel-freesync-premium/TFGB-078-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 129.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 110.41
+    },
+    {
+     "d": "2026-12-03",
+     "p": 129.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 110.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "monitore 24,5\" gigabyte g25f2a zoll fhd gaming monitor 240hz ips panel freesync premium",
    "source": "crawler"
   },
   {
@@ -6530,6 +7038,88 @@
    "source": "crawler"
   },
   {
+   "id": "c-sapphire-pulse-a620am-mainboard-sockel-am5-amd-a620-matx-ddr",
+   "name": "Sapphire Pulse A620AM Mainboard, Sockel AM5, AMD A620, mATX, DDR5",
+   "cat": "Mainboards",
+   "price": 72.9,
+   "ref": 82.19,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/sapphire-pulse-a620am-motherboard-socket-am5-amd-a620-matx-ddr5/MBSP-018.html",
+   "url": "https://www.caseking.de/en/sapphire-pulse-a620am-motherboard-socket-am5-amd-a620-matx-ddr5/MBSP-018.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 82.19
+    },
+    {
+     "d": "2026-10-31",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-01",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-03",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-05",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-07",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-09",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-11",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-14",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-16",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-18",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-21",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-23",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-25",
+     "p": 82.19
+    },
+    {
+     "d": "2026-11-28",
+     "p": 82.19
+    },
+    {
+     "d": "2026-12-08",
+     "p": 72.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-08",
+   "updated": "2026-12-08",
+   "tags": "mainboards am5 a620 sapphire pulse a620am mainboard sockel am5 amd a620 matx ddr5",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-prime-b760m-plus-intel-b760-mainboard-sockel-1700-ddr5",
    "name": "ASUS Prime B760M-Plus, Intel B760 Mainboard, Sockel 1700, DDR5",
    "cat": "Mainboards",
@@ -6605,248 +7195,6 @@
    "seen": "2026-12-08",
    "updated": "2026-12-08",
    "tags": "mainboards intel lga1700 b760 asus prime b760m plus intel b760 mainboard sockel 1700 ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-koorui-g2411p-23-8-gaming-monitor-ips-200-hz-full-hd-schwarz",
-   "name": "KOORUI G2411P 23.8\" Gaming-Monitor IPS 200 Hz Full HD Schwarz",
-   "cat": "Monitore",
-   "price": 93.93,
-   "ref": 104.89,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/koorui-g2411p-23-8-gaming-monitor-ips-200-hz-full-hd-schwarz-100592155/",
-   "url": "https://www.jacob.de/produkt/koorui-g2411p-23-8-gaming-monitor-ips-200-hz-full-hd-schwarz-100592155/",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 104.89
-    },
-    {
-     "d": "2026-10-31",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-01",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-02",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-03",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-05",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-08",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-10",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-12",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-15",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-18",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-20",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-23",
-     "p": 104.89
-    },
-    {
-     "d": "2026-11-27",
-     "p": 93.93
-    },
-    {
-     "d": "2026-12-08",
-     "p": 93.93
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-08",
-   "updated": "2026-12-08",
-   "tags": "monitore 23,8\" koorui g2411p gaming monitor ips 200 full schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-ki",
-   "name": "Kingston Fury Beast RGB DDR5-5600 RAM, CL40, XMP - 16 GB Dual-Kit, black",
-   "cat": "Arbeitsspeicher",
-   "price": 314.9,
-   "ref": 349.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-kit-black/MEKI-097-A1.html",
-   "url": "https://www.caseking.de/en/kingston-fury-beast-rgb-ddr5-5600-ram-cl40-xmp-16-gb-dual-kit-black/MEKI-097-A1.html",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 349.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 349.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 297.41
-    },
-    {
-     "d": "2026-12-08",
-     "p": 314.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-08",
-   "updated": "2026-12-08",
-   "tags": "arbeitsspeicher ddr5 16 gb kingston fury beast rgb ddr5 5600 ram cl40 xmp dual kit black",
-   "source": "crawler"
-  },
-  {
-   "id": "c-g-skill-trident-z5-rgb-ddr5-6000-ram-cl30-xmp-64-gb-dual-kit",
-   "name": "G.Skill Trident Z5 RGB DDR5-6000 RAM, CL30, XMP - 64 GB Dual-Kit, black",
-   "cat": "Arbeitsspeicher",
-   "price": 1214.91,
-   "ref": 1349.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/g.skill-trident-z5-rgb-ddr5-6000-ram-cl30-xmp-64-gb-dual-kit-black/MEGS-294-A1.html",
-   "url": "https://www.caseking.de/en/g.skill-trident-z5-rgb-ddr5-6000-ram-cl30-xmp-64-gb-dual-kit-black/MEGS-294-A1.html",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 1349.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 1199.9
-    },
-    {
-     "d": "2026-12-08",
-     "p": 1214.91
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-08",
-   "updated": "2026-12-08",
-   "tags": "arbeitsspeicher ddr5 64 gb skill trident rgb ddr5 6000 ram cl30 xmp dual kit black",
    "source": "crawler"
   }
  ],
