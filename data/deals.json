@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:31:40.460Z",
+ "updated": "2026-12-16T01:29:17.549Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1094,8 +1094,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "gehause kolink observatory mesh argb midi tower weiss",
    "source": "crawler"
   },
@@ -1164,8 +1164,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "netzteile sfx sharkoon rebel p20 850w netzteil",
    "source": "crawler"
   },
@@ -1262,8 +1262,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "monitore 49\" thermaltake lcgs tpm o49cdq dqhd curved gaming monitor",
    "source": "crawler"
   },
@@ -1360,103 +1360,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 280 aio wasserkuhlung",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-pure-rock-3-lx-cpu-cooler-120mm-black",
-   "name": "be quiet! Pure Rock 3 LX CPU cooler - 120mm, black",
-   "cat": "Kühlung",
-   "price": 27.72,
-   "ref": 37.9,
-   "shop": "Conrad",
-   "shopUrl": "https://www.conrad.de/de/p/bequiet-pure-rock-3-lx-cpu-kuehler-mit-luefter-intel-lga-1700-3540452.html",
-   "url": "https://www.conrad.de/de/p/bequiet-pure-rock-3-lx-cpu-kuehler-mit-luefter-intel-lga-1700-3540452.html",
-   "note": "27 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-02",
-     "p": 25.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 37.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 37.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 37.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 27.72
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "kuhlung luftkuhler quiet pure rock cpu cooler 120mm black",
    "source": "crawler"
   },
   {
@@ -1536,9 +1442,111 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "mainboards intel lga1851 z890 msi mpg z890i edge wifi mainboard sockel 1851 intel z890 mini itx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-th240-v2-ultra-argb-snow-white-aio-wasserku",
+   "name": "Thermaltake LCGS TH240 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
+   "cat": "Kühlung",
+   "price": 74.9,
+   "ref": 99.9,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
+   "url": "https://lcgs.thermaltake.de/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
+   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-10",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-11",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-12",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-13",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-14",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 74.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th240 ultra argb snow white aio wasserkuhlung lcd display",
    "source": "crawler"
   },
   {
@@ -1626,8 +1634,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "mainboards intel lga1851 b860 asrock b860m mainboard sockel 1851 intel b860 matx ddr5",
    "source": "crawler"
   },
@@ -1708,165 +1716,87 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "mainboards intel lga1700 z790 msi pro z790 wifi sockel lga 1700 intel atx ddr5",
    "source": "crawler"
   },
   {
-   "id": "c-asus-pro-b810m-c-csm-mainboard-sockel-lga-1851-intel-h810-ma",
-   "name": "ASUS Pro B810M-C-CSM Mainboard, Sockel LGA 1851, Intel H810, mATX, DDR5",
-   "cat": "Mainboards",
-   "price": 97.9,
-   "ref": 124.29,
+   "id": "c-jonsbo-c6-pc-gehause-mini-tower-micro-atx-mit-tragegriff-sch",
+   "name": "Jonsbo C6 PC-Gehäuse, Mini-Tower, Micro-ATX, mit Tragegriff - schwarz",
+   "cat": "Gehäuse",
+   "price": 39.91,
+   "ref": 49.9,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-pro-b810m-c-csm-motherboard-socket-lga-1851-intel-h810-matx-ddr5/MBAS-826.html",
-   "url": "https://www.caseking.de/en/asus-pro-b810m-c-csm-motherboard-socket-lga-1851-intel-h810-matx-ddr5/MBAS-826.html",
-   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "shopUrl": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-with-carrying-handle-black/GEJB-133-B1.html",
+   "url": "https://www.caseking.de/en/jonsbo-c6-pc-case-mini-tower-micro-atx-with-carrying-handle-black/GEJB-133-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-10-30",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-01",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-03",
-     "p": 124.29
-    },
-    {
      "d": "2026-11-05",
-     "p": 124.29
+     "p": 49.9
     },
     {
      "d": "2026-11-07",
-     "p": 124.29
+     "p": 49.9
     },
     {
      "d": "2026-11-09",
-     "p": 124.29
+     "p": 49.9
     },
     {
      "d": "2026-11-11",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-14",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-16",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-19",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-21",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-23",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-26",
-     "p": 124.29
-    },
-    {
-     "d": "2026-11-28",
-     "p": 124.29
-    },
-    {
-     "d": "2026-12-12",
-     "p": 97.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "mainboards intel lga1851 b810 asus pro b810m csm mainboard sockel lga 1851 intel h810 matx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-msi-pro-h610m-g-mainboard-micro-atx-intel-h610-lga-1700-ddr5",
-   "name": "MSI PRO H610M-G Mainboard micro ATX Intel H610 LGA 1700 DDR5 Schwarz",
-   "cat": "Mainboards",
-   "price": 56.73,
-   "ref": 71.99,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/msi-pro-h610m-g-mainboard-micro-atx-intel-h610-lga-1700-ddr5-schwarz-100270968/",
-   "url": "https://www.jacob.de/produkt/msi-pro-h610m-g-mainboard-micro-atx-intel-h610-lga-1700-ddr5-schwarz-100270968/",
-   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 57.98
-    },
-    {
-     "d": "2026-10-31",
-     "p": 57.98
-    },
-    {
-     "d": "2026-11-01",
-     "p": 57.98
-    },
-    {
-     "d": "2026-11-02",
-     "p": 57.98
-    },
-    {
-     "d": "2026-11-03",
-     "p": 57.98
-    },
-    {
-     "d": "2026-11-06",
-     "p": 57.98
-    },
-    {
-     "d": "2026-11-08",
-     "p": 57.98
-    },
-    {
-     "d": "2026-11-11",
-     "p": 57.98
+     "p": 49.9
     },
     {
      "d": "2026-11-13",
-     "p": 57.98
+     "p": 49.9
     },
     {
      "d": "2026-11-16",
-     "p": 80.92
+     "p": 49.9
     },
     {
      "d": "2026-11-18",
-     "p": 63.05
+     "p": 49.9
     },
     {
-     "d": "2026-11-21",
-     "p": 63.05
+     "d": "2026-11-20",
+     "p": 49.9
     },
     {
-     "d": "2026-11-24",
-     "p": 81.12
+     "d": "2026-11-23",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 49.9
     },
     {
      "d": "2026-11-28",
-     "p": 81.23
+     "p": 42.41
     },
     {
-     "d": "2026-12-13",
-     "p": 56.73
+     "d": "2026-12-06",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 42.41
+    },
+    {
+     "d": "2026-12-16",
+     "p": 39.91
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "mainboards intel lga1700 h610 msi pro h610m mainboard micro atx intel h610 lga 1700 ddr5 schwarz",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "gehause jonsbo mini tower micro atx mit tragegriff schwarz",
    "source": "crawler"
   },
   {
@@ -1946,255 +1876,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "mainboards intel lga1700 z790 msi z790 gaming plus wifi sockel lga 1700 intel atx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-asus-prime-b860m-k-mainboard-sockel-lga-1851-intel-b860-micr",
-   "name": "ASUS Prime B860M-K Mainboard, Sockel LGA 1851, Intel B860, Micro-ATX, DDR5",
-   "cat": "Mainboards",
-   "price": 114.9,
-   "ref": 140.53,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-prime-b860m-k-motherboard-socket-lga-1851-intel-b860-micro-atx-ddr5/MBAS-823.html",
-   "url": "https://www.caseking.de/en/asus-prime-b860m-k-motherboard-socket-lga-1851-intel-b860-micro-atx-ddr5/MBAS-823.html",
-   "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-01",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-03",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-05",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-07",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-09",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-11",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-14",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-16",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-19",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-21",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-23",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-26",
-     "p": 140.53
-    },
-    {
-     "d": "2026-11-28",
-     "p": 140.53
-    },
-    {
-     "d": "2026-12-12",
-     "p": 114.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "mainboards intel lga1851 b860 asus prime b860m mainboard sockel lga 1851 intel b860 micro atx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-gigabyte-b860m-d3hp-mainboard-sockel-1851-intel-b860-matx-dd",
-   "name": "GIGABYTE B860M D3HP Mainboard, Sockel 1851, Intel B860, mATX, DDR5",
-   "cat": "Mainboards",
-   "price": 104.9,
-   "ref": 128.18,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/gigabyte-b860m-d3hp-motherboard-socket-1851-intel-b860-matx-ddr5/MBGB-669.html",
-   "url": "https://www.caseking.de/en/gigabyte-b860m-d3hp-motherboard-socket-1851-intel-b860-matx-ddr5/MBGB-669.html",
-   "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 128.18
-    },
-    {
-     "d": "2026-10-31",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-01",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-03",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-05",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-07",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-09",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-11",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-14",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-16",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-19",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-21",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-23",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-26",
-     "p": 128.18
-    },
-    {
-     "d": "2026-11-28",
-     "p": 102.54
-    },
-    {
-     "d": "2026-12-08",
-     "p": 83.92
-    },
-    {
-     "d": "2026-12-12",
-     "p": 104.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "mainboards intel lga1851 b860 gigabyte b860m d3hp mainboard sockel 1851 intel b860 matx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-gigabyte-b840m-ds3h-mainboard-sockel-am5-amd-b840-micro-atx-",
-   "name": "GIGABYTE B840M DS3H Mainboard, Sockel AM5, AMD B840, Micro-ATX, DDR5",
-   "cat": "Mainboards",
-   "price": 94.9,
-   "ref": 115.76,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/gigabyte-b840m-ds3h-motherboard-socket-am5-amd-b840-micro-atx-ddr5/MBGB-673.html",
-   "url": "https://www.caseking.de/en/gigabyte-b840m-ds3h-motherboard-socket-am5-amd-b840-micro-atx-ddr5/MBGB-673.html",
-   "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 115.76
-    },
-    {
-     "d": "2026-10-31",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-01",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-03",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-05",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-07",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-09",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-11",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-14",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-16",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-19",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-21",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-23",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-26",
-     "p": 115.76
-    },
-    {
-     "d": "2026-11-28",
-     "p": 115.76
-    },
-    {
-     "d": "2026-12-12",
-     "p": 94.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "mainboards am5 b840 gigabyte b840m ds3h mainboard sockel am5 amd b840 micro atx ddr5",
    "source": "crawler"
   },
   {
@@ -2274,95 +1958,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "grafikkarten geforce rtx 5090 gigabyte geforce rtx 5090 gaming 32g 32768 gddr7",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-dark-rock-6-cpu-kuhler-pwm-135mm-schwarz",
-   "name": "Be quiet! Dark Rock 6 CPU-Kühler, PWM - 135mm, schwarz",
-   "cat": "Kühlung",
-   "price": 62.18,
-   "ref": 74.9,
-   "shop": "Conrad",
-   "shopUrl": "https://www.conrad.de/de/p/bequiet-dark-rock-6-cpu-kuehler-passiv-89-95-m-h-2000-u-min-3779942.html",
-   "url": "https://www.conrad.de/de/p/bequiet-dark-rock-6-cpu-kuehler-passiv-89-95-m-h-2000-u-min-3779942.html",
-   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 74.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 62.18
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "kuhlung luftkuhler quiet dark rock cpu kuhler pwm 135mm schwarz",
    "source": "crawler"
   },
   {
@@ -2438,8 +2036,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "monitore 17,3\" asus zenscreen fold oled mq17qh monitor 90lm09ev b01170",
    "source": "crawler"
   },
@@ -2516,243 +2114,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "gehause jonsplus bo400cg midi tower atx tempered glass gunmetal grey",
-   "source": "crawler"
-  },
-  {
-   "id": "c-sharkoon-rebel-p20-sfx-1000w-pc-netzteil",
-   "name": "Sharkoon Rebel P20 SFX 1000W, PC-Netzteil",
-   "cat": "Netzteile",
-   "price": 173.9,
-   "ref": 199.9,
-   "shop": "ALTERNATE",
-   "shopUrl": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-1000W-PC-Netzteil/html/product/100227474",
-   "url": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-1000W-PC-Netzteil/html/product/100227474",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-12",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 173.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 173.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 173.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 173.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 199.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 173.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 199.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 173.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 199.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 173.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "netzteile sfx sharkoon rebel p20 1000w netzteil",
-   "source": "crawler"
-  },
-  {
-   "id": "c-gigabyte-h610m-s2h-mainboard-sockel-1700-intel-h610-micro-at",
-   "name": "GIGABYTE H610M S2H Mainboard, Sockel 1700, Intel H610, Micro-ATX, DDR5",
-   "cat": "Mainboards",
-   "price": 82.9,
-   "ref": 94.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/gigabyte-h610m-s2h-motherboard-socket-1700-intel-h610-micro-atx-ddr5/MBGB-556.html",
-   "url": "https://www.caseking.de/en/gigabyte-h610m-s2h-motherboard-socket-1700-intel-h610-micro-atx-ddr5/MBGB-556.html",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-05",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 94.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 94.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 82.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "mainboards intel lga1700 h610 gigabyte h610m s2h mainboard sockel 1700 intel h610 micro atx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-sparkle-arc-pro-b70-blower-grafikkarte-32768-mb-gddr6",
-   "name": "Sparkle Arc Pro B70 Blower Grafikkarte, 32768 MB GDDR6",
-   "cat": "Grafikkarten",
-   "price": 1879,
-   "ref": 2149,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/sparkle-arc-pro-b70-blower-grafikkarte-32768-mb-gddr6/GCSK-012.html",
-   "url": "https://www.caseking.de/sparkle-arc-pro-b70-blower-grafikkarte-32768-mb-gddr6/GCSK-012.html",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-21",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-23",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-26",
-     "p": 2149
-    },
-    {
-     "d": "2026-11-28",
-     "p": 2149
-    },
-    {
-     "d": "2026-12-12",
-     "p": 1879
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "grafikkarten sparkle arc pro b70 blower grafikkarte 32768 gddr6",
    "source": "crawler"
   },
   {
@@ -2780,8 +2144,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware toughliquid ultra 420 aio wasserkuhlung",
    "source": "crawler"
   },
@@ -2846,173 +2210,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "kuhlung aio-wasserkuhlung arctic liquid freezer iii pro 360 argb aio wasserkuhlung 360mm weiss",
-   "source": "crawler"
-  },
-  {
-   "id": "c-jonsbo-cr-1400-evo-cpu-kuhler",
-   "name": "Jonsbo CR-1400 EVO CPU-Kühler",
-   "cat": "Kühlung",
-   "price": 15.88,
-   "ref": 17.9,
-   "shop": "Conrad",
-   "shopUrl": "https://www.conrad.de/de/p/jonsbo-cr-1400-evo-cpu-kuehler-mit-luefter-intel-lga-1700-intel-lga-1200-intel-lga-1151-intel-lga-1150-intel-lga-3024227.html",
-   "url": "https://www.conrad.de/de/p/jonsbo-cr-1400-evo-cpu-kuehler-mit-luefter-intel-lga-1700-intel-lga-1200-intel-lga-1151-intel-lga-1150-intel-lga-3024227.html",
-   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 17.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 17.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 17.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 17.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 15.88
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "kuhlung luftkuhler jonsbo 1400 evo cpu kuhler",
-   "source": "crawler"
-  },
-  {
-   "id": "c-lg-27bp55u-b-27-4k-uhd-ips-monitor-silber",
-   "name": "LG 27BP55U-B 27\" 4K UHD IPS Monitor Silber",
-   "cat": "Monitore",
-   "price": 187.21,
-   "ref": 209.09,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/lg-27bp55u-b-27-4k-uhd-ips-monitor-silber-100503860/",
-   "url": "https://www.jacob.de/produkt/lg-27bp55u-b-27-4k-uhd-ips-monitor-silber-100503860/",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 233.18
-    },
-    {
-     "d": "2026-10-31",
-     "p": 233.18
-    },
-    {
-     "d": "2026-11-01",
-     "p": 233.18
-    },
-    {
-     "d": "2026-11-02",
-     "p": 233.18
-    },
-    {
-     "d": "2026-11-04",
-     "p": 226.68
-    },
-    {
-     "d": "2026-11-06",
-     "p": 226.68
-    },
-    {
-     "d": "2026-11-08",
-     "p": 226.68
-    },
-    {
-     "d": "2026-11-11",
-     "p": 226.68
-    },
-    {
-     "d": "2026-11-13",
-     "p": 226.68
-    },
-    {
-     "d": "2026-11-16",
-     "p": 226.68
-    },
-    {
-     "d": "2026-11-19",
-     "p": 209.09
-    },
-    {
-     "d": "2026-11-21",
-     "p": 209.09
-    },
-    {
-     "d": "2026-11-24",
-     "p": 209.09
-    },
-    {
-     "d": "2026-11-28",
-     "p": 209.09
-    },
-    {
-     "d": "2026-12-12",
-     "p": 187.21
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "monitore 27\" 27bp55u uhd ips monitor silber",
    "source": "crawler"
   },
   {
@@ -3104,95 +2304,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "mainboards intel lga1851 b860 gigabyte b860m eagle mainboard sockel 1851 intel b860 matx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-noctua-nh-l9x65-cpu-kuhler-92mm",
-   "name": "Noctua NH-L9x65 CPU-Kühler - 92mm",
-   "cat": "Kühlung",
-   "price": 53.77,
-   "ref": 59.9,
-   "shop": "Conrad",
-   "shopUrl": "https://www.conrad.de/de/p/noctua-nh-l9x65-cpu-kuehler-mit-luefter-amd-am4-amd-am5-intel-lga-1150-intel-lga-1151-intel-lga-1155-intel-lga-2498975.html",
-   "url": "https://www.conrad.de/de/p/noctua-nh-l9x65-cpu-kuehler-mit-luefter-amd-am4-amd-am5-intel-lga-1150-intel-lga-1151-intel-lga-1155-intel-lga-2498975.html",
-   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 59.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 59.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 59.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 59.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 53.77
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
-   "tags": "kuhlung luftkuhler noctua l9x65 cpu kuhler 92mm",
    "source": "crawler"
   },
   {
@@ -3268,9 +2382,87 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-15",
-   "updated": "2026-12-15",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
    "tags": "monitore 27\" benq series ma270s ips thunderbolt monitor silber",
+   "source": "crawler"
+  },
+  {
+   "id": "c-msi-pro-h610m-g-mainboard-micro-atx-intel-h610-lga-1700-ddr5",
+   "name": "MSI PRO H610M-G Mainboard micro ATX Intel H610 LGA 1700 DDR5 Schwarz",
+   "cat": "Mainboards",
+   "price": 56.73,
+   "ref": 63.05,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/msi-pro-h610m-g-mainboard-micro-atx-intel-h610-lga-1700-ddr5-schwarz-100270968/",
+   "url": "https://www.jacob.de/produkt/msi-pro-h610m-g-mainboard-micro-atx-intel-h610-lga-1700-ddr5-schwarz-100270968/",
+   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 57.98
+    },
+    {
+     "d": "2026-10-31",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-01",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-02",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-03",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-06",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-08",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-11",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-13",
+     "p": 57.98
+    },
+    {
+     "d": "2026-11-16",
+     "p": 80.92
+    },
+    {
+     "d": "2026-11-18",
+     "p": 63.05
+    },
+    {
+     "d": "2026-11-21",
+     "p": 63.05
+    },
+    {
+     "d": "2026-11-24",
+     "p": 81.12
+    },
+    {
+     "d": "2026-11-28",
+     "p": 81.23
+    },
+    {
+     "d": "2026-12-13",
+     "p": 56.73
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "mainboards intel lga1700 h610 msi pro h610m mainboard micro atx intel h610 lga 1700 ddr5 schwarz",
    "source": "crawler"
   }
  ],
