@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:29:17.549Z",
+ "updated": "2026-12-16T02:54:36.428Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1170,14 +1170,92 @@
    "source": "crawler"
   },
   {
+   "id": "c-kolink-observatory-hf-plus-glass-argb-midi-tower-schwarz",
+   "name": "Kolink Observatory HF Plus Glass ARGB Midi-Tower - schwarz",
+   "cat": "Gehäuse",
+   "price": 39.9,
+   "ref": 59.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/kolink-observatory-hf-plus-glass-argb-midi-tower-schwarz/GEKL-152.html",
+   "url": "https://www.caseking.de/kolink-observatory-hf-plus-glass-argb-midi-tower-schwarz/GEKL-152.html",
+   "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 39.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "gehause kolink observatory plus glass argb midi tower schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-tpm-o49cdq-49-dqhd-curved-gaming-monitor",
    "name": "Thermaltake LCGS TPM-O49CDQ 49\" DQHD Curved Gaming Monitor",
    "cat": "Monitore",
    "price": 1199,
    "ref": 1799,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1259,6 +1337,10 @@
     {
      "d": "2026-12-15",
      "p": 1199
+    },
+    {
+     "d": "2026-12-16",
+     "p": 1199
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
@@ -1274,8 +1356,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1357,12 +1439,180 @@
     {
      "d": "2026-12-15",
      "p": 125.49
+    },
+    {
+     "d": "2026-12-16",
+     "p": 125.49
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
    "seen": "2026-12-16",
    "updated": "2026-12-16",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 280 aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-msi-meg-z890-ace-mainboard-atx-lga1851-ddr5-wi-fi-7-10g-lan-",
+   "name": "MSI MEG Z890 ACE Mainboard ATX LGA1851 DDR5 Wi-Fi 7 10G LAN Schwarz, Gelb",
+   "cat": "Mainboards",
+   "price": 474.17,
+   "ref": 677.59,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/msi-meg-z890-ace-mainboard-atx-lga1851-ddr5-wi-fi-7-10g-lan-schwarz-gelb-100511952/",
+   "url": "https://www.jacob.de/produkt/msi-meg-z890-ace-mainboard-atx-lga1851-ddr5-wi-fi-7-10g-lan-schwarz-gelb-100511952/",
+   "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 677.59
+    },
+    {
+     "d": "2026-10-31",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-01",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-02",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-03",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-06",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-08",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-11",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-13",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-16",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-19",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-22",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-25",
+     "p": 677.59
+    },
+    {
+     "d": "2026-11-28",
+     "p": 538.3
+    },
+    {
+     "d": "2026-12-16",
+     "p": 474.17
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "mainboards intel lga1851 z890 msi meg z890 ace mainboard atx lga1851 ddr5 10g lan schwarz gelb",
+   "source": "crawler"
+  },
+  {
+   "id": "c-msi-mpg-a1000g-pcie5-netzteil-80-plus-gold-vollmodular-pcie-",
+   "name": "MSI MPG A1000G PCIe5 Netzteil, 80 PLUS Gold, vollmodular, PCIe 5.0 - 1000 Watt",
+   "cat": "Netzteile",
+   "price": 104.9,
+   "ref": 144.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/msi-mpg-a1000g-pcie5-power-supply-80-plus-gold-fully-modular-pcie-5.0-1000-watt/NEMS-002.html",
+   "url": "https://www.caseking.de/en/msi-mpg-a1000g-pcie5-power-supply-80-plus-gold-fully-modular-pcie-5.0-1000-watt/NEMS-002.html",
+   "note": "28 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 144.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 144.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 144.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 144.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 104.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "netzteile 1000 w+ msi mpg a1000g pcie5 netzteil plus gold vollmodular pcie 1000 watt",
    "source": "crawler"
   },
   {
@@ -1448,116 +1698,14 @@
    "source": "crawler"
   },
   {
-   "id": "c-thermaltake-lcgs-th240-v2-ultra-argb-snow-white-aio-wasserku",
-   "name": "Thermaltake LCGS TH240 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
-   "cat": "Kühlung",
-   "price": 74.9,
-   "ref": 99.9,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
-   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-06",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-07",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-08",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-10",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-11",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-13",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 74.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-16",
-   "updated": "2026-12-16",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th240 ultra argb snow white aio wasserkuhlung lcd display",
-   "source": "crawler"
-  },
-  {
    "id": "c-asrock-b860m-x-mainboard-sockel-1851-intel-b860-matx-ddr5",
    "name": "ASROCK B860M-X Mainboard, Sockel 1851, Intel B860, mATX, DDR5",
    "cat": "Mainboards",
    "price": 89.9,
    "ref": 116.2,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/asrock-b860m-x-mainboard-sockel-1851-intel-b860-matx-ddr5/MBAR-522.html",
-   "url": "https://www.caseking.de/asrock-b860m-x-mainboard-sockel-1851-intel-b860-matx-ddr5/MBAR-522.html",
+   "shopUrl": "https://www.caseking.de/en/asrock-b860m-x-motherboard-socket-1851-intel-b860-matx-ddr5/MBAR-522.html",
+   "url": "https://www.caseking.de/en/asrock-b860m-x-motherboard-socket-1851-intel-b860-matx-ddr5/MBAR-522.html",
    "note": "23 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1630,6 +1778,10 @@
     },
     {
      "d": "2026-12-15",
+     "p": 89.9
+    },
+    {
+     "d": "2026-12-16",
      "p": 89.9
     }
    ],
@@ -1719,6 +1871,198 @@
    "seen": "2026-12-16",
    "updated": "2026-12-16",
    "tags": "mainboards intel lga1700 z790 msi pro z790 wifi sockel lga 1700 intel atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-ux400-cpu-kuhler",
+   "name": "Thermaltake LCGS UX400 CPU Kühler",
+   "cat": "Kühlung",
+   "price": 15.77,
+   "ref": 19.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403",
+   "url": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403",
+   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 15.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-29",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 15.77
+    },
+    {
+     "d": "2026-12-08",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 15.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-11",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-13",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-14",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-16",
+     "p": 15.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs ux400 cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-gravity-i3-intel-95w-cpu-kuhler",
+   "name": "Thermaltake LCGS Gravity i3 Intel 95W CPU Kühler",
+   "cat": "Kühlung",
+   "price": 15.77,
+   "ref": 19.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "url": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 15.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-29",
+     "p": 19.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-01",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 15.77
+    },
+    {
+     "d": "2026-12-08",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 15.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-11",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-13",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-14",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-15",
+     "p": 19.99
+    },
+    {
+     "d": "2026-12-16",
+     "p": 15.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs gravity intel 95w cpu kuhler",
    "source": "crawler"
   },
   {
@@ -1964,6 +2308,186 @@
    "source": "crawler"
   },
   {
+   "id": "c-thermaltake-lcgs-astria-600-argb-lighting-cpu-kuhler",
+   "name": "Thermaltake LCGS ASTRIA 600 ARGB Lighting CPU Kühler",
+   "cat": "Kühlung",
+   "price": 49.77,
+   "ref": 59.9,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-cooler?variant=49116207087955",
+   "url": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-cooler?variant=49116207087955",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 53.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 53.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-11",
+     "p": 54.9
+    },
+    {
+     "d": "2026-12-12",
+     "p": 54.9
+    },
+    {
+     "d": "2026-12-13",
+     "p": 54.9
+    },
+    {
+     "d": "2026-12-14",
+     "p": 54.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 54.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 49.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs astria 600 argb lighting cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-samsung-odyssey-oled-g81sf-gaming-monitor-68cm-27-zoll-ls27f",
+   "name": "Samsung Odyssey OLED G81SF Gaming-Monitor 68cm (27 Zoll) (LS27FG814SUXEN)",
+   "cat": "Monitore",
+   "price": 643.06,
+   "ref": 773.64,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/samsung-odyssey-oled-g81sf-gaming-monitor-68cm-27-zoll-ls27fg814suxen-100695631/",
+   "url": "https://www.jacob.de/produkt/samsung-odyssey-oled-g81sf-gaming-monitor-68cm-27-zoll-ls27fg814suxen-100695631/",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 751.31
+    },
+    {
+     "d": "2026-10-31",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-01",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-02",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-04",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-06",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-08",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-11",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-13",
+     "p": 750.72
+    },
+    {
+     "d": "2026-11-16",
+     "p": 773.64
+    },
+    {
+     "d": "2026-11-19",
+     "p": 773.64
+    },
+    {
+     "d": "2026-11-22",
+     "p": 773.64
+    },
+    {
+     "d": "2026-11-25",
+     "p": 773.64
+    },
+    {
+     "d": "2026-11-28",
+     "p": 674.94
+    },
+    {
+     "d": "2026-12-16",
+     "p": 643.06
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "monitore 27\" samsung odyssey oled g81sf gaming monitor 68cm zoll ls27fg814suxen",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-zenscreen-fold-oled-mq17qh-oled-monitor-43-9-cm-17-3-90",
    "name": "ASUS ZenScreen Fold OLED MQ17QH - OLED-Monitor - 43.9 cm (17.3\") (90LM09EV-B01170)",
    "cat": "Monitore",
@@ -2120,6 +2644,88 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-pro-h610m-c-csm-intel-h610-mainboard-sockel-1700-ddr5",
+   "name": "ASUS PRO H610M-C-CSM, Intel H610 Mainboard, Sockel 1700, DDR5",
+   "cat": "Mainboards",
+   "price": 94.9,
+   "ref": 108.72,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-pro-h610m-c-csm-intel-h610-motherboard-socket-1700-ddr5/MBAS-713.html",
+   "url": "https://www.caseking.de/en/asus-pro-h610m-c-csm-intel-h610-motherboard-socket-1700-ddr5/MBAS-713.html",
+   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-01",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-03",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-05",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-07",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-09",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-11",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-13",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-15",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-18",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-20",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-22",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-24",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-26",
+     "p": 108.72
+    },
+    {
+     "d": "2026-11-29",
+     "p": 108.72
+    },
+    {
+     "d": "2026-12-16",
+     "p": 94.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "mainboards intel lga1700 h610 asus pro h610m csm intel h610 mainboard sockel 1700 ddr5",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-b-ware-toughliquid-ultra-420-aio-wasserkuhl",
    "name": "Thermaltake LCGS ***B-Ware*** TOUGHLIQUID Ultra 420 AIO Wasserkühlung",
    "cat": "Kühlung",
@@ -2216,6 +2822,312 @@
    "source": "crawler"
   },
   {
+   "id": "c-thermaltake-lcgs-astria-200-argb-cpu-kuhler",
+   "name": "Thermaltake LCGS ASTRIA 200 ARGB CPU Kühler",
+   "cat": "Kühlung",
+   "price": 35.77,
+   "ref": 39.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
+   "url": "https://lcgs.thermaltake.de/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 35.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 39.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 39.99
+    },
+    {
+     "d": "2026-11-29",
+     "p": 39.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-01",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-08",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 35.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-11",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-13",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-14",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-15",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-16",
+     "p": 35.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs astria 200 argb cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-astria-200-argb-snow-white-cpu-kuhler",
+   "name": "Thermaltake LCGS ASTRIA 200 ARGB Snow White CPU Kühler",
+   "cat": "Kühlung",
+   "price": 35.77,
+   "ref": 39.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/astria-200-argb-cpu-kuhler-kopie?variant=51124667449683",
+   "url": "https://lcgs.thermaltake.de/products/astria-200-argb-cpu-kuhler-kopie?variant=51124667449683",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 35.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 39.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 39.99
+    },
+    {
+     "d": "2026-11-29",
+     "p": 39.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-01",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-08",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 35.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-11",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-13",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-14",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-15",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-16",
+     "p": 35.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs astria 200 argb snow white cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-astria-400-argb-snow-white-lighting-cpu-kuh",
+   "name": "Thermaltake LCGS ASTRIA 400 ARGB Snow White Lighting CPU Kühler",
+   "cat": "Kühlung",
+   "price": 44.77,
+   "ref": 49.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
+   "url": "https://lcgs.thermaltake.de/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
+   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 44.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-29",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-30",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-01",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-02",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-03",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-04",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-05",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-06",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-07",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-08",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 44.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-11",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-13",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-14",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-15",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-16",
+     "p": 44.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs astria 400 argb snow white lighting cpu kuhler",
+   "source": "crawler"
+  },
+  {
    "id": "c-gigabyte-b860m-eagle-v2-mainboard-sockel-1851-intel-b860-mat",
    "name": "GIGABYTE B860M Eagle V2 Mainboard, Sockel 1851, Intel B860, mATX, DDR5",
    "cat": "Mainboards",
@@ -2307,6 +3219,108 @@
    "seen": "2026-12-16",
    "updated": "2026-12-16",
    "tags": "mainboards intel lga1851 b860 gigabyte b860m eagle mainboard sockel 1851 intel b860 matx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-astria-600-argb-snow-white-lighting-cpu-kuh",
+   "name": "Thermaltake LCGS ASTRIA 600 ARGB Snow White Lighting CPU Kühler",
+   "cat": "Kühlung",
+   "price": 62.77,
+   "ref": 69.9,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-kuhler-kopie?variant=51124860322131",
+   "url": "https://lcgs.thermaltake.de/products/astria-600-argb-lighting-cpu-kuhler-kopie?variant=51124860322131",
+   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 62.77
+    },
+    {
+     "d": "2026-11-27",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 62.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-11",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-12",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-13",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-14",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 62.77
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler thermaltake lcgs astria 600 argb snow white lighting cpu kuhler",
    "source": "crawler"
   },
   {
