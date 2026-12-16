@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:16:34.019Z",
+ "updated": "2026-12-16T17:55:03.263Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1170,6 +1170,112 @@
    "source": "crawler"
   },
   {
+   "id": "c-be-quiet-dark-rock-elite-cpu-kuhler",
+   "name": "be quiet! Dark Rock Elite, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 69.9,
+   "ref": 107.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/be-quiet/Dark-Rock-Elite-CPU-K%C3%BChler/html/product/100019324",
+   "url": "https://www.alternate.de/be-quiet/Dark-Rock-Elite-CPU-K%C3%BChler/html/product/100019324",
+   "note": "35 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-31",
+     "p": 74.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 69.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler quiet dark rock elite cpu kuhler",
+   "source": "crawler"
+  },
+  {
    "id": "c-kolink-observatory-hf-plus-glass-argb-midi-tower-schwarz",
    "name": "Kolink Observatory HF Plus Glass ARGB Midi-Tower - schwarz",
    "cat": "Gehäuse",
@@ -1254,8 +1360,8 @@
    "price": 1199,
    "ref": 1799,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1356,8 +1462,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1695,6 +1801,92 @@
    "seen": "2026-12-16",
    "updated": "2026-12-16",
    "tags": "mainboards intel lga1851 z890 msi mpg z890i edge wifi mainboard sockel 1851 intel z890 mini itx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-pro-b760m-c-csm-intel-b760-mainboard-sockel-1700-ddr5",
+   "name": "ASUS PRO B760M-C-CSM, Intel B760 Mainboard, Sockel 1700, DDR5",
+   "cat": "Mainboards",
+   "price": 94.9,
+   "ref": 126.62,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/asus-pro-b760m-c-csm-intel-b760-mainboard-sockel-1700-ddr5/MBAS-719.html",
+   "url": "https://www.caseking.de/asus-pro-b760m-c-csm-intel-b760-mainboard-sockel-1700-ddr5/MBAS-719.html",
+   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-01",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-03",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-05",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-07",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-09",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-11",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-13",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-15",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-18",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-20",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-22",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-24",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-26",
+     "p": 126.62
+    },
+    {
+     "d": "2026-11-30",
+     "p": 126.62
+    },
+    {
+     "d": "2026-12-01",
+     "p": 126.62
+    },
+    {
+     "d": "2026-12-16",
+     "p": 94.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "mainboards intel lga1700 b760 asus pro b760m csm intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
   {
@@ -2194,6 +2386,84 @@
    "source": "crawler"
   },
   {
+   "id": "c-captiva-advanced-gaming-i97-990ch-ryzen-7-255-15-3-32-gb-ram",
+   "name": "CAPTIVA Advanced Gaming I97-990CH Ryzen 7 255 15,3\" 32 GB RAM 2 TB SSD GeForce RTX 5060 8 GB Windows 11 Pro Schwarz",
+   "cat": "Grafikkarten",
+   "price": 2644.48,
+   "ref": 3142.61,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/captiva-advanced-gaming-i97-990ch-ryzen-7-255-15-3-32-gb-ram-2-tb-ssd-geforce-rtx-5060-8-gb-windows-11-pro-schwarz-100678200/",
+   "url": "https://www.jacob.de/produkt/captiva-advanced-gaming-i97-990ch-ryzen-7-255-15-3-32-gb-ram-2-tb-ssd-geforce-rtx-5060-8-gb-windows-11-pro-schwarz-100678200/",
+   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-10-31",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-01",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-02",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-04",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-06",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-09",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-11",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-13",
+     "p": 3137.51
+    },
+    {
+     "d": "2026-11-16",
+     "p": 2933.52
+    },
+    {
+     "d": "2026-11-19",
+     "p": 3142.61
+    },
+    {
+     "d": "2026-11-22",
+     "p": 3142.61
+    },
+    {
+     "d": "2026-11-25",
+     "p": 3142.61
+    },
+    {
+     "d": "2026-11-28",
+     "p": 3142.61
+    },
+    {
+     "d": "2026-12-16",
+     "p": 2644.48
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "grafikkarten geforce rtx 5060 captiva advanced gaming i97 990ch ryzen 255 ram ssd geforce rtx 5060 windows pro schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-zenscreen-fold-oled-mq17qh-oled-monitor-43-9-cm-17-3-90",
    "name": "ASUS ZenScreen Fold OLED MQ17QH - OLED-Monitor - 43.9 cm (17.3\") (90LM09EV-B01170)",
    "cat": "Monitore",
@@ -2429,6 +2699,104 @@
    "seen": "2026-12-16",
    "updated": "2026-12-16",
    "tags": "mainboards intel lga1700 h610 asus pro h610m csm intel h610 mainboard sockel 1700 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-silverstone-sst-arv140-argb-cpu-kuhler",
+   "name": "Silverstone SST-ARV140-ARGB CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 34.9,
+   "ref": 39.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/silverstone-sst-arv140-argb-cpu-cooler/CPSI-075.html",
+   "url": "https://www.caseking.de/en/silverstone-sst-arv140-argb-cpu-cooler/CPSI-075.html",
+   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 43.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 43.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 39.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 39.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 39.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 34.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": "kuhlung luftkuhler silverstone sst arv140 argb cpu kuhler",
    "source": "crawler"
   },
   {
