@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:52:38.426Z",
+ "updated": "2026-12-17T14:15:54.925Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1340,8 +1340,8 @@
    "price": 1199,
    "ref": 1799,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1446,8 +1446,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2059,6 +2059,88 @@
    "seen": "2026-12-17",
    "updated": "2026-12-17",
    "tags": "mainboards intel lga1851 b860 asrock b860m mainboard sockel 1851 intel b860 matx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-h610m-a-wifi-intel-h610-mainboard-sockel-1700-ddr",
+   "name": "ASUS Prime H610M-A WIFI, Intel H610 Mainboard - Sockel 1700, DDR5",
+   "cat": "Mainboards",
+   "price": 86.9,
+   "ref": 110.65,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-h610m-a-wifi-intel-h610-motherboard-socket-1700-ddr5/MBAS-744.html",
+   "url": "https://www.caseking.de/en/asus-prime-h610m-a-wifi-intel-h610-motherboard-socket-1700-ddr5/MBAS-744.html",
+   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-01",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-03",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-05",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-07",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-09",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-11",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-13",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-15",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-18",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-20",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-22",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-24",
+     "p": 110.65
+    },
+    {
+     "d": "2026-11-27",
+     "p": 110.65
+    },
+    {
+     "d": "2026-12-02",
+     "p": 110.65
+    },
+    {
+     "d": "2026-12-17",
+     "p": 86.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "tags": "mainboards intel lga1700 h610 asus prime h610m wifi intel h610 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
   {
@@ -3176,8 +3258,8 @@
    "price": 34.9,
    "ref": 39.9,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/silverstone-sst-arv140-argb-cpu-cooler/CPSI-075.html",
-   "url": "https://www.caseking.de/en/silverstone-sst-arv140-argb-cpu-cooler/CPSI-075.html",
+   "shopUrl": "https://www.caseking.de/silverstone-sst-arv140-argb-cpu-kuehler/CPSI-075.html",
+   "url": "https://www.caseking.de/silverstone-sst-arv140-argb-cpu-kuehler/CPSI-075.html",
    "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -3259,12 +3341,94 @@
     {
      "d": "2026-12-16",
      "p": 34.9
+    },
+    {
+     "d": "2026-12-17",
+     "p": 34.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
    "seen": "2026-12-17",
    "updated": "2026-12-17",
    "tags": "kuhlung luftkuhler silverstone sst arv140 argb cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-a620m-e-csm-mainboard-amd-a620-socket-am5-ddr5-mi",
+   "name": "ASUS Prime A620M-E-CSM Mainboard AMD A620 Socket AM5 DDR5 Micro ATX",
+   "cat": "Mainboards",
+   "price": 105.16,
+   "ref": 120.19,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/asus-prime-a620m-e-csm-mainboard-amd-a620-socket-am5-ddr5-micro-atx-8851935/",
+   "url": "https://www.jacob.de/produkt/asus-prime-a620m-e-csm-mainboard-amd-a620-socket-am5-ddr5-micro-atx-8851935/",
+   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 90.63
+    },
+    {
+     "d": "2026-10-31",
+     "p": 90.63
+    },
+    {
+     "d": "2026-11-01",
+     "p": 90.63
+    },
+    {
+     "d": "2026-11-02",
+     "p": 90.63
+    },
+    {
+     "d": "2026-11-03",
+     "p": 90.63
+    },
+    {
+     "d": "2026-11-06",
+     "p": 91.62
+    },
+    {
+     "d": "2026-11-08",
+     "p": 91.62
+    },
+    {
+     "d": "2026-11-11",
+     "p": 91.62
+    },
+    {
+     "d": "2026-11-13",
+     "p": 91.62
+    },
+    {
+     "d": "2026-11-16",
+     "p": 91.62
+    },
+    {
+     "d": "2026-11-19",
+     "p": 120.09
+    },
+    {
+     "d": "2026-11-22",
+     "p": 120.09
+    },
+    {
+     "d": "2026-11-25",
+     "p": 120.29
+    },
+    {
+     "d": "2026-11-28",
+     "p": 120.29
+    },
+    {
+     "d": "2026-12-17",
+     "p": 105.16
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "tags": "mainboards am5 a620 asus prime a620m csm mainboard amd a620 socket am5 ddr5 micro atx",
    "source": "crawler"
   },
   {
@@ -3437,6 +3601,100 @@
    "seen": "2026-12-17",
    "updated": "2026-12-17",
    "tags": "mainboards intel lga1700 b760 asus prime b760m intel b760 mainboard sockel 1700 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16384-mb-gddr7",
+   "name": "GIGABYTE GeForce RTX 5080 Aero OC SFF 16G, 16384 MB GDDR7",
+   "cat": "Grafikkarten",
+   "price": 2249.1,
+   "ref": 2499,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16384-mb-gddr7/GCGB-550-A1.html",
+   "url": "https://www.caseking.de/en/gigabyte-geforce-rtx-5080-aero-oc-sff-16g-16384-mb-gddr7/GCGB-550-A1.html",
+   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 2149
+    },
+    {
+     "d": "2026-10-30",
+     "p": 2149
+    },
+    {
+     "d": "2026-10-31",
+     "p": 2149
+    },
+    {
+     "d": "2026-11-01",
+     "p": 2149
+    },
+    {
+     "d": "2026-11-03",
+     "p": 2149
+    },
+    {
+     "d": "2026-11-05",
+     "p": 2149
+    },
+    {
+     "d": "2026-11-07",
+     "p": 2149
+    },
+    {
+     "d": "2026-11-09",
+     "p": 2149
+    },
+    {
+     "d": "2026-11-12",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-14",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-16",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-19",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-21",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-23",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-26",
+     "p": 2499
+    },
+    {
+     "d": "2026-11-28",
+     "p": 2499
+    },
+    {
+     "d": "2026-12-02",
+     "p": 2249.1
+    },
+    {
+     "d": "2026-12-12",
+     "p": 2099
+    },
+    {
+     "d": "2026-12-17",
+     "p": 2249.1
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "tags": "grafikkarten geforce rtx 5080 gigabyte geforce rtx 5080 aero sff 16g 16384 gddr7",
    "source": "crawler"
   }
  ],
