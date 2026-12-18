@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:43:33.028Z",
+ "updated": "2026-12-18T00:28:43.028Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1094,8 +1094,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "gehause kolink observatory mesh argb midi tower weiss",
    "source": "crawler"
   },
@@ -1104,11 +1104,11 @@
    "name": "Jonsbo HX6280 CPU-Kühler, PWM, RGB - 130mm, schwarz",
    "cat": "Kühlung",
    "price": 39.9,
-   "ref": 67.4,
+   "ref": 64.9,
    "shop": "caseking.de",
    "shopUrl": "https://www.caseking.de/jonsbo-hx6280-cpu-kuehler-pwm-rgb-130mm-schwarz/CPJB-066.html",
    "url": "https://www.caseking.de/jonsbo-hx6280-cpu-kuehler-pwm-rgb-130mm-schwarz/CPJB-066.html",
-   "note": "41 % unter dem mittleren Preis der letzten 30 Tage.",
+   "note": "39 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-10-29",
@@ -1180,185 +1180,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung luftkuhler jonsbo hx6280 cpu kuhler pwm rgb 130mm schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-sharkoon-rebel-p20-sfx-850w-pc-netzteil",
-   "name": "Sharkoon Rebel P20 SFX 850W, PC-Netzteil",
-   "cat": "Netzteile",
-   "price": 89.9,
-   "ref": 147.9,
-   "shop": "ALTERNATE",
-   "shopUrl": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-850W-PC-Netzteil/html/product/100227304",
-   "url": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-850W-PC-Netzteil/html/product/100227304",
-   "note": "39 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-11",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 169.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 147.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 147.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 147.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 147.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 147.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 89.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "netzteile sfx sharkoon rebel p20 850w netzteil",
-   "source": "crawler"
-  },
-  {
-   "id": "c-thermaltake-lcgs-th280-v2-argb-matcha-green-aio-wasserkuhlun",
-   "name": "Thermaltake LCGS TH280 V2 ARGB Matcha Green AIO Wasserkühlung",
-   "cat": "Kühlung",
-   "price": 49.9,
-   "ref": 79.9,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
-   "note": "38 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-06",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-07",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-08",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-10",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-11",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-13",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-17",
-     "p": 49.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 argb matcha green aio wasserkuhlung",
    "source": "crawler"
   },
   {
@@ -1442,8 +1266,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "netzteile 850 w kolink regulator plus gold psu atx pcie modular 850 watts",
    "source": "crawler"
   },
@@ -1520,8 +1344,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "gehause kolink observatory plus glass argb midi tower schwarz",
    "source": "crawler"
   },
@@ -1532,8 +1356,8 @@
    "price": 1199,
    "ref": 1799,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1623,11 +1447,15 @@
     {
      "d": "2026-12-17",
      "p": 1199
+    },
+    {
+     "d": "2026-12-18",
+     "p": 1199
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "monitore 49\" thermaltake lcgs tpm o49cdq dqhd curved gaming monitor",
    "source": "crawler"
   },
@@ -1638,8 +1466,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1729,11 +1557,15 @@
     {
      "d": "2026-12-17",
      "p": 125.49
+    },
+    {
+     "d": "2026-12-18",
+     "p": 125.49
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 280 aio wasserkuhlung",
    "source": "crawler"
   },
@@ -1810,8 +1642,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1851 z890 msi meg z890 ace mainboard atx lga1851 ddr5 10g lan schwarz gelb",
    "source": "crawler"
   },
@@ -1896,8 +1728,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "netzteile 1000 w+ msi mpg a1000g pcie5 netzteil plus gold vollmodular pcie 1000 watt",
    "source": "crawler"
   },
@@ -1978,8 +1810,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1851 z890 msi mpg z890i edge wifi mainboard sockel 1851 intel z890 mini itx ddr5",
    "source": "crawler"
   },
@@ -2068,8 +1900,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1700 b760 asus pro b760m csm intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
@@ -2154,8 +1986,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "netzteile 850 w montech beta plus bronze netzteil atx pcie 850 watt schwarz",
    "source": "crawler"
   },
@@ -2248,8 +2080,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1851 b860 asrock b860m mainboard sockel 1851 intel b860 matx ddr5",
    "source": "crawler"
   },
@@ -2330,115 +2162,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1700 h610 asus prime h610m wifi intel h610 mainboard sockel 1700 ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-be-quiet-dark-rock-elite-cpu-kuhler",
-   "name": "be quiet! Dark Rock Elite, CPU-Kühler",
-   "cat": "Kühlung",
-   "price": 69.9,
-   "ref": 88.9,
-   "shop": "ALTERNATE",
-   "shopUrl": "https://www.alternate.de/be-quiet/Dark-Rock-Elite-CPU-K%C3%BChler/html/product/100019324",
-   "url": "https://www.alternate.de/be-quiet/Dark-Rock-Elite-CPU-K%C3%BChler/html/product/100019324",
-   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-31",
-     "p": 74.9
-    },
-    {
-     "d": "2026-11-01",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-23",
-     "p": 107.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 69.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 69.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 69.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 69.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "kuhlung luftkuhler quiet dark rock elite cpu kuhler",
    "source": "crawler"
   },
   {
@@ -2514,9 +2240,103 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "gehause jonsbo mini tower micro atx mit tragegriff schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lian-li-rb-series-80-plus-bronze-netzteil-teilmodular-pcie-5-8lelc",
+   "name": "Lian Li RB Series 80 PLUS Bronze Netzteil, teilmodular, PCIe 5.1, ATX 3.1 - 650 Watt, schwarz",
+   "cat": "Netzteile",
+   "price": 51.92,
+   "ref": 64.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/lian-li-rb-series-80-plus-bronze-power-supply-semi-modular-pcie-5.1-atx-3.1-650-watts-black/NELI-038-B1.html",
+   "url": "https://www.caseking.de/en/lian-li-rb-series-80-plus-bronze-power-supply-semi-modular-pcie-5.1-atx-3.1-650-watts-black/NELI-038-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 64.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 64.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 64.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 51.92
+    },
+    {
+     "d": "2026-11-27",
+     "p": 51.92
+    },
+    {
+     "d": "2026-12-03",
+     "p": 64.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 51.92
+    },
+    {
+     "d": "2026-12-18",
+     "p": 51.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "tags": "netzteile 650 w lian series plus bronze netzteil teilmodular pcie atx 650 watt schwarz",
    "source": "crawler"
   },
   {
@@ -2632,8 +2452,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "arbeitsspeicher ddr5 64 gb kingston fury dimm ddr5 5600 dual kit",
    "source": "crawler"
   },
@@ -2642,11 +2462,11 @@
    "name": "Kingston FURY Beast 16 GB Kit 2 x 8 GB DDR4 3600 MT/s CL17 DIMM 288-PIN Schwarz",
    "cat": "Arbeitsspeicher",
    "price": 157.5,
-   "ref": 196.13,
+   "ref": 192.61,
    "shop": "JACOB Elektronik GmbH",
    "shopUrl": "https://www.jacob.de/produkt/kingston-fury-beast-16-gb-kit-2-x-8-gb-ddr4-3600-mt-s-cl17-dimm-288-pin-schwarz-7287406/",
    "url": "https://www.jacob.de/produkt/kingston-fury-beast-16-gb-kit-2-x-8-gb-ddr4-3600-mt-s-cl17-dimm-288-pin-schwarz-7287406/",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-10-30",
@@ -2710,8 +2530,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "arbeitsspeicher ddr4 16 gb kingston fury beast kit ddr4 3600 cl17 dimm 288 pin schwarz",
    "source": "crawler"
   },
@@ -2796,111 +2616,107 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards am5 a620 gigabyte a620m ds3h mainboard sockel am5 amd a620 micro atx ddr5",
    "source": "crawler"
   },
   {
-   "id": "c-patriot-viper-gaming-rgb-xtreme-5-ddr5-7600-ram-cl-36-intel-",
-   "name": "Patriot Viper Gaming RGB XTREME 5 DDR5-7600 RAM, CL 36, Intel XMP 3.0 - 32GB Dual Kit, black",
-   "cat": "Arbeitsspeicher",
-   "price": 849.9,
-   "ref": 1031.41,
+   "id": "c-inno3d-geforce-rtx-5090-ichill-frostbite-32768mb-gddr7",
+   "name": "INNO3D GeForce RTX 5090 iChill Frostbite, 32768MB GDDR7",
+   "cat": "Grafikkarten",
+   "price": 6824.08,
+   "ref": 8299,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-7600-ram-cl-36-intel-xmp-3.0-32gb-dual-kit-black/MEPM-128.html",
-   "url": "https://www.caseking.de/en/patriot-viper-gaming-rgb-xtreme-5-ddr5-7600-ram-cl-36-intel-xmp-3.0-32gb-dual-kit-black/MEPM-128.html",
+   "shopUrl": "https://www.caseking.de/en/inno3d-geforce-rtx-5090-ichill-frostbite-32768mb-gddr7/GCI3-291-B1.html",
+   "url": "https://www.caseking.de/en/inno3d-geforce-rtx-5090-ichill-frostbite-32768mb-gddr7/GCI3-291-B1.html",
    "note": "18 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-10-30",
-     "p": 1212.91
+     "p": 7899
     },
     {
      "d": "2026-10-31",
-     "p": 1212.91
+     "p": 7899
     },
     {
-     "d": "2026-11-01",
-     "p": 1212.91
+     "d": "2026-11-02",
+     "p": 7899
     },
     {
-     "d": "2026-11-03",
-     "p": 1212.91
-    },
-    {
-     "d": "2026-11-05",
-     "p": 1212.91
+     "d": "2026-11-04",
+     "p": 7899
     },
     {
      "d": "2026-11-06",
-     "p": 1212.91
-    },
-    {
-     "d": "2026-11-07",
-     "p": 1212.91
+     "p": 7899
     },
     {
      "d": "2026-11-08",
-     "p": 1212.91
+     "p": 7899
     },
     {
      "d": "2026-11-10",
-     "p": 1212.91
+     "p": 7899
     },
     {
      "d": "2026-11-12",
-     "p": 1212.91
+     "p": 8999
     },
     {
      "d": "2026-11-14",
-     "p": 1212.91
+     "p": 8999
     },
     {
      "d": "2026-11-17",
-     "p": 1212.91
+     "p": 8999
     },
     {
      "d": "2026-11-19",
-     "p": 1212.91
+     "p": 8999
     },
     {
      "d": "2026-11-21",
-     "p": 1212.91
-    },
-    {
-     "d": "2026-11-22",
-     "p": 1212.91
+     "p": 8999
     },
     {
      "d": "2026-11-24",
-     "p": 1212.91
+     "p": 8999
+    },
+    {
+     "d": "2026-11-25",
+     "p": 8049
     },
     {
      "d": "2026-11-26",
-     "p": 849.9
+     "p": 8299
+    },
+    {
+     "d": "2026-11-27",
+     "p": 8049
     },
     {
      "d": "2026-11-29",
-     "p": 849.9
+     "p": 8299
     },
     {
-     "d": "2026-11-30",
-     "p": 849.9
+     "d": "2026-12-04",
+     "p": 7552.08
     },
     {
      "d": "2026-12-16",
-     "p": 849.9
+     "p": 7499
     },
     {
-     "d": "2026-12-17",
-     "p": 849.9
+     "d": "2026-12-18",
+     "p": 6824.08
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "arbeitsspeicher ddr5 32 gb patriot viper gaming rgb xtreme ddr5 7600 ram intel xmp 32gb dual kit black",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "tags": "grafikkarten geforce rtx 5090 inno3d geforce rtx 5090 ichill frostbite 32768mb gddr7",
    "source": "crawler"
   },
   {
@@ -2976,107 +2792,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "monitore 27\" samsung odyssey oled g81sf gaming monitor 68cm zoll ls27fg814suxen",
-   "source": "crawler"
-  },
-  {
-   "id": "c-western-digital-blue-sa510-m-2-ssd-sata-6g-1-tb",
-   "name": "Western Digital Blue SA510 M.2 SSD, SATA 6G - 1 TB",
-   "cat": "SSDs",
-   "price": 166.41,
-   "ref": 199.91,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/western-digital-blue-sa510-m.2-ssd-sata-6g-1-tb/SSWD-068-A1.html",
-   "url": "https://www.caseking.de/en/western-digital-blue-sa510-m.2-ssd-sata-6g-1-tb/SSWD-068-A1.html",
-   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 199.91
-    },
-    {
-     "d": "2026-10-31",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-02",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-04",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-06",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-08",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-10",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-12",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-15",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-17",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-20",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-22",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-24",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-25",
-     "p": 159.92
-    },
-    {
-     "d": "2026-11-26",
-     "p": 199.91
-    },
-    {
-     "d": "2026-11-27",
-     "p": 159.92
-    },
-    {
-     "d": "2026-12-01",
-     "p": 199.91
-    },
-    {
-     "d": "2026-12-04",
-     "p": 157.16
-    },
-    {
-     "d": "2026-12-05",
-     "p": 166.41
-    },
-    {
-     "d": "2026-12-17",
-     "p": 166.41
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "ssds sata 1 tb western digital blue sa510 ssd sata",
    "source": "crawler"
   },
   {
@@ -3120,8 +2838,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung luftkuhler pccooler e126m top blow cpu kuhler schwarz rot",
    "source": "crawler"
   },
@@ -3198,103 +2916,9 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "grafikkarten geforce rtx 5060 captiva advanced gaming i97 990ch ryzen 255 ram ssd geforce rtx 5060 windows pro schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-lian-li-edge-gold-850-80-plus-gold-netzteil-pcie-5-1-atx-3-1",
-   "name": "Lian Li EDGE GOLD 850 80 PLUS Gold Netzteil, PCIe 5.1, ATX 3.1 - 850 Watt, schwarz",
-   "cat": "Netzteile",
-   "price": 79.9,
-   "ref": 94.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/lian-li-edge-gold-850-80-plus-gold-netzteil-pcie-5.1-atx-3.1-850-watt-schwarz/NELI-023.html",
-   "url": "https://www.caseking.de/lian-li-edge-gold-850-80-plus-gold-netzteil-pcie-5.1-atx-3.1-850-watt-schwarz/NELI-023.html",
-   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 94.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 80.66
-    },
-    {
-     "d": "2026-11-27",
-     "p": 80.66
-    },
-    {
-     "d": "2026-12-02",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-17",
-     "p": 79.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "netzteile 850 w lian edge gold 850 plus netzteil pcie atx watt schwarz",
    "source": "crawler"
   },
   {
@@ -3370,119 +2994,327 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "monitore 17,3\" asus zenscreen fold oled mq17qh monitor 90lm09ev b01170",
    "source": "crawler"
   },
   {
-   "id": "c-seasonic-core-bc-850-atx3-1-pc-netzteil",
-   "name": "Seasonic CORE BC-850 ATX3.1, PC-Netzteil",
+   "id": "c-be-quiet-system-power-11-80-plus-bronze-netzteil-atx-3-1-pci",
+   "name": "be quiet! System Power 11 80 PLUS Bronze Netzteil, ATX 3.1, PCIe 5.1 - 450 Watt, schwarz",
    "cat": "Netzteile",
-   "price": 57.9,
-   "ref": 67.9,
-   "shop": "ALTERNATE",
-   "shopUrl": "https://www.alternate.de/Seasonic/CORE-BC-850-ATX3-1-PC-Netzteil/html/product/100143120",
-   "url": "https://www.alternate.de/Seasonic/CORE-BC-850-ATX3-1-PC-Netzteil/html/product/100143120",
+   "price": 42.41,
+   "ref": 49.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-system-power-11-80-plus-bronze-power-supply-atx-3.1-pcie-5.1-450-watts-black/NEBE-255-A1.html",
+   "url": "https://www.caseking.de/en/be-quiet-system-power-11-80-plus-bronze-power-supply-atx-3.1-pcie-5.1-450-watts-black/NEBE-255-A1.html",
    "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-10-31",
-     "p": 67.9
+     "d": "2026-10-29",
+     "p": 49.9
     },
     {
-     "d": "2026-11-01",
-     "p": 67.9
+     "d": "2026-10-30",
+     "p": 49.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 49.9
     },
     {
      "d": "2026-11-02",
-     "p": 67.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 67.9
+     "p": 49.9
     },
     {
      "d": "2026-11-04",
-     "p": 67.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 67.9
+     "p": 49.9
     },
     {
      "d": "2026-11-06",
-     "p": 67.9
+     "p": 49.9
     },
     {
      "d": "2026-11-08",
-     "p": 67.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 67.9
+     "p": 49.9
     },
     {
      "d": "2026-11-10",
-     "p": 67.9
+     "p": 49.9
     },
     {
-     "d": "2026-11-11",
-     "p": 67.9
-    },
-    {
-     "d": "2026-11-13",
-     "p": 55.9
+     "d": "2026-11-12",
+     "p": 49.9
     },
     {
      "d": "2026-11-14",
-     "p": 55.9
-    },
-    {
-     "d": "2026-11-16",
-     "p": 55.9
+     "p": 49.9
     },
     {
      "d": "2026-11-17",
-     "p": 55.9
+     "p": 49.9
     },
     {
      "d": "2026-11-19",
-     "p": 55.9
+     "p": 49.9
     },
     {
      "d": "2026-11-21",
-     "p": 55.9
+     "p": 49.9
     },
     {
      "d": "2026-11-22",
-     "p": 67.9
+     "p": 49.9
     },
     {
      "d": "2026-11-24",
-     "p": 67.9
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 42.41
     },
     {
      "d": "2026-11-26",
-     "p": 55.9
+     "p": 49.9
     },
     {
-     "d": "2026-11-28",
-     "p": 67.9
+     "d": "2026-11-27",
+     "p": 42.41
     },
     {
-     "d": "2026-12-05",
-     "p": 67.9
+     "d": "2026-11-29",
+     "p": 49.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 42.41
+    },
+    {
+     "d": "2026-12-16",
+     "p": 49.9
     },
     {
      "d": "2026-12-17",
-     "p": 57.9
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 42.41
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
-   "tags": "netzteile seasonic core 850 atx3 netzteil",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "tags": "netzteile bis 600 w quiet system power plus bronze netzteil atx pcie 450 watt schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-lian-li-sx-series-80-plus-platinum-netzteil-vollmodular-pcie-8lt95",
+   "name": "Lian Li SX Series 80 PLUS Platinum Netzteil, vollmodular, PCIe 5.1, ATX 3.1 - 1.200 Watt, weiß",
+   "cat": "Netzteile",
+   "price": 135.91,
+   "ref": 159.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/lian-li-sx-series-80-plus-platinum-power-supply-fully-modular-pcie-5.1-atx-3.1-1-200-watts-white/NELI-048-A1.html",
+   "url": "https://www.caseking.de/en/lian-li-sx-series-80-plus-platinum-power-supply-fully-modular-pcie-5.1-atx-3.1-1-200-watts-white/NELI-048-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 159.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 159.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 135.91
+    },
+    {
+     "d": "2026-11-26",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 135.91
+    },
+    {
+     "d": "2026-11-29",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 135.91
+    },
+    {
+     "d": "2026-12-15",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 135.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "tags": "netzteile 1000 w+ lian series plus platinum netzteil vollmodular pcie atx 200 watt weiss",
+   "source": "crawler"
+  },
+  {
+   "id": "c-be-quiet-dark-power-14-80-plus-titanium-netzteil-atx-3-1-pci-l0hoy",
+   "name": "be quiet! Dark Power 14 80 PLUS Titanium Netzteil, ATX 3.1, PCIe 5.1 - 850 Watt",
+   "cat": "Netzteile",
+   "price": 164.81,
+   "ref": 193.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-dark-power-14-80-plus-titanium-power-supply-atx-3.1-pcie-5.1-850-watts/NEBE-266-A1.html",
+   "url": "https://www.caseking.de/en/be-quiet-dark-power-14-80-plus-titanium-power-supply-atx-3.1-pcie-5.1-850-watts/NEBE-266-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 193.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 193.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 193.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 164.81
+    },
+    {
+     "d": "2026-11-27",
+     "p": 164.81
+    },
+    {
+     "d": "2026-12-02",
+     "p": 193.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 193.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 164.81
+    },
+    {
+     "d": "2026-12-17",
+     "p": 193.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 164.81
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "tags": "netzteile 850 w quiet dark power plus titanium netzteil atx pcie 850 watt",
    "source": "crawler"
   },
   {
@@ -3526,8 +3358,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung luftkuhler pccooler q100m cpu kuhler 75w tdp blau",
    "source": "crawler"
   },
@@ -3604,8 +3436,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1851 h810 msi pro h810m mainboard intel h810 lga1851 matx ddr5",
    "source": "crawler"
   },
@@ -3650,8 +3482,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung luftkuhler thermalright axp120 x67 argb low profile cpu kuhler 120 schwarz",
    "source": "crawler"
   },
@@ -3732,8 +3564,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1700 h610 asus pro h610m csm intel h610 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
@@ -3818,8 +3650,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards am5 b650 gigabyte b650m d3hp mainboard sockel am5 amd b650 micro atx ddr5",
    "source": "crawler"
   },
@@ -3928,8 +3760,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1700 h610 gigabyte h610m s2h mainboard sockel 1700 intel h610 micro atx ddr5",
    "source": "crawler"
   },
@@ -4030,8 +3862,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung luftkuhler silverstone sst arv140 argb cpu kuhler",
    "source": "crawler"
   },
@@ -4040,11 +3872,11 @@
    "name": "ASUS Prime A620M-E-CSM Mainboard AMD A620 Socket AM5 DDR5 Micro ATX",
    "cat": "Mainboards",
    "price": 105.16,
-   "ref": 120.19,
+   "ref": 120.09,
    "shop": "JACOB Elektronik GmbH",
    "shopUrl": "https://www.jacob.de/produkt/asus-prime-a620m-e-csm-mainboard-amd-a620-socket-am5-ddr5-micro-atx-8851935/",
    "url": "https://www.jacob.de/produkt/asus-prime-a620m-e-csm-mainboard-amd-a620-socket-am5-ddr5-micro-atx-8851935/",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-10-30",
@@ -4108,8 +3940,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards am5 a620 asus prime a620m csm mainboard amd a620 socket am5 ddr5 micro atx",
    "source": "crawler"
   },
@@ -4174,9 +4006,87 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "kuhlung aio-wasserkuhlung arctic liquid freezer iii pro 360 argb aio wasserkuhlung 360mm weiss",
+   "source": "crawler"
+  },
+  {
+   "id": "c-msi-b850-gaming-plus-wifi-pz-mainboard-am5-atx-ddr5-schwarz",
+   "name": "MSI B850 Gaming Plus Wifi PZ Mainboard AM5 ATX DDR5 Schwarz",
+   "cat": "Mainboards",
+   "price": 217.94,
+   "ref": 245.08,
+   "shop": "JACOB Elektronik GmbH",
+   "shopUrl": "https://www.jacob.de/produkt/msi-b850-gaming-plus-wifi-pz-mainboard-am5-atx-ddr5-schwarz-100593847/",
+   "url": "https://www.jacob.de/produkt/msi-b850-gaming-plus-wifi-pz-mainboard-am5-atx-ddr5-schwarz-100593847/",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 245.08
+    },
+    {
+     "d": "2026-10-31",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-01",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-02",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-04",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-06",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-09",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-11",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-14",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-16",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-19",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-22",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-25",
+     "p": 245.08
+    },
+    {
+     "d": "2026-11-29",
+     "p": 245.08
+    },
+    {
+     "d": "2026-12-18",
+     "p": 217.94
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "tags": "mainboards am5 b850 msi b850 gaming plus wifi mainboard am5 atx ddr5 schwarz",
    "source": "crawler"
   },
   {
@@ -4280,8 +4190,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards intel lga1700 b760 asus prime b760m intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
@@ -4370,8 +4280,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "mainboards am5 b650 asus prime b650m wifi amd b650 mainboard sockel am5 ddr5",
    "source": "crawler"
   },
@@ -4464,8 +4374,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-17",
-   "updated": "2026-12-17",
+   "seen": "2026-12-18",
+   "updated": "2026-12-18",
    "tags": "grafikkarten geforce rtx 5080 gigabyte geforce rtx 5080 aero sff 16g 16384 gddr7",
    "source": "crawler"
   }
