@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:57:32.132Z",
+ "updated": "2026-12-19T13:10:41.685Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1530,8 +1530,8 @@
    "price": 1199,
    "ref": 1799,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1638,6 +1638,100 @@
    "source": "crawler"
   },
   {
+   "id": "c-sharkoon-a60-rgb-cpu-kuhler-pw5a7",
+   "name": "Sharkoon A60 RGB, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 39.99,
+   "ref": 59.99,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Sharkoon/A60-RGB-CPU-K%C3%BChler/html/product/100065737",
+   "url": "https://www.alternate.de/Sharkoon/A60-RGB-CPU-K%C3%BChler/html/product/100065737",
+   "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-04",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-05",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-06",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-08",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-09",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-10",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-11",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-13",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-14",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-16",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-17",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-19",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-21",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-23",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-24",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-26",
+     "p": 59.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 59.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-19",
+     "p": 39.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-19",
+   "updated": "2026-12-19",
+   "tags": "kuhlung luftkuhler sharkoon a60 rgb cpu kuhler",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-prime-h610m-e-csm-intel-h610-mainboard-sockel-lga1700-d",
    "name": "ASUS Prime H610M-E-CSM, Intel H610 Mainboard - Sockel LGA1700, DDR5",
    "cat": "Mainboards",
@@ -1726,8 +1820,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2423,6 +2517,104 @@
    "seen": "2026-12-19",
    "updated": "2026-12-19",
    "tags": "arbeitsspeicher ddr5 64 gb kingston fury dimm ddr5 6000 dual kit",
+   "source": "crawler"
+  },
+  {
+   "id": "c-sharkoon-a60-cpu-kuhler",
+   "name": "Sharkoon A60, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 39.99,
+   "ref": 49.99,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Sharkoon/A60-CPU-K%C3%BChler/html/product/100065731",
+   "url": "https://www.alternate.de/Sharkoon/A60-CPU-K%C3%BChler/html/product/100065731",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-04",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-05",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-06",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-07",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-08",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-09",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-11",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-12",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-13",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-15",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-16",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-18",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-19",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-21",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-23",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-24",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-26",
+     "p": 49.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 49.99
+    },
+    {
+     "d": "2026-12-09",
+     "p": 39.99
+    },
+    {
+     "d": "2026-12-19",
+     "p": 39.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-19",
+   "updated": "2026-12-19",
+   "tags": "kuhlung luftkuhler sharkoon a60 cpu kuhler",
    "source": "crawler"
   },
   {
@@ -4279,6 +4471,88 @@
    "seen": "2026-12-19",
    "updated": "2026-12-19",
    "tags": "mainboards am5 a620 asus prime a620m csm mainboard amd a620 socket am5 ddr5 micro atx",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-b760m-plus-intel-b760-mainboard-sockel-1700-ddr5",
+   "name": "ASUS Prime B760M-Plus, Intel B760 Mainboard, Sockel 1700, DDR5",
+   "cat": "Mainboards",
+   "price": 119.9,
+   "ref": 135.01,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-b760m-plus-intel-b760-motherboard-socket-1700-ddr5/MBAS-776.html",
+   "url": "https://www.caseking.de/en/asus-prime-b760m-plus-intel-b760-motherboard-socket-1700-ddr5/MBAS-776.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-01",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-03",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-05",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-07",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-09",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-11",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-13",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-15",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-18",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-20",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-23",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-25",
+     "p": 135.01
+    },
+    {
+     "d": "2026-11-27",
+     "p": 135.01
+    },
+    {
+     "d": "2026-12-06",
+     "p": 119.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 119.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-19",
+   "updated": "2026-12-19",
+   "tags": "mainboards intel lga1700 b760 asus prime b760m plus intel b760 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
   {
