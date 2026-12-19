@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:10:41.685Z",
+ "updated": "2026-12-19T19:04:50.082Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1108,6 +1108,120 @@
    "source": "crawler"
   },
   {
+   "id": "c-thermaltake-lcgs-th280-v2-argb-matcha-green-aio-wasserkuhlun",
+   "name": "Thermaltake LCGS TH280 V2 ARGB Matcha Green AIO Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 49.9,
+   "ref": 79.9,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
+   "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
+   "note": "38 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-10",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-11",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-12",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-13",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-14",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-17",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 49.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-19",
+   "updated": "2026-12-19",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 argb matcha green aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
    "id": "c-kolink-regulator-80-plus-gold-psu-atx-3-0-pcie-5-0-modular-8",
    "name": "Kolink Regulator 80 PLUS Gold PSU, ATX 3.0, PCIe 5.0, modular - 850 Watts",
    "cat": "Netzteile",
@@ -1530,8 +1644,8 @@
    "price": 1199,
    "ref": 1799,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/it/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1820,8 +1934,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2125,6 +2239,112 @@
    "seen": "2026-12-19",
    "updated": "2026-12-19",
    "tags": "mainboards intel lga1700 b760 asus pro b760m csm intel b760 mainboard sockel 1700 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-cooler-master-hyper-212-3dhp-argb-cpu-kuhler",
+   "name": "Cooler Master Hyper 212 3DHP ARGB, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 21.9,
+   "ref": 28.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/GIGABYTE/Hyper-212-3DHP-ARGB-CPU-K%C3%BChler/html/product/100173474",
+   "url": "https://www.alternate.de/GIGABYTE/Hyper-212-3DHP-ARGB-CPU-K%C3%BChler/html/product/100173474",
+   "note": "24 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-02",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 28.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 28.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 21.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 21.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-19",
+   "updated": "2026-12-19",
+   "tags": "kuhlung luftkuhler cooler master hyper 212 3dhp argb cpu kuhler",
    "source": "crawler"
   },
   {
@@ -3219,84 +3439,6 @@
    "seen": "2026-12-19",
    "updated": "2026-12-19",
    "tags": "monitore 27\" sharp multisync ea272u ips led monitor schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-captiva-advanced-gaming-i97-990ch-ryzen-7-255-15-3-32-gb-ram",
-   "name": "CAPTIVA Advanced Gaming I97-990CH Ryzen 7 255 15,3\" 32 GB RAM 2 TB SSD GeForce RTX 5060 8 GB Windows 11 Pro Schwarz",
-   "cat": "Grafikkarten",
-   "price": 2644.48,
-   "ref": 3142.61,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/captiva-advanced-gaming-i97-990ch-ryzen-7-255-15-3-32-gb-ram-2-tb-ssd-geforce-rtx-5060-8-gb-windows-11-pro-schwarz-100678200/",
-   "url": "https://www.jacob.de/produkt/captiva-advanced-gaming-i97-990ch-ryzen-7-255-15-3-32-gb-ram-2-tb-ssd-geforce-rtx-5060-8-gb-windows-11-pro-schwarz-100678200/",
-   "note": "16 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-10-31",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-01",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-02",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-04",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-06",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-09",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-11",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-13",
-     "p": 3137.51
-    },
-    {
-     "d": "2026-11-16",
-     "p": 2933.52
-    },
-    {
-     "d": "2026-11-19",
-     "p": 3142.61
-    },
-    {
-     "d": "2026-11-22",
-     "p": 3142.61
-    },
-    {
-     "d": "2026-11-25",
-     "p": 3142.61
-    },
-    {
-     "d": "2026-11-28",
-     "p": 3142.61
-    },
-    {
-     "d": "2026-12-16",
-     "p": 2644.48
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-19",
-   "updated": "2026-12-19",
-   "tags": "grafikkarten geforce rtx 5060 captiva advanced gaming i97 990ch ryzen 255 ram ssd geforce rtx 5060 windows pro schwarz",
    "source": "crawler"
   },
   {
