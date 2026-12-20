@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:13:47.282Z",
+ "updated": "2026-12-20T19:16:18.906Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1738,8 +1738,8 @@
    "price": 125.49,
    "ref": 179.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
+   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-cpu-aio-liquid-cooler?variant=50478671593811",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1966,8 +1966,8 @@
    "price": 1199,
    "ref": 1699.45,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "29 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2165,6 +2165,124 @@
    "seen": "2026-12-20",
    "updated": "2026-12-20",
    "tags": "mainboards intel lga1851 b860 gigabyte b860m d3hp mainboard sockel 1851 intel b860 matx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-th240-v2-ultra-argb-snow-white-aio-wasserku",
+   "name": "Thermaltake LCGS TH240 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
+   "cat": "Kühlung",
+   "price": 74.9,
+   "ref": 99.9,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
+   "url": "https://lcgs.thermaltake.de/it/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
+   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-10",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-11",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-12",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-13",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-14",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 74.9
+    },
+    {
+     "d": "2026-12-17",
+     "p": 74.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 74.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 74.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 74.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-20",
+   "updated": "2026-12-20",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th240 ultra argb snow white aio wasserkuhlung lcd display",
    "source": "crawler"
   },
   {
@@ -2596,85 +2714,73 @@
    "source": "crawler"
   },
   {
-   "id": "c-asus-prime-h610m-a-wifi-intel-h610-mainboard-sockel-1700-ddr",
-   "name": "ASUS Prime H610M-A WIFI, Intel H610 Mainboard - Sockel 1700, DDR5",
-   "cat": "Mainboards",
-   "price": 86.9,
-   "ref": 110.65,
+   "id": "c-montech-hyper-flow-argb-aio-wasserkuhlung-weiss-360mm",
+   "name": "Montech Hyper Flow ARGB AIO Wasserkühlung, weiß - 360mm",
+   "cat": "Kühlung",
+   "price": 76.9,
+   "ref": 99.9,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-prime-h610m-a-wifi-intel-h610-motherboard-socket-1700-ddr5/MBAS-744.html",
-   "url": "https://www.caseking.de/en/asus-prime-h610m-a-wifi-intel-h610-motherboard-socket-1700-ddr5/MBAS-744.html",
-   "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
+   "shopUrl": "https://www.caseking.de/en/montech-hyper-flow-argb-aio-water-cooling-white-360mm/WASE-873.html",
+   "url": "https://www.caseking.de/en/montech-hyper-flow-argb-aio-water-cooling-white-360mm/WASE-873.html",
+   "note": "23 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-10-30",
-     "p": 110.65
+     "d": "2026-11-06",
+     "p": 99.9
     },
     {
-     "d": "2026-11-01",
-     "p": 110.65
+     "d": "2026-11-08",
+     "p": 99.9
     },
     {
-     "d": "2026-11-03",
-     "p": 110.65
+     "d": "2026-11-10",
+     "p": 99.9
     },
     {
-     "d": "2026-11-05",
-     "p": 110.65
+     "d": "2026-11-12",
+     "p": 99.9
     },
     {
-     "d": "2026-11-07",
-     "p": 110.65
+     "d": "2026-11-14",
+     "p": 99.9
     },
     {
-     "d": "2026-11-09",
-     "p": 110.65
+     "d": "2026-11-16",
+     "p": 99.9
     },
     {
-     "d": "2026-11-11",
-     "p": 110.65
+     "d": "2026-11-19",
+     "p": 99.9
     },
     {
-     "d": "2026-11-13",
-     "p": 110.65
+     "d": "2026-11-21",
+     "p": 99.9
     },
     {
-     "d": "2026-11-15",
-     "p": 110.65
+     "d": "2026-11-23",
+     "p": 99.9
     },
     {
-     "d": "2026-11-18",
-     "p": 110.65
+     "d": "2026-11-25",
+     "p": 99.9
     },
     {
-     "d": "2026-11-20",
-     "p": 110.65
+     "d": "2026-11-28",
+     "p": 99.9
     },
     {
-     "d": "2026-11-22",
-     "p": 110.65
+     "d": "2026-12-09",
+     "p": 99.9
     },
     {
-     "d": "2026-11-24",
-     "p": 110.65
-    },
-    {
-     "d": "2026-11-27",
-     "p": 110.65
-    },
-    {
-     "d": "2026-12-02",
-     "p": 110.65
-    },
-    {
-     "d": "2026-12-17",
-     "p": 86.9
+     "d": "2026-12-20",
+     "p": 76.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
    "seen": "2026-12-20",
    "updated": "2026-12-20",
-   "tags": "mainboards intel lga1700 h610 asus prime h610m wifi intel h610 mainboard sockel 1700 ddr5",
+   "tags": "kuhlung aio-wasserkuhlung montech hyper flow argb aio wasserkuhlung weiss 360mm",
    "source": "crawler"
   },
   {
@@ -3764,104 +3870,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-asus-rog-strix-x870-a-gaming-wifi-mainboard-amd-x870-sockel-",
-   "name": "ASUS ROG Strix X870-A Gaming WiFi Mainboard, AMD X870, Sockel AM5, DDR5",
-   "cat": "Mainboards",
-   "price": 315.2,
-   "ref": 394,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-x870-a-gaming-wifi-motherboard-amd-x870-socket-am5-ddr5/MBAS-782-B1.html",
-   "url": "https://www.caseking.de/en/asus-rog-strix-x870-a-gaming-wifi-motherboard-amd-x870-socket-am5-ddr5/MBAS-782-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 394
-    },
-    {
-     "d": "2026-11-01",
-     "p": 394
-    },
-    {
-     "d": "2026-11-03",
-     "p": 394
-    },
-    {
-     "d": "2026-11-05",
-     "p": 394
-    },
-    {
-     "d": "2026-11-07",
-     "p": 394
-    },
-    {
-     "d": "2026-11-09",
-     "p": 394
-    },
-    {
-     "d": "2026-11-11",
-     "p": 394
-    },
-    {
-     "d": "2026-11-13",
-     "p": 394
-    },
-    {
-     "d": "2026-11-15",
-     "p": 394
-    },
-    {
-     "d": "2026-11-16",
-     "p": 394
-    },
-    {
-     "d": "2026-11-18",
-     "p": 394
-    },
-    {
-     "d": "2026-11-20",
-     "p": 394
-    },
-    {
-     "d": "2026-11-23",
-     "p": 394
-    },
-    {
-     "d": "2026-11-25",
-     "p": 394
-    },
-    {
-     "d": "2026-11-27",
-     "p": 394
-    },
-    {
-     "d": "2026-11-28",
-     "p": 315.2
-    },
-    {
-     "d": "2026-12-06",
-     "p": 394
-    },
-    {
-     "d": "2026-12-08",
-     "p": 315.2
-    },
-    {
-     "d": "2026-12-09",
-     "p": 394
-    },
-    {
-     "d": "2026-12-19",
-     "p": 315.2
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-20",
-   "updated": "2026-12-20",
-   "tags": "mainboards am5 x870 asus rog strix x870 gaming wifi mainboard amd sockel am5 ddr5",
-   "source": "crawler"
-  },
-  {
    "id": "c-corsair-frame-5000d-rs-argb-pc-gehause-midi-tower-e-atx-rgb-",
    "name": "Corsair Frame 5000D RS ARGB PC-Gehäuse, Midi-Tower, E-ATX, RGB, Tempered Glass - schwarz",
    "cat": "Gehäuse",
@@ -4321,6 +4329,92 @@
    "seen": "2026-12-20",
    "updated": "2026-12-20",
    "tags": "netzteile 1000 w+ quiet pure power netzteil plus gold atx pcie 000 watt",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-wasserkuhlung-",
+   "name": "ASUS ROG Strix LC III 360 ARGB LCD All-in-One-Wasserkühlung - 360mm, schwarz",
+   "cat": "Kühlung",
+   "price": 191.92,
+   "ref": 239.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-water-cooling-360mm-black/WASE-889-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-water-cooling-360mm-black/WASE-889-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-02",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 191.92
+    },
+    {
+     "d": "2026-11-29",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 191.92
+    },
+    {
+     "d": "2026-12-16",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 191.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-20",
+   "updated": "2026-12-20",
+   "tags": "kuhlung aio-wasserkuhlung asus rog strix iii 360 argb lcd all one wasserkuhlung 360mm schwarz",
    "source": "crawler"
   },
   {
@@ -4791,6 +4885,84 @@
    "seen": "2026-12-20",
    "updated": "2026-12-20",
    "tags": "gehause lian o11 vision micro atx tempered glass schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-be-quiet-pure-loop-3-lx-aio-cooler-360-mm",
+   "name": "be quiet! Pure Loop 3 LX AIO Cooler - 360 mm",
+   "cat": "Kühlung",
+   "price": 83.92,
+   "ref": 104.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-pure-loop-3-lx-aio-cooler-360-mm/WASE-1008-B1.html",
+   "url": "https://www.caseking.de/en/be-quiet-pure-loop-3-lx-aio-cooler-360-mm/WASE-1008-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-06",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 83.92
+    },
+    {
+     "d": "2026-11-29",
+     "p": 104.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 83.92
+    },
+    {
+     "d": "2026-12-16",
+     "p": 104.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 83.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-20",
+   "updated": "2026-12-20",
+   "tags": "kuhlung aio-wasserkuhlung quiet pure loop aio cooler 360",
    "source": "crawler"
   },
   {
@@ -6830,8 +7002,8 @@
    "price": 110.41,
    "ref": 129.9,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/gigabyte-g25f2a-24-5-zoll-fhd-gaming-monitor-240hz-ss-ips-panel-freesync-premium/TFGB-078-A1.html",
-   "url": "https://www.caseking.de/gigabyte-g25f2a-24-5-zoll-fhd-gaming-monitor-240hz-ss-ips-panel-freesync-premium/TFGB-078-A1.html",
+   "shopUrl": "https://www.caseking.de/en/gigabyte-g25f2a-24.5-inch-fhd-gaming-monitor-240hz-ss-ips-panel-freesync-premium/TFGB-078-A1.html",
+   "url": "https://www.caseking.de/en/gigabyte-g25f2a-24.5-inch-fhd-gaming-monitor-240hz-ss-ips-panel-freesync-premium/TFGB-078-A1.html",
    "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -7106,7 +7278,7 @@
    "source": "crawler"
   },
   {
-   "id": "c-be-quiet-dark-power-14-80-plus-titanium-netzteil-atx-3-1-pci-l0hoy",
+   "id": "c-be-quiet-dark-power-14-80-plus-titanium-netzteil-atx-3-1-pci",
    "name": "be quiet! Dark Power 14 80 PLUS Titanium Netzteil, ATX 3.1, PCIe 5.1 - 850 Watt",
    "cat": "Netzteile",
    "price": 164.81,
@@ -7748,6 +7920,228 @@
    "source": "crawler"
   },
   {
+   "id": "c-samsung-odyssey-g9-49-inch-gaming-monitor-144-hz",
+   "name": "Samsung Odyssey G9 49-inch Gaming Monitor 144 Hz",
+   "cat": "Monitore",
+   "price": 653.65,
+   "ref": 769,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210-A1.html",
+   "url": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 629
+    },
+    {
+     "d": "2026-11-01",
+     "p": 629
+    },
+    {
+     "d": "2026-11-02",
+     "p": 629
+    },
+    {
+     "d": "2026-11-03",
+     "p": 629
+    },
+    {
+     "d": "2026-11-04",
+     "p": 629
+    },
+    {
+     "d": "2026-11-05",
+     "p": 629
+    },
+    {
+     "d": "2026-11-06",
+     "p": 629
+    },
+    {
+     "d": "2026-11-07",
+     "p": 629
+    },
+    {
+     "d": "2026-11-08",
+     "p": 629
+    },
+    {
+     "d": "2026-11-09",
+     "p": 629
+    },
+    {
+     "d": "2026-11-10",
+     "p": 629
+    },
+    {
+     "d": "2026-11-11",
+     "p": 629
+    },
+    {
+     "d": "2026-11-12",
+     "p": 629
+    },
+    {
+     "d": "2026-11-13",
+     "p": 629
+    },
+    {
+     "d": "2026-11-14",
+     "p": 629
+    },
+    {
+     "d": "2026-11-15",
+     "p": 629
+    },
+    {
+     "d": "2026-11-16",
+     "p": 629
+    },
+    {
+     "d": "2026-11-17",
+     "p": 629
+    },
+    {
+     "d": "2026-11-18",
+     "p": 629
+    },
+    {
+     "d": "2026-11-19",
+     "p": 629
+    },
+    {
+     "d": "2026-11-20",
+     "p": 629
+    },
+    {
+     "d": "2026-11-21",
+     "p": 629
+    },
+    {
+     "d": "2026-11-22",
+     "p": 629
+    },
+    {
+     "d": "2026-11-23",
+     "p": 629
+    },
+    {
+     "d": "2026-11-24",
+     "p": 629
+    },
+    {
+     "d": "2026-11-25",
+     "p": 629
+    },
+    {
+     "d": "2026-11-26",
+     "p": 629
+    },
+    {
+     "d": "2026-11-27",
+     "p": 629
+    },
+    {
+     "d": "2026-11-28",
+     "p": 629
+    },
+    {
+     "d": "2026-11-29",
+     "p": 629
+    },
+    {
+     "d": "2026-11-30",
+     "p": 629
+    },
+    {
+     "d": "2026-12-01",
+     "p": 629
+    },
+    {
+     "d": "2026-12-02",
+     "p": 769
+    },
+    {
+     "d": "2026-12-03",
+     "p": 769
+    },
+    {
+     "d": "2026-12-04",
+     "p": 769
+    },
+    {
+     "d": "2026-12-05",
+     "p": 769
+    },
+    {
+     "d": "2026-12-06",
+     "p": 769
+    },
+    {
+     "d": "2026-12-07",
+     "p": 769
+    },
+    {
+     "d": "2026-12-08",
+     "p": 653.65
+    },
+    {
+     "d": "2026-12-09",
+     "p": 653.65
+    },
+    {
+     "d": "2026-12-10",
+     "p": 769
+    },
+    {
+     "d": "2026-12-11",
+     "p": 769
+    },
+    {
+     "d": "2026-12-12",
+     "p": 769
+    },
+    {
+     "d": "2026-12-13",
+     "p": 769
+    },
+    {
+     "d": "2026-12-14",
+     "p": 769
+    },
+    {
+     "d": "2026-12-15",
+     "p": 769
+    },
+    {
+     "d": "2026-12-16",
+     "p": 769
+    },
+    {
+     "d": "2026-12-17",
+     "p": 769
+    },
+    {
+     "d": "2026-12-18",
+     "p": 769
+    },
+    {
+     "d": "2026-12-19",
+     "p": 769
+    },
+    {
+     "d": "2026-12-20",
+     "p": 653.65
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-20",
+   "updated": "2026-12-20",
+   "tags": "monitore samsung odyssey inch gaming monitor 144",
+   "source": "crawler"
+  },
+  {
    "id": "c-seasonic-core-bc-850-atx3-1-pc-netzteil",
    "name": "Seasonic CORE BC-850 ATX3.1, PC-Netzteil",
    "cat": "Netzteile",
@@ -7941,248 +8335,6 @@
    "seen": "2026-12-20",
    "updated": "2026-12-20",
    "tags": "netzteile 1000 w+ quiet power zone plus platinum netzteil vollmodular atx pcie 200 watt schwarz",
-   "source": "crawler"
-  },
-  {
-   "id": "c-jonsplus-bo400-pc-gehause-midi-tower-atx-tempered-glass-gunm",
-   "name": "Jonsplus BO400 PC-Gehäuse, Midi-Tower, ATX, Tempered Glass – gunmetal grey",
-   "cat": "Gehäuse",
-   "price": 239.9,
-   "ref": 279.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/jonsplus-bo400-pc-gehaeuse-midi-tower-atx-tempered-glass-gunmetal-grey/GEJB-167-A1.html",
-   "url": "https://www.caseking.de/jonsplus-bo400-pc-gehaeuse-midi-tower-atx-tempered-glass-gunmetal-grey/GEJB-167-A1.html",
-   "note": "14 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-01",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-21",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-26",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 237.91
-    },
-    {
-     "d": "2026-12-07",
-     "p": 239.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 279.9
-    },
-    {
-     "d": "2026-12-19",
-     "p": 239.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-20",
-   "updated": "2026-12-20",
-   "tags": "gehause jonsplus bo400 midi tower atx tempered glass gunmetal grey",
-   "source": "crawler"
-  },
-  {
-   "id": "c-msi-pro-h810m-b-mainboard-intel-h810-lga1851-matx-ddr5",
-   "name": "MSI PRO H810M-B Mainboard Intel H810 LGA1851 mATX DDR5",
-   "cat": "Mainboards",
-   "price": 90.39,
-   "ref": 104.72,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/msi-pro-h810m-b-mainboard-intel-h810-lga1851-matx-ddr5-100593845/",
-   "url": "https://www.jacob.de/produkt/msi-pro-h810m-b-mainboard-intel-h810-lga1851-matx-ddr5-100593845/",
-   "note": "14 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 99.92
-    },
-    {
-     "d": "2026-10-31",
-     "p": 99.92
-    },
-    {
-     "d": "2026-11-01",
-     "p": 99.92
-    },
-    {
-     "d": "2026-11-02",
-     "p": 99.44
-    },
-    {
-     "d": "2026-11-04",
-     "p": 99.39
-    },
-    {
-     "d": "2026-11-06",
-     "p": 99.84
-    },
-    {
-     "d": "2026-11-09",
-     "p": 99.84
-    },
-    {
-     "d": "2026-11-11",
-     "p": 99.84
-    },
-    {
-     "d": "2026-11-14",
-     "p": 99.84
-    },
-    {
-     "d": "2026-11-16",
-     "p": 99.63
-    },
-    {
-     "d": "2026-11-19",
-     "p": 99.63
-    },
-    {
-     "d": "2026-11-22",
-     "p": 104.72
-    },
-    {
-     "d": "2026-11-25",
-     "p": 104.72
-    },
-    {
-     "d": "2026-11-28",
-     "p": 104.72
-    },
-    {
-     "d": "2026-12-17",
-     "p": 90.39
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-20",
-   "updated": "2026-12-20",
-   "tags": "mainboards intel lga1851 h810 msi pro h810m mainboard intel h810 lga1851 matx ddr5",
-   "source": "crawler"
-  },
-  {
-   "id": "c-sharp-multisync-ea272u-27-4k-ips-led-monitor-schwarz",
-   "name": "Sharp MultiSync EA272U 27\" 4K IPS LED-Monitor Schwarz",
-   "cat": "Monitore",
-   "price": 609.2,
-   "ref": 701.57,
-   "shop": "JACOB Elektronik GmbH",
-   "shopUrl": "https://www.jacob.de/produkt/sharp-multisync-ea272u-27-4k-ips-led-monitor-schwarz-100543043/",
-   "url": "https://www.jacob.de/produkt/sharp-multisync-ea272u-27-4k-ips-led-monitor-schwarz-100543043/",
-   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 554.37
-    },
-    {
-     "d": "2026-10-31",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-01",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-02",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-04",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-07",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-09",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-12",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-14",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-17",
-     "p": 554.37
-    },
-    {
-     "d": "2026-11-19",
-     "p": 728.21
-    },
-    {
-     "d": "2026-11-22",
-     "p": 728.21
-    },
-    {
-     "d": "2026-11-25",
-     "p": 728.21
-    },
-    {
-     "d": "2026-11-30",
-     "p": 674.92
-    },
-    {
-     "d": "2026-12-19",
-     "p": 609.2
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-20",
-   "updated": "2026-12-20",
-   "tags": "monitore 27\" sharp multisync ea272u ips led monitor schwarz",
    "source": "crawler"
   }
  ],
