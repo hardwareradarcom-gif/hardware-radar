@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:27:44.885Z",
+ "updated": "2026-12-21T16:49:02.758Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1096,128 +1096,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-thermaltake-lcgs-th280-v2-argb-matcha-green-aio-wasserkuhlun",
-   "name": "Thermaltake LCGS TH280 V2 ARGB Matcha Green AIO Wasserkühlung",
-   "cat": "Kühlung",
-   "price": 49.9,
-   "ref": 79.9,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
-   "note": "38 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-06",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-07",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-08",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-10",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-11",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-13",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-17",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-18",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-19",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-20",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-21",
-     "p": 49.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 argb matcha green aio wasserkuhlung",
-   "source": "crawler"
-  },
-  {
    "id": "c-scythe-kotetsu-mark-4-argb-cpu-kuhler",
    "name": "Scythe Kotetsu Mark 4 ARGB, CPU-Kühler",
    "cat": "Kühlung",
@@ -1730,8 +1608,8 @@
    "price": 139.49,
    "ref": 199.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1852,8 +1730,8 @@
    "price": 174.49,
    "ref": 249.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2078,14 +1956,84 @@
    "source": "crawler"
   },
   {
+   "id": "c-jonsplus-z20-mesh-pc-gehause-mini-tower-micro-atx-mit-trageg-gbhtx",
+   "name": "Jonsplus Z20 Mesh PC-Gehäuse, Mini Tower, Micro-ATX, mit Tragegriff - schwarz",
+   "cat": "Gehäuse",
+   "price": 59.9,
+   "ref": 84.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/jonsplus-z20-mesh-pc-gehaeuse-mini-tower-micro-atx-mit-tragegriff-schwarz/GEJP-024.html",
+   "url": "https://www.caseking.de/jonsplus-z20-mesh-pc-gehaeuse-mini-tower-micro-atx-mit-tragegriff-schwarz/GEJP-024.html",
+   "note": "29 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 84.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 84.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-21",
+     "p": 59.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "tags": "gehause jonsplus z20 mesh mini tower micro atx mit tragegriff schwarz",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-tpm-o49cdq-49-dqhd-curved-gaming-monitor",
    "name": "Thermaltake LCGS TPM-O49CDQ 49\" DQHD Curved Gaming Monitor",
    "cat": "Monitore",
    "price": 1199,
    "ref": 1599.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
    "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2197,246 +2145,6 @@
    "seen": "2026-12-21",
    "updated": "2026-12-21",
    "tags": "monitore 49\" thermaltake lcgs tpm o49cdq dqhd curved gaming monitor",
-   "source": "crawler"
-  },
-  {
-   "id": "c-thermaltake-lcgs-th240-v2-ultra-argb-snow-white-aio-wasserku",
-   "name": "Thermaltake LCGS TH240 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
-   "cat": "Kühlung",
-   "price": 74.9,
-   "ref": 99.9,
-   "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-th240-v2-ultra-argb-snow-white-aio-wasserkuhlung-2-1-lcd-display?variant=69113117507923",
-   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-06",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-07",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-08",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-10",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-11",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-13",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-17",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-18",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-19",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-20",
-     "p": 74.9
-    },
-    {
-     "d": "2026-12-21",
-     "p": 74.9
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th240 ultra argb snow white aio wasserkuhlung lcd display",
-   "source": "crawler"
-  },
-  {
-   "id": "c-asrock-trx50-ws-amd-trx50-mainboard-sockel-str5-ddr5",
-   "name": "ASRock TRX50 WS, AMD TRX50 Mainboard - Sockel sTR5, DDR5",
-   "cat": "Mainboards",
-   "price": 424.91,
-   "ref": 565.99,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asrock-trx50-ws-amd-trx50-motherboard-socket-str5-ddr5/MBAR-467-A1.html",
-   "url": "https://www.caseking.de/en/asrock-trx50-ws-amd-trx50-motherboard-socket-str5-ddr5/MBAR-467-A1.html",
-   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-11-05",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-07",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-08",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-09",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-10",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-11",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-13",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-14",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-15",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-16",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-17",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-19",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-20",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-21",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-22",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-23",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-24",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-25",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-26",
-     "p": 565.99
-    },
-    {
-     "d": "2026-11-28",
-     "p": 481.09
-    },
-    {
-     "d": "2026-11-30",
-     "p": 565.99
-    },
-    {
-     "d": "2026-12-08",
-     "p": 424.91
-    },
-    {
-     "d": "2026-12-11",
-     "p": 499.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 499.9
-    },
-    {
-     "d": "2026-12-19",
-     "p": 424.91
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "tags": "mainboards asrock trx50 amd mainboard sockel str5 ddr5",
    "source": "crawler"
   },
   {
@@ -6096,108 +5804,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-montech-century-ii-80-plus-gold-netzteil-vollmodular-atx-3-1",
-   "name": "Montech Century II 80 PLUS Gold Netzteil, vollmodular, ATX 3.1, PCIe 5.1 - 1.050 Watt",
-   "cat": "Netzteile",
-   "price": 93.41,
-   "ref": 109.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/montech-century-ii-80-plus-gold-power-supply-fully-modular-atx-3.1-pcie-5.1-1-050-watts/NEMT-011-A1.html",
-   "url": "https://www.caseking.de/en/montech-century-ii-80-plus-gold-power-supply-fully-modular-atx-3.1-pcie-5.1-1-050-watts/NEMT-011-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-30",
-     "p": 109.9
-    },
-    {
-     "d": "2026-10-31",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-02",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-10",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-19",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-25",
-     "p": 93.41
-    },
-    {
-     "d": "2026-11-26",
-     "p": 109.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 93.41
-    },
-    {
-     "d": "2026-11-29",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 93.41
-    },
-    {
-     "d": "2026-12-16",
-     "p": 109.9
-    },
-    {
-     "d": "2026-12-18",
-     "p": 93.41
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "tags": "netzteile 1000 w+ montech century plus gold netzteil vollmodular atx pcie 050 watt",
-   "source": "crawler"
-  },
-  {
    "id": "c-gigabyte-g25f2a-24-5-zoll-fhd-gaming-monitor-240hz-ss-ips-pa",
    "name": "GIGABYTE G25F2A 24,5 Zoll FHD Gaming-Monitor, 240Hz, SS-IPS-Panel, Freesync Premium",
    "cat": "Monitore",
@@ -6742,232 +6348,6 @@
    "source": "crawler"
   },
   {
-   "id": "c-samsung-odyssey-g9-49-inch-gaming-monitor-144-hz",
-   "name": "Samsung Odyssey G9 49-inch Gaming Monitor 144 Hz",
-   "cat": "Monitore",
-   "price": 653.65,
-   "ref": 769,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210-A1.html",
-   "url": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210-A1.html",
-   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
-   "hist": [
-    {
-     "d": "2026-10-30",
-     "p": 629
-    },
-    {
-     "d": "2026-11-01",
-     "p": 629
-    },
-    {
-     "d": "2026-11-02",
-     "p": 629
-    },
-    {
-     "d": "2026-11-03",
-     "p": 629
-    },
-    {
-     "d": "2026-11-04",
-     "p": 629
-    },
-    {
-     "d": "2026-11-05",
-     "p": 629
-    },
-    {
-     "d": "2026-11-06",
-     "p": 629
-    },
-    {
-     "d": "2026-11-07",
-     "p": 629
-    },
-    {
-     "d": "2026-11-08",
-     "p": 629
-    },
-    {
-     "d": "2026-11-09",
-     "p": 629
-    },
-    {
-     "d": "2026-11-10",
-     "p": 629
-    },
-    {
-     "d": "2026-11-11",
-     "p": 629
-    },
-    {
-     "d": "2026-11-12",
-     "p": 629
-    },
-    {
-     "d": "2026-11-13",
-     "p": 629
-    },
-    {
-     "d": "2026-11-14",
-     "p": 629
-    },
-    {
-     "d": "2026-11-15",
-     "p": 629
-    },
-    {
-     "d": "2026-11-16",
-     "p": 629
-    },
-    {
-     "d": "2026-11-17",
-     "p": 629
-    },
-    {
-     "d": "2026-11-18",
-     "p": 629
-    },
-    {
-     "d": "2026-11-19",
-     "p": 629
-    },
-    {
-     "d": "2026-11-20",
-     "p": 629
-    },
-    {
-     "d": "2026-11-21",
-     "p": 629
-    },
-    {
-     "d": "2026-11-22",
-     "p": 629
-    },
-    {
-     "d": "2026-11-23",
-     "p": 629
-    },
-    {
-     "d": "2026-11-24",
-     "p": 629
-    },
-    {
-     "d": "2026-11-25",
-     "p": 629
-    },
-    {
-     "d": "2026-11-26",
-     "p": 629
-    },
-    {
-     "d": "2026-11-27",
-     "p": 629
-    },
-    {
-     "d": "2026-11-28",
-     "p": 629
-    },
-    {
-     "d": "2026-11-29",
-     "p": 629
-    },
-    {
-     "d": "2026-11-30",
-     "p": 629
-    },
-    {
-     "d": "2026-12-01",
-     "p": 629
-    },
-    {
-     "d": "2026-12-02",
-     "p": 769
-    },
-    {
-     "d": "2026-12-03",
-     "p": 769
-    },
-    {
-     "d": "2026-12-04",
-     "p": 769
-    },
-    {
-     "d": "2026-12-05",
-     "p": 769
-    },
-    {
-     "d": "2026-12-06",
-     "p": 769
-    },
-    {
-     "d": "2026-12-07",
-     "p": 769
-    },
-    {
-     "d": "2026-12-08",
-     "p": 653.65
-    },
-    {
-     "d": "2026-12-09",
-     "p": 653.65
-    },
-    {
-     "d": "2026-12-10",
-     "p": 769
-    },
-    {
-     "d": "2026-12-11",
-     "p": 769
-    },
-    {
-     "d": "2026-12-12",
-     "p": 769
-    },
-    {
-     "d": "2026-12-13",
-     "p": 769
-    },
-    {
-     "d": "2026-12-14",
-     "p": 769
-    },
-    {
-     "d": "2026-12-15",
-     "p": 769
-    },
-    {
-     "d": "2026-12-16",
-     "p": 769
-    },
-    {
-     "d": "2026-12-17",
-     "p": 769
-    },
-    {
-     "d": "2026-12-18",
-     "p": 769
-    },
-    {
-     "d": "2026-12-19",
-     "p": 769
-    },
-    {
-     "d": "2026-12-20",
-     "p": 653.65
-    },
-    {
-     "d": "2026-12-21",
-     "p": 653.65
-    }
-   ],
-   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-21",
-   "updated": "2026-12-21",
-   "tags": "monitore samsung odyssey inch gaming monitor 144",
-   "source": "crawler"
-  },
-  {
    "id": "c-be-quiet-power-zone-2-80-plus-platinum-netzteil-vollmodular--l0gy8",
    "name": "be quiet! Power Zone 2 80 PLUS Platinum Netzteil, vollmodular, ATX 3.1, PCIe 5.1 - 1.200 Watt, schwarz",
    "cat": "Netzteile",
@@ -7129,6 +6509,116 @@
    "seen": "2026-12-21",
    "updated": "2026-12-21",
    "tags": "monitore 27\" sharp multisync ea272u ips led monitor schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-montech-nx600-argb-cpu-kuhler",
+   "name": "Montech NX600 ARGB, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 25.9,
+   "ref": 29.4,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Montech/NX600-ARGB-CPU-K%C3%BChler/html/product/100158853",
+   "url": "https://www.alternate.de/Montech/NX600-ARGB-CPU-K%C3%BChler/html/product/100158853",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 26.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 31.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 31.9
+    },
+    {
+     "d": "2026-12-21",
+     "p": 25.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "tags": "kuhlung luftkuhler montech nx600 argb cpu kuhler",
    "source": "crawler"
   },
   {
