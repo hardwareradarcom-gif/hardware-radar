@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:49:25.228Z",
+ "updated": "2026-12-22T21:38:42.113Z",
  "products": [
   {
    "id": "asus-dual-geforce-rtx-5050-oc-8gb",
@@ -19005,7 +19005,7 @@
    "name": "Thermaltake LCGS ***B-Ware*** TH120 V2 ARGB AIO Wasserkühlung",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
-   "stand": "2026-12-22T12:55",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -19034,7 +19034,7 @@
    "name": "Thermaltake LCGS ***B-Ware*** TH120 V2 ARGB refroidissement liquide AIO",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/fr/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
-   "stand": "2026-12-22T12:55",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -19063,7 +19063,7 @@
    "name": "Thermaltake LCGS ***Prodotto B*** Raffreddamento a liquido AIO TH120 V2 ARGB",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/it/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
-   "stand": "2026-12-22T12:55",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -19092,7 +19092,7 @@
    "name": "Thermaltake LCGS ***B-Stock*** TH120 V2 ARGB AIO Liquid Cooling",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/en/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
-   "stand": "2026-12-22T12:55",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -28902,6 +28902,123 @@
    "firstSeen": "2026-11-01"
   },
   {
+   "id": "c-be-quiet-dark-rock-elite-cpu-kuhler",
+   "cat": "Kühlung",
+   "sub": "Luftkühler",
+   "name": "be quiet! Dark Rock Elite, CPU-Kühler",
+   "source": "crawler",
+   "url": "https://www.alternate.de/be-quiet/Dark-Rock-Elite-CPU-K%C3%BChler/html/product/100019324",
+   "stand": "2026-12-22T21:38",
+   "offers": [
+    {
+     "shop": "ALTERNATE",
+     "price": 69.9,
+     "ship": 7.99,
+     "avail": "Auf Lager",
+     "url": "https://www.alternate.de/be-quiet/Dark-Rock-Elite-CPU-K%C3%BChler/html/product/100019324"
+    }
+   ],
+   "price": 69.9,
+   "shop": "ALTERNATE",
+   "hist": [
+    {
+     "d": "2026-10-31",
+     "p": 74.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 107.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 69.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 69.9
+    },
+    {
+     "d": "2026-12-22",
+     "p": 69.9
+    }
+   ],
+   "count": 1,
+   "tags": "kuhlung luftkuhler quiet dark rock elite cpu kuhler",
+   "firstSeen": "2026-10-31"
+  },
+  {
    "id": "c-noctua-nh-l9x65-chromax-black-cpu-kuhler",
    "cat": "Kühlung",
    "sub": "Luftkühler",
@@ -29932,15 +30049,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-argb-snow-white-aio-wasserkuehlung?variant=54649699893587"
     }
    ],
    "price": 69.9,
@@ -30065,15 +30182,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th240-argb-aio-wasserkuehlung?variant=54649829785939",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-argb-aio-wasserkuehlung?variant=54649829785939",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th240-argb-aio-wasserkuehlung?variant=54649829785939"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-argb-aio-wasserkuehlung?variant=54649829785939"
     }
    ],
    "price": 69.9,
@@ -32272,15 +32389,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 74.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-argb-snow-white-aio-wasserkuehlung?variant=54649627083091"
     }
    ],
    "price": 74.9,
@@ -36270,15 +36387,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH240 V3 ARGB AIO Wasserkühlung - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 89.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531"
+     "url": "https://lcgs.thermaltake.de/fr/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531"
     }
    ],
    "price": 89.9,
@@ -37155,15 +37272,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067782242643",
-   "stand": "2026-12-22T14:56",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067782242643",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 94.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067782242643"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067782242643"
     }
    ],
    "price": 94.9,
@@ -37288,15 +37405,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH360 V3 ARGB AIO Wasserkühlung - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 94.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835"
+     "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-argb-aio-wasserkuehlung?variant=52627041386835"
     }
    ],
    "price": 94.9,
@@ -38177,15 +38294,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068120965459",
-   "stand": "2026-12-22T14:56",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068120965459",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 99.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068120965459"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068120965459"
     }
    ],
    "price": 99.9,
@@ -38310,15 +38427,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 Ultra EX ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 99.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739"
+     "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-aio?variant=50443069030739"
     }
    ],
    "price": 99.9,
@@ -38842,15 +38959,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH240-S V3 ARGB AIO Wasserkühlung - Segment-LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 99.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139"
+     "url": "https://lcgs.thermaltake.de/fr/products/th240-s-v3-argb-aio-wasserkuehlung?variant=52627041485139"
     }
    ],
    "price": 99.9,
@@ -39597,15 +39714,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 V2 Ultra EX ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 104.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315"
+     "url": "https://lcgs.thermaltake.de/fr/products/th240-v2-ultra-ex-argb-snow-aio?variant=50443070079315"
     }
    ],
    "price": 104.9,
@@ -39730,15 +39847,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH360-S V3 ARGB AIO Wasserkühlung - Segment-LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 104.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515"
+     "url": "https://lcgs.thermaltake.de/fr/products/th360-s-v3-argb-aio-wasserkuehlung?variant=52627041714515"
     }
    ],
    "price": 104.9,
@@ -40487,15 +40604,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one-kopie?variant=49067849777491",
-   "stand": "2026-12-22T14:56",
+   "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one-kopie?variant=49067849777491",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 109.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one-kopie?variant=49067849777491"
+     "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one-kopie?variant=49067849777491"
     }
    ],
    "price": 109.9,
@@ -41867,15 +41984,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 Ultra EX ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 114.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811"
+     "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-ultra-ex-argb-aio?variant=50443069161811"
     }
    ],
    "price": 114.9,
@@ -43625,15 +43742,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB Hydrangea Blue AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 119.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419"
+     "url": "https://lcgs.thermaltake.de/it/products/th360-v2-ultra-argb-hydrangea-blue-aio-wasserkuehlung?variant=54649530286419"
     }
    ],
    "price": 119.9,
@@ -44781,15 +44898,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 124.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579"
+     "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579"
     }
    ],
    "price": 124.9,
@@ -44914,15 +45031,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB Snow White AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068207669587",
-   "stand": "2026-12-22T14:56",
+   "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068207669587",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 124.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068207669587"
+     "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-snow-edition-all-in-one?variant=49068207669587"
     }
    ],
    "price": 124.9,
@@ -47275,15 +47392,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49068015550803",
-   "stand": "2026-12-22T14:56",
+   "url": "https://lcgs.thermaltake.de/en/products/th420-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49068015550803",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 134.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49068015550803"
+     "url": "https://lcgs.thermaltake.de/en/products/th420-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49068015550803"
     }
    ],
    "price": 134.9,
@@ -48732,15 +48849,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS Retro 240 Ultra ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 139.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507"
+     "url": "https://lcgs.thermaltake.de/it/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507"
     }
    ],
    "price": 139.9,
@@ -50616,15 +50733,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS Retro 360 Ultra ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 149.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963"
+     "url": "https://lcgs.thermaltake.de/it/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963"
     }
    ],
    "price": 149.9,
@@ -51619,15 +51736,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH360 V3 Ultra ARGB AIO Wasserkühlung - LCD-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 159.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051"
+     "url": "https://lcgs.thermaltake.de/fr/products/th360-v3-ultra-argb-aio-wasserkuehlung?variant=52627041780051"
     }
    ],
    "price": 159.9,
@@ -68278,15 +68395,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "MAGCurve 360 Ultra ARGB AIO Wasserkühlung - AMOLED-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123",
-   "stand": "2026-12-22T20:49",
+   "url": "https://lcgs.thermaltake.de/it/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123",
+   "stand": "2026-12-22T21:38",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 349.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123"
+     "url": "https://lcgs.thermaltake.de/it/products/magcurve-360-ultra-system-argb-fan-aio-wasserkuehlung?variant=52627041911123"
     }
    ],
    "price": 349.9,
