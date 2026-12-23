@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:37:38.565Z",
+ "updated": "2026-12-23T21:29:13.556Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1028,8 +1028,8 @@
    "price": 139.49,
    "ref": 199.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1158,8 +1158,8 @@
    "price": 174.49,
    "ref": 249.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1672,8 +1672,8 @@
    "price": 15.77,
    "ref": 19.99,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
-   "url": "https://lcgs.thermaltake.de/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
+   "url": "https://lcgs.thermaltake.de/en/products/gravity-i3-intel-95w-cpu-cooler?variant=50721077887315",
    "note": "21 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -3180,14 +3180,128 @@
    "source": "crawler"
   },
   {
+   "id": "c-seasonic-core-bc-850-atx3-1-pc-netzteil",
+   "name": "Seasonic CORE BC-850 ATX3.1, PC-Netzteil",
+   "cat": "Netzteile",
+   "price": 59.9,
+   "ref": 67.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Seasonic/CORE-BC-850-ATX3-1-PC-Netzteil/html/product/100143120",
+   "url": "https://www.alternate.de/Seasonic/CORE-BC-850-ATX3-1-PC-Netzteil/html/product/100143120",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-31",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 67.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 55.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 67.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 67.9
+    },
+    {
+     "d": "2026-12-17",
+     "p": 57.9
+    },
+    {
+     "d": "2026-12-23",
+     "p": 59.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "tags": "netzteile seasonic core 850 atx3 netzteil",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-astria-200-argb-cpu-kuhler",
    "name": "Thermaltake LCGS ASTRIA 200 ARGB CPU Kühler",
    "cat": "Kühlung",
    "price": 35.77,
    "ref": 39.99,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
-   "url": "https://lcgs.thermaltake.de/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
+   "url": "https://lcgs.thermaltake.de/en/products/astria-200-argb-lighting-cpu-cooler?variant=49116195127635",
    "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -3446,8 +3560,8 @@
    "price": 44.77,
    "ref": 49.99,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
-   "url": "https://lcgs.thermaltake.de/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
+   "url": "https://lcgs.thermaltake.de/en/products/astria-400-argb-snow-white-lighting-cpu-kuhler?variant=51120421110099",
    "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
