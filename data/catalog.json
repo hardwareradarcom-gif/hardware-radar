@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:36:50.139Z",
+ "updated": "2026-12-24T21:26:02.658Z",
  "products": [
   {
    "id": "asus-dual-geforce-rtx-5050-oc-8gb",
@@ -3894,8 +3894,16 @@
    "name": "WD_BLACK SN850X 2 TB",
    "url": "https://geizhals.de/2770177",
    "source": "Geizhals",
-   "stand": "2026-12-20T11:04",
+   "stand": "2026-12-24T21:26",
    "offers": [
+    {
+     "shop": "ALTERNATE",
+     "price": 233.9,
+     "ship": 7.99,
+     "avail": "Auf Lager",
+     "url": "https://www.alternate.de/WD/Black-SN850X-NVMe-SSD-1-TB/html/product/1862682",
+     "crawler": true
+    },
     {
      "shop": "Galaxus",
      "price": 369,
@@ -4110,6 +4118,10 @@
     },
     {
      "d": "2026-12-23",
+     "p": 233.9
+    },
+    {
+     "d": "2026-12-24",
      "p": 233.9
     }
    ]
@@ -18659,15 +18671,15 @@
    "sub": "Luftkühler",
    "name": "Thermaltake LCGS UX400 CPU Kühler",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/en/products/ux400?variant=51267176792403",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 19.99,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/ux400?variant=51267176792403"
+     "url": "https://lcgs.thermaltake.de/en/products/ux400?variant=51267176792403"
     }
    ],
    "price": 19.99,
@@ -25350,6 +25362,123 @@
    "firstSeen": "2026-11-11"
   },
   {
+   "id": "c-corsair-hydro-x-series-xm2-m-2-ssd-water-block-2280-wasserku",
+   "cat": "SSDs",
+   "sub": "NVMe",
+   "name": "Corsair Hydro X Series XM2 M.2 SSD Water Block (2280), Wasserkühlung",
+   "source": "crawler",
+   "url": "https://www.alternate.de/Corsair/Hydro-X-Series-XM2-M-2-SSD-Water-Block-2280-Wasserk%C3%BChlung/html/product/1717402",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "ALTERNATE",
+     "price": 36.99,
+     "ship": 7.99,
+     "avail": "Auf Lager",
+     "url": "https://www.alternate.de/Corsair/Hydro-X-Series-XM2-M-2-SSD-Water-Block-2280-Wasserk%C3%BChlung/html/product/1717402"
+    }
+   ],
+   "price": 36.99,
+   "shop": "ALTERNATE",
+   "hist": [
+    {
+     "d": "2026-11-03",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-04",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-05",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-06",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-07",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-09",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-10",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-11",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-13",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-14",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-15",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-17",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-18",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-20",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-22",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-23",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-25",
+     "p": 36.99
+    },
+    {
+     "d": "2026-11-27",
+     "p": 36.99
+    },
+    {
+     "d": "2026-12-01",
+     "p": 36.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 36.99
+    },
+    {
+     "d": "2026-12-18",
+     "p": 36.99
+    },
+    {
+     "d": "2026-12-21",
+     "p": 36.99
+    },
+    {
+     "d": "2026-12-24",
+     "p": 36.99
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme corsair hydro series xm2 ssd water block 2280 wasserkuhlung",
+   "firstSeen": "2026-11-03"
+  },
+  {
    "id": "c-endorfy-fera-5-black-argb-cpu-kuhler",
    "cat": "Kühlung",
    "sub": "Luftkühler",
@@ -26572,7 +26701,7 @@
    "name": "Thermaltake LCGS Floe RC Ultra 360 CPU AIO & Memory Cooler - 2.1/3.9\" LCD-Display",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/en/products/floe-rc-ultra-360-cpu-aio?variant=55265262731603",
-   "stand": "2026-12-24T12:44",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -26657,7 +26786,7 @@
    "name": "Thermaltake LCGS Refroidisseur CPU AIO et mémoire Floe RC Ultra 360 - écran LCD 2.1/3.9\"",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/fr/products/floe-rc-ultra-360-cpu-aio?variant=55265262731603",
-   "stand": "2026-12-24T12:44",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -26714,7 +26843,7 @@
    "name": "Thermaltake LCGS Raffreddatore AIO per CPU e memoria Floe RC Ultra 360 - display LCD da 2.1/3.9\"",
    "source": "crawler",
    "url": "https://lcgs.thermaltake.de/it/products/floe-rc-ultra-360-cpu-aio?variant=55265262731603",
-   "stand": "2026-12-24T12:44",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
@@ -30012,147 +30141,6 @@
    "firstSeen": "2026-11-21"
   },
   {
-   "id": "c-thermaltake-lcgs-th280-v2-argb-matcha-green-aio-wasserkuhlun",
-   "cat": "Kühlung",
-   "sub": "AiO-Wasserkühlung",
-   "name": "Thermaltake LCGS TH280 V2 ARGB Matcha Green AIO Wasserkühlung",
-   "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275",
-   "stand": "2026-12-24T20:36",
-   "offers": [
-    {
-     "shop": "Thermaltake LCGS",
-     "price": 49.9,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/b-ware-th280-v2-argb-matcha-green-aio-wasserkuhlung-1?variant=56242132648275"
-    }
-   ],
-   "price": 49.9,
-   "shop": "Thermaltake LCGS",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-28",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-29",
-     "p": 79.9
-    },
-    {
-     "d": "2026-11-30",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-01",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-05",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-06",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-07",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-08",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-10",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-11",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-12",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-13",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-14",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 79.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-17",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-18",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-19",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-20",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-21",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-22",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-23",
-     "p": 49.9
-    },
-    {
-     "d": "2026-12-24",
-     "p": 49.9
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 argb matcha green aio wasserkuhlung",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "c-deepcool-ak620-zero-dark-zoria-cpu-kuhler",
    "cat": "Kühlung",
    "sub": "Luftkühler",
@@ -31642,15 +31630,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA240 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la240-argb-aio-wasserkuehlung?variant=51267175055699",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/la240-argb-aio-wasserkuehlung?variant=51267175055699",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 58.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la240-argb-aio-wasserkuehlung?variant=51267175055699"
+     "url": "https://lcgs.thermaltake.de/it/products/la240-argb-aio-wasserkuehlung?variant=51267175055699"
     }
    ],
    "price": 58.77,
@@ -33313,15 +33301,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA360 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la360-argb-aio-wasserkuehlung?variant=51267175121235",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/la360-argb-aio-wasserkuehlung?variant=51267175121235",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 62.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la360-argb-aio-wasserkuehlung?variant=51267175121235"
+     "url": "https://lcgs.thermaltake.de/it/products/la360-argb-aio-wasserkuehlung?variant=51267175121235"
     }
    ],
    "price": 62.77,
@@ -33454,15 +33442,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA240-S ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 62.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771"
+     "url": "https://lcgs.thermaltake.de/it/products/la240-s-argb-aio-wasserkuehlung?variant=51267175186771"
     }
    ],
    "price": 62.77,
@@ -34443,15 +34431,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS LA360-S ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 67.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307"
+     "url": "https://lcgs.thermaltake.de/it/products/la360-s-argb-aio-wasserkuehlung?variant=51267175252307"
     }
    ],
    "price": 67.77,
@@ -36231,15 +36219,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH240 ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th240-argb-aio-wasserkuehlung?variant=54649829785939",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/en/products/th240-argb-aio-wasserkuehlung?variant=54649829785939",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 69.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th240-argb-aio-wasserkuehlung?variant=54649829785939"
+     "url": "https://lcgs.thermaltake.de/en/products/th240-argb-aio-wasserkuehlung?variant=54649829785939"
     }
    ],
    "price": 69.9,
@@ -37548,15 +37536,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "TH240 V3 ARGB AIO Wasserkühlung - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 71.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531"
+     "url": "https://lcgs.thermaltake.de/it/products/th240-v3-argb-aio-wasserkuehlung?variant=52627041288531"
     }
    ],
    "price": 71.77,
@@ -38555,15 +38543,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH280 V2 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 74.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243"
+     "url": "https://lcgs.thermaltake.de/it/products/th280-v2-argb-snow-white-aio-wasserkuhlung?variant=51119925756243"
     }
    ],
    "price": 74.9,
@@ -39389,15 +39377,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH420 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "stand": "2026-12-24T14:47",
+   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 76.49,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171"
+     "url": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171"
     }
    ],
    "price": 76.49,
@@ -40715,6 +40703,147 @@
    "count": 1,
    "tags": "kuhlung luftkuhler noctua u12s cpu kuhler",
    "firstSeen": "2026-11-01"
+  },
+  {
+   "id": "c-thermaltake-lcgs-th280-v2-argb-matcha-green-aio-wasserkuhlun",
+   "cat": "Kühlung",
+   "sub": "AiO-Wasserkühlung",
+   "name": "Thermaltake LCGS TH280 V2 ARGB Matcha Green AIO Wasserkühlung",
+   "source": "crawler",
+   "url": "https://lcgs.thermaltake.de/it/products/th280-v2-argb-aio-wasserkuhlung-matcha-green?variant=51074480865619",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "Thermaltake LCGS",
+     "price": 79.9,
+     "ship": null,
+     "avail": "Auf Lager",
+     "url": "https://lcgs.thermaltake.de/it/products/th280-v2-argb-aio-wasserkuhlung-matcha-green?variant=51074480865619"
+    }
+   ],
+   "price": 79.9,
+   "shop": "Thermaltake LCGS",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 79.9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-10",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-11",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-12",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-13",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-14",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 79.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-17",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-21",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-22",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-23",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-24",
+     "p": 49.9
+    }
+   ],
+   "count": 1,
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th280 argb matcha green aio wasserkuhlung",
+   "firstSeen": "2026-11-26"
   },
   {
    "id": "c-lian-li-lancool-ii-mesh-c-rgb-snow-edition-midi-tower-temper",
@@ -42597,15 +42726,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 ARGB Snow White AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 84.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011"
+     "url": "https://lcgs.thermaltake.de/products/th360-argb-v2-snow-cpu-aio-liquid-cooler?variant=49772149277011"
     }
    ],
    "price": 84.9,
@@ -43165,20 +43294,49 @@
    "firstSeen": "2026-11-26"
   },
   {
+   "id": "c-transcend-115s-ssd-250-gb-m-2-2280-pcie-gen3-x4-nvme",
+   "cat": "SSDs",
+   "sub": "NVMe 250 GB",
+   "name": "Transcend 115S SSD 250 GB M.2 2280 PCIe Gen3 x4 NVMe",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/transcend-115s-ssd-250-gb-m-2-2280-pcie-gen3-x4-nvme-8484292/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 89.42,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/transcend-115s-ssd-250-gb-m-2-2280-pcie-gen3-x4-nvme-8484292/"
+    }
+   ],
+   "price": 89.42,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 89.42
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme 250 gb transcend 115s ssd 250 2280 pcie gen3 nvme",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "c-thermaltake-lcgs-toughliquid-240-ex-pro-argb-aio-wasserkuhlu",
    "cat": "Kühlung",
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TOUGHLIQUID 240 EX Pro ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 89.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467"
+     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-240-ex-pro-argb-aio?variant=50443072176467"
     }
    ],
    "price": 89.77,
@@ -43303,6 +43461,147 @@
    ],
    "count": 1,
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid 240 pro argb aio wasserkuhlung",
+   "firstSeen": "2026-11-26"
+  },
+  {
+   "id": "c-thermaltake-lcgs-toughliquid-280-ex-pro-argb-aio-wasserkuhlu",
+   "cat": "Kühlung",
+   "sub": "AiO-Wasserkühlung",
+   "name": "Thermaltake LCGS TOUGHLIQUID 280 EX Pro ARGB AIO Wasserkühlung",
+   "source": "crawler",
+   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "Thermaltake LCGS",
+     "price": 89.77,
+     "ship": null,
+     "avail": "Auf Lager",
+     "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539"
+    }
+   ],
+   "price": 89.77,
+   "shop": "Thermaltake LCGS",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 99.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 89.77
+    },
+    {
+     "d": "2026-11-28",
+     "p": 89.77
+    },
+    {
+     "d": "2026-11-29",
+     "p": 89.77
+    },
+    {
+     "d": "2026-11-30",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-01",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-05",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-06",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-07",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-08",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-11",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-12",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-13",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-14",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-17",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-18",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-19",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-20",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-21",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-22",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-23",
+     "p": 89.77
+    },
+    {
+     "d": "2026-12-24",
+     "p": 89.77
+    }
+   ],
+   "count": 1,
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid 280 pro argb aio wasserkuhlung",
    "firstSeen": "2026-11-26"
   },
   {
@@ -45184,6 +45483,35 @@
    "count": 1,
    "tags": "gehause cougar duoface pro rgb gaming midi tower atx eatx usb gen gehartetes glas weiss",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "c-verbatim-vi3000-512-gb-ssd-m-2-2280-pcie-3-0-x4-nvme-schwarz",
+   "cat": "SSDs",
+   "sub": "NVMe 512 GB",
+   "name": "Verbatim Vi3000 512 GB SSD M.2 2280 PCIe 3.0 x4 NVMe Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/verbatim-vi3000-512-gb-ssd-m-2-2280-pcie-3-0-x4-nvme-schwarz-8274921/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 93.71,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/verbatim-vi3000-512-gb-ssd-m-2-2280-pcie-3-0-x4-nvme-schwarz-8274921/"
+    }
+   ],
+   "price": 93.71,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 93.71
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme 512 gb verbatim vi3000 512 ssd 2280 pcie nvme schwarz",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-koorui-g2411p-23-8-gaming-monitor-ips-200-hz-full-hd-schwarz",
@@ -47795,147 +48123,6 @@
    "firstSeen": "2026-11-26"
   },
   {
-   "id": "c-thermaltake-lcgs-toughliquid-280-ex-pro-argb-aio-wasserkuhlu",
-   "cat": "Kühlung",
-   "sub": "AiO-Wasserkühlung",
-   "name": "Thermaltake LCGS TOUGHLIQUID 280 EX Pro ARGB AIO Wasserkühlung",
-   "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539",
-   "stand": "2026-12-24T14:47",
-   "offers": [
-    {
-     "shop": "Thermaltake LCGS",
-     "price": 99.9,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/toughliquid-280-ex-pro-argb-aio?variant=50443072307539"
-    }
-   ],
-   "price": 99.9,
-   "shop": "Thermaltake LCGS",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 99.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 89.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 89.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 89.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-05",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-06",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-07",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-08",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-10",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-11",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-12",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-13",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-14",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-17",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-18",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-19",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-20",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-21",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-22",
-     "p": 99.9
-    },
-    {
-     "d": "2026-12-23",
-     "p": 89.77
-    },
-    {
-     "d": "2026-12-24",
-     "p": 89.77
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid 280 pro argb aio wasserkuhlung",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "c-thermaltake-lcgs-toughliquid-ultra-240-aio-wasserkuhlung",
    "cat": "Kühlung",
    "sub": "AiO-Wasserkühlung",
@@ -49834,6 +50021,35 @@
    "count": 1,
    "tags": "prozessoren intel lga1700 intel core 12100f ghz alder lake sockel 1700 boxed",
    "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "c-silicon-power-ud85-250-gb-ssd-m-2-2280-pcie-4-0-x4-nvme",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 250 GB",
+   "name": "Silicon Power UD85 250 GB SSD M.2 2280 PCIe 4.0 x4 NVMe",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/silicon-power-ud85-250-gb-ssd-m-2-2280-pcie-4-0-x4-nvme-8274890/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 108.25,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/silicon-power-ud85-250-gb-ssd-m-2-2280-pcie-4-0-x4-nvme-8274890/"
+    }
+   ],
+   "price": 108.25,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 108.25
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 250 gb silicon power ud85 250 ssd 2280 pcie nvme",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-gigabyte-aorus-waterforce-ii-360-ice-aio-wasserkuhlung-360-m",
@@ -55576,15 +55792,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS TH360 V2 Ultra ARGB AIO Wasserkühlung - LCD-Display",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 124.9,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/en/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579"
+     "url": "https://lcgs.thermaltake.de/products/th360-v2-ultra-argb-sync-cpu-liquid-cooler-all-in-one?variant=49067841290579"
     }
    ],
    "price": 124.9,
@@ -56206,15 +56422,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS Retro 240 Ultra ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/en/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 125.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507"
+     "url": "https://lcgs.thermaltake.de/en/products/retro-240-ultra-argb-aio-wasserkuhlung?variant=54916220551507"
     }
    ],
    "price": 125.77,
@@ -58279,15 +58495,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "Thermaltake LCGS Retro 360 Ultra ARGB AIO Wasserkühlung",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/it/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/en/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 134.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/it/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963"
+     "url": "https://lcgs.thermaltake.de/en/products/retro-360-ultra-argb-aio-wasserkuhlung?variant=54916271898963"
     }
    ],
    "price": 134.77,
@@ -61097,7 +61313,7 @@
    "name": "Alphacool Eisbaer 360 CPU 360mm, Wasserkühlung",
    "source": "crawler",
    "url": "https://www.alternate.de/Alphacool/Eisbaer-360-CPU-360mm-Wasserk%C3%BChlung/html/product/1287341",
-   "stand": "2026-12-23T12:37",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -61180,6 +61396,10 @@
     },
     {
      "d": "2026-12-23",
+     "p": 145.9
+    },
+    {
+     "d": "2026-12-24",
      "p": 145.9
     }
    ],
@@ -62521,6 +62741,35 @@
    "count": 1,
    "tags": "mainboards intel lga1851 b860 asus prime b860m mainboard sockel lga 1851 intel b860 micro atx ddr5",
    "firstSeen": "2026-11-11"
+  },
+  {
+   "id": "c-silicon-power-ud85-500-gb-ssd-pcie-4-0-x4-nvme-m-2-2280",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 500 GB",
+   "name": "Silicon Power UD85 500 GB SSD PCIe 4.0 x4 (NVMe) M.2 2280",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/silicon-power-ud85-500-gb-ssd-pcie-4-0-x4-nvme-m-2-2280-8274891/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 151.09,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/silicon-power-ud85-500-gb-ssd-pcie-4-0-x4-nvme-m-2-2280-8274891/"
+    }
+   ],
+   "price": 151.09,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 151.09
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 500 gb silicon power ud85 500 ssd pcie nvme 2280",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-gigabyte-b550-aorus-elite-ax-v2-mainboard-atx-sockel-am4-ddr",
@@ -73607,6 +73856,147 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-magfloe-360-ultra-aio-wasserkuhlung-lcd-display-black",
+   "cat": "Kühlung",
+   "sub": "AiO-Wasserkühlung",
+   "name": "MAGFloe 360 Ultra AIO Wasserkühlung - LCD-Display - Black",
+   "source": "crawler",
+   "url": "https://lcgs.thermaltake.de/it/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "Thermaltake LCGS",
+     "price": 220.77,
+     "ship": null,
+     "avail": "Auf Lager",
+     "url": "https://lcgs.thermaltake.de/it/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915"
+    }
+   ],
+   "price": 220.77,
+   "shop": "Thermaltake LCGS",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 249.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 224.77
+    },
+    {
+     "d": "2026-11-28",
+     "p": 224.77
+    },
+    {
+     "d": "2026-11-29",
+     "p": 224.77
+    },
+    {
+     "d": "2026-11-30",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-01",
+     "p": 249.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 249.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 249.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-05",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-06",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-07",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-08",
+     "p": 249.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 224.77
+    },
+    {
+     "d": "2026-12-11",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-12",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-13",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-14",
+     "p": 244.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 244.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-17",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-18",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-19",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-20",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-21",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-22",
+     "p": 244.9
+    },
+    {
+     "d": "2026-12-23",
+     "p": 220.77
+    },
+    {
+     "d": "2026-12-24",
+     "p": 220.77
+    }
+   ],
+   "count": 1,
+   "tags": "kuhlung aio-wasserkuhlung magfloe 360 ultra aio wasserkuhlung lcd display black",
+   "firstSeen": "2026-11-26"
+  },
+  {
    "id": "c-asrock-x870-pro-rs-wifi-am5-atx-ddr5-white",
    "cat": "Mainboards",
    "sub": "AM5 X870",
@@ -74777,6 +75167,147 @@
    "firstSeen": "2026-10-29"
   },
   {
+   "id": "c-magfloe-420-ultra-aio-wasserkuhlung-lcd-display-black",
+   "cat": "Kühlung",
+   "sub": "AiO-Wasserkühlung",
+   "name": "MAGFloe 420 Ultra AIO Wasserkühlung - LCD-Display - Black",
+   "source": "crawler",
+   "url": "https://lcgs.thermaltake.de/it/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "Thermaltake LCGS",
+     "price": 233.77,
+     "ship": null,
+     "avail": "Auf Lager",
+     "url": "https://lcgs.thermaltake.de/it/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043"
+    }
+   ],
+   "price": 233.77,
+   "shop": "Thermaltake LCGS",
+   "hist": [
+    {
+     "d": "2026-11-26",
+     "p": 279.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 251.77
+    },
+    {
+     "d": "2026-11-28",
+     "p": 251.77
+    },
+    {
+     "d": "2026-11-29",
+     "p": 251.77
+    },
+    {
+     "d": "2026-11-30",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-01",
+     "p": 279.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 279.9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 279.9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-05",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-06",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-07",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-08",
+     "p": 279.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-10",
+     "p": 251.77
+    },
+    {
+     "d": "2026-12-11",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-12",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-13",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-14",
+     "p": 259.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 259.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-17",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-18",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-19",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-20",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-21",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-22",
+     "p": 259.9
+    },
+    {
+     "d": "2026-12-23",
+     "p": 233.77
+    },
+    {
+     "d": "2026-12-24",
+     "p": 233.77
+    }
+   ],
+   "count": 1,
+   "tags": "kuhlung aio-wasserkuhlung magfloe 420 ultra aio wasserkuhlung lcd display black",
+   "firstSeen": "2026-11-26"
+  },
+  {
    "id": "c-asus-tuf-gaming-vg34vqel1a-34-zoll-gaming-monitor-100-hz-va-",
    "cat": "Monitore",
    "sub": "34\"",
@@ -75136,6 +75667,35 @@
    "count": 1,
    "tags": "kuhlung aio-wasserkuhlung alphacool eisbaer pro hpe aurora 360 cpu aio 360mm wasserkuhlung",
    "firstSeen": "2026-11-03"
+  },
+  {
+   "id": "c-silicon-power-ud85-1-tb-ssd-pcie-4-0-x4-nvme",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 1 TB",
+   "name": "Silicon Power UD85 1 TB SSD PCIe 4.0 x4 NVMe",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/silicon-power-ud85-1-tb-ssd-pcie-4-0-x4-nvme-8274892/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 238.96,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/silicon-power-ud85-1-tb-ssd-pcie-4-0-x4-nvme-8274892/"
+    }
+   ],
+   "price": 238.96,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 238.96
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 1 tb silicon power ud85 ssd pcie nvme",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-dell-dtt5n-8-gb-ddr4-dimm-2400-mhz",
@@ -76202,147 +76762,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-magfloe-360-ultra-aio-wasserkuhlung-lcd-display-black",
-   "cat": "Kühlung",
-   "sub": "AiO-Wasserkühlung",
-   "name": "MAGFloe 360 Ultra AIO Wasserkühlung - LCD-Display - Black",
-   "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915",
-   "stand": "2026-12-24T14:47",
-   "offers": [
-    {
-     "shop": "Thermaltake LCGS",
-     "price": 244.9,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/magfloe-360-ultra-all-in-one-wasserkuehlung?variant=50481165336915"
-    }
-   ],
-   "price": 244.9,
-   "shop": "Thermaltake LCGS",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 249.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 224.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 224.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 224.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 249.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 249.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 249.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-05",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-06",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-07",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-08",
-     "p": 249.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-10",
-     "p": 224.77
-    },
-    {
-     "d": "2026-12-11",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-12",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-13",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-14",
-     "p": 244.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 244.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-17",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-18",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-19",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-20",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-21",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-22",
-     "p": 244.9
-    },
-    {
-     "d": "2026-12-23",
-     "p": 220.77
-    },
-    {
-     "d": "2026-12-24",
-     "p": 220.77
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung aio-wasserkuhlung magfloe 360 ultra aio wasserkuhlung lcd display black",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "c-pny-rtx-a400-grafikkarte-4096-mb-gddr6",
    "cat": "Grafikkarten",
    "sub": "Grafikkarten",
@@ -76479,7 +76898,7 @@
    "name": "Alphacool Eisbär Pro Aurora 420 CPU 420mm, Wasserkühlung",
    "source": "crawler",
    "url": "https://www.alternate.de/Alphacool/Eisb%C3%A4r-Pro-Aurora-420-CPU-420mm-Wasserk%C3%BChlung/html/product/1752345",
-   "stand": "2026-12-23T12:37",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "ALTERNATE",
@@ -76578,6 +76997,10 @@
     },
     {
      "d": "2026-12-23",
+     "p": 247.9
+    },
+    {
+     "d": "2026-12-24",
      "p": 247.9
     }
    ],
@@ -77106,15 +77529,15 @@
    "sub": "AiO-Wasserkühlung",
    "name": "MINECUBE 360 Ultra ARGB AIO Wasserkühlung - Quad-LCD-Cube-Display - Black",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/it/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 251.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219"
+     "url": "https://lcgs.thermaltake.de/it/products/minecube-360-ultra-argb-aio-wasserkuehlung?variant=52474127483219"
     }
    ],
    "price": 251.77,
@@ -77509,147 +77932,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "c-magfloe-420-ultra-aio-wasserkuhlung-lcd-display-black",
-   "cat": "Kühlung",
-   "sub": "AiO-Wasserkühlung",
-   "name": "MAGFloe 420 Ultra AIO Wasserkühlung - LCD-Display - Black",
-   "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/fr/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043",
-   "stand": "2026-12-24T14:47",
-   "offers": [
-    {
-     "shop": "Thermaltake LCGS",
-     "price": 259.9,
-     "ship": null,
-     "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/fr/products/magfloe-420-ultra-all-in-one-wasserkuehlung?variant=50481084105043"
-    }
-   ],
-   "price": 259.9,
-   "shop": "Thermaltake LCGS",
-   "hist": [
-    {
-     "d": "2026-11-26",
-     "p": 279.9
-    },
-    {
-     "d": "2026-11-27",
-     "p": 251.77
-    },
-    {
-     "d": "2026-11-28",
-     "p": 251.77
-    },
-    {
-     "d": "2026-11-29",
-     "p": 251.77
-    },
-    {
-     "d": "2026-11-30",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-01",
-     "p": 279.9
-    },
-    {
-     "d": "2026-12-02",
-     "p": 279.9
-    },
-    {
-     "d": "2026-12-03",
-     "p": 279.9
-    },
-    {
-     "d": "2026-12-04",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-05",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-06",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-07",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-08",
-     "p": 279.9
-    },
-    {
-     "d": "2026-12-09",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-10",
-     "p": 251.77
-    },
-    {
-     "d": "2026-12-11",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-12",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-13",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-14",
-     "p": 259.9
-    },
-    {
-     "d": "2026-12-15",
-     "p": 259.9
-    },
-    {
-     "d": "2026-12-16",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-17",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-18",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-19",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-20",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-21",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-22",
-     "p": 259.9
-    },
-    {
-     "d": "2026-12-23",
-     "p": 233.77
-    },
-    {
-     "d": "2026-12-24",
-     "p": 233.77
-    }
-   ],
-   "count": 1,
-   "tags": "kuhlung aio-wasserkuhlung magfloe 420 ultra aio wasserkuhlung lcd display black",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "c-gigabyte-z890-aorus-elite-wifi7-ice-mainboard-sockel-lga-185",
    "cat": "Mainboards",
    "sub": "Intel LGA1851 Z890",
@@ -77774,6 +78056,35 @@
    "count": 1,
    "tags": "mainboards intel lga1851 z890 asrock z890 riptide wifi mainboard sockel lga 1851 intel atx ddr5",
    "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-verbatim-vi550-s3-2-tb-2-5-sata-ssd-schwarz",
+   "cat": "SSDs",
+   "sub": "SATA 2 TB",
+   "name": "Verbatim Vi550 S3 2 TB 2.5\" SATA SSD Schwarz",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/verbatim-vi550-s3-2-tb-2-5-sata-ssd-schwarz-8274919/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 262.47,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/verbatim-vi550-s3-2-tb-2-5-sata-ssd-schwarz-8274919/"
+    }
+   ],
+   "price": 262.47,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 262.47
+    }
+   ],
+   "count": 1,
+   "tags": "ssds sata 2 tb verbatim vi550 sata ssd schwarz",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-asus-tuf-gaming-b850m-plus-wifi7-amd-b850-mainboard-micro-at",
@@ -81277,6 +81588,64 @@
    "firstSeen": "2026-10-30"
   },
   {
+   "id": "c-wd-black-sn850p-nvme-ssd-fur-ps5-1-tb-m-2-2280-pcie-gen4-x4-",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 1 TB",
+   "name": "WD Black SN850P NVMe SSD für PS5 1 TB M.2 2280 PCIe Gen4 x4 mit Kühlkörper",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/wd-black-sn850p-nvme-ssd-fuer-ps5-1-tb-m-2-2280-pcie-gen4-x4-mit-kuehlkoerper-9011089/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 314.21,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/wd-black-sn850p-nvme-ssd-fuer-ps5-1-tb-m-2-2280-pcie-gen4-x4-mit-kuehlkoerper-9011089/"
+    }
+   ],
+   "price": 314.21,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 314.21
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 1 tb black sn850p nvme ssd fur ps5 2280 pcie gen4 mit kuhlkorper",
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "c-lexar-nm620-ssd-2-tb-m-2-2280-pcie-3-0-x4-nvme",
+   "cat": "SSDs",
+   "sub": "NVMe 2 TB",
+   "name": "Lexar NM620 SSD 2 TB M.2 2280 PCIe 3.0 x4 NVMe",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/lexar-nm620-ssd-2-tb-m-2-2280-pcie-3-0-x4-nvme-8228340/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 314.53,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/lexar-nm620-ssd-2-tb-m-2-2280-pcie-3-0-x4-nvme-8228340/"
+    }
+   ],
+   "price": 314.53,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 314.53
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme 2 tb lexar nm620 ssd 2280 pcie nvme",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "c-asus-proart-b850-creator-wifi-neo-mainboard-amd-am5-ddr5-atx",
    "cat": "Mainboards",
    "sub": "AM5 B850",
@@ -81482,6 +81851,35 @@
    "count": 1,
    "tags": "monitore 27\" samsung viewfinity s27d600eau quad ips monitor 100 schwarz",
    "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-transcend-115s-ssd-2-tb-m-2-2280-nvme-pcie-gen3-x4",
+   "cat": "SSDs",
+   "sub": "NVMe 2 TB",
+   "name": "Transcend 115S SSD 2 TB M.2 2280 NVMe PCIe Gen3 x4",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/transcend-115s-ssd-2-tb-m-2-2280-nvme-pcie-gen3-x4-8484295/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 321.28,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/transcend-115s-ssd-2-tb-m-2-2280-nvme-pcie-gen3-x4-8484295/"
+    }
+   ],
+   "price": 321.28,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 321.28
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme 2 tb transcend 115s ssd 2280 nvme pcie gen3",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-asrock-x870e-nova-wifi-mainboard-sockel-am5-amd-x870e-atx-dd",
@@ -83301,6 +83699,67 @@
    "firstSeen": "2026-12-22"
   },
   {
+   "id": "c-sonnet-fusion-ssd-m-2-4x4-pcie-card-schnittstellenkarte",
+   "cat": "SSDs",
+   "sub": "NVMe",
+   "name": "Sonnet Fusion SSD M.2 4x4 PCIe Card, Schnittstellenkarte",
+   "source": "crawler",
+   "url": "https://www.alternate.de/Sonnet/Fusion-SSD-M-2-4x4-PCIe-Card-Schnittstellenkarte/html/product/1652769",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "ALTERNATE",
+     "price": 353,
+     "ship": 7.99,
+     "avail": "Auf Lager",
+     "url": "https://www.alternate.de/Sonnet/Fusion-SSD-M-2-4x4-PCIe-Card-Schnittstellenkarte/html/product/1652769"
+    }
+   ],
+   "price": 353,
+   "shop": "ALTERNATE",
+   "hist": [
+    {
+     "d": "2026-11-22",
+     "p": 351
+    },
+    {
+     "d": "2026-11-23",
+     "p": 351
+    },
+    {
+     "d": "2026-11-25",
+     "p": 350
+    },
+    {
+     "d": "2026-11-27",
+     "p": 349
+    },
+    {
+     "d": "2026-11-30",
+     "p": 351
+    },
+    {
+     "d": "2026-12-12",
+     "p": 424
+    },
+    {
+     "d": "2026-12-17",
+     "p": 458
+    },
+    {
+     "d": "2026-12-21",
+     "p": 429
+    },
+    {
+     "d": "2026-12-24",
+     "p": 353
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme sonnet fusion ssd 4x4 pcie card schnittstellenkarte",
+   "firstSeen": "2026-11-22"
+  },
+  {
    "id": "c-samsung-odyssey-oled-g5-g50sf-s27fg506su-gaming-monitor-67-8",
    "cat": "Monitore",
    "sub": "26,7\"",
@@ -83782,6 +84241,35 @@
    "count": 1,
    "tags": "kuhlung aio-wasserkuhlung asus rog ryuo slc 360 argb white edition aio flussigkeitskuhlung weiss",
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "c-silicon-power-ud85-2-tb-ssd-pcie-4-0-x4-nvme-m-2-2280",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 2 TB",
+   "name": "Silicon Power UD85 2 TB SSD PCIe 4.0 x4 NVMe M.2 2280",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/silicon-power-ud85-2-tb-ssd-pcie-4-0-x4-nvme-m-2-2280-8274893/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 361.18,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/silicon-power-ud85-2-tb-ssd-pcie-4-0-x4-nvme-m-2-2280-8274893/"
+    }
+   ],
+   "price": 361.18,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 361.18
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 2 tb silicon power ud85 ssd pcie nvme 2280",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-asus-prime-z890-p-wifi-mainboard-atx-lga1851-z890-ddr5-wi-fi",
@@ -87038,6 +87526,35 @@
    "firstSeen": "2026-12-23"
   },
   {
+   "id": "c-kingston-fury-renegade-2-tb-ssd-m-2-2280-pcie-4-0-x4-nvme-mi",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 2 TB",
+   "name": "Kingston FURY Renegade 2 TB SSD M.2 2280 PCIe 4.0 x4 NVMe mit Kühlkörper",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/kingston-fury-renegade-2-tb-ssd-m-2-2280-pcie-4-0-x4-nvme-mit-kuehlkoerper-8058494/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 468.34,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/kingston-fury-renegade-2-tb-ssd-m-2-2280-pcie-4-0-x4-nvme-mit-kuehlkoerper-8058494/"
+    }
+   ],
+   "price": 468.34,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 468.34
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 2 tb kingston fury renegade ssd 2280 pcie nvme mit kuhlkorper",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "c-asus-zenscreen-mb16qhg-16-wqxga-ips-mobiler-monitor-120-hz",
    "cat": "Monitore",
    "sub": "16\"",
@@ -89582,6 +90099,35 @@
    "firstSeen": "2026-12-22"
   },
   {
+   "id": "c-wd-black-sn850p-nvme-ssd-2-tb-ssd-m-2-2280-pcie-4-0-x4-fur-p",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 2 TB",
+   "name": "WD Black SN850P NVMe SSD 2 TB SSD M.2 2280 PCIe 4.0 x4 für PS5",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/wd-black-sn850p-nvme-ssd-2-tb-ssd-m-2-2280-pcie-4-0-x4-fuer-ps5-9011090/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 600.45,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/wd-black-sn850p-nvme-ssd-2-tb-ssd-m-2-2280-pcie-4-0-x4-fuer-ps5-9011090/"
+    }
+   ],
+   "price": 600.45,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 600.45
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 2 tb black sn850p nvme ssd 2280 pcie fur ps5",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "c-asus-rog-crosshair-x870e-hero-mainboard-atx-sockel-am5-amd-x",
    "cat": "Mainboards",
    "sub": "AM5 X870",
@@ -89846,6 +90392,135 @@
    ],
    "count": 1,
    "tags": "arbeitsspeicher ddr5 32 gb corsair vengeance cmk32gx5m2b5200c40 ram ddr5 5200 mhz cl40 schwarz",
+   "firstSeen": "2026-10-30"
+  },
+  {
+   "id": "c-patriot-ssd-4tb-7400-6400-vp4300-lite-m-2-pat-pcie",
+   "cat": "SSDs",
+   "sub": "NVMe 4 TB",
+   "name": "Patriot SSD 4TB 7400/6400 VP4300 Lite M.2 PAT PCIe",
+   "source": "crawler",
+   "url": "https://www.alternate.de/Patriot/SSD-4TB-7400-6400-VP4300-Lite-M-2-PAT-PCIe/html/product/100011145",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "ALTERNATE",
+     "price": 616,
+     "ship": 7.99,
+     "avail": "Auf Lager",
+     "url": "https://www.alternate.de/Patriot/SSD-4TB-7400-6400-VP4300-Lite-M-2-PAT-PCIe/html/product/100011145"
+    }
+   ],
+   "price": 616,
+   "shop": "ALTERNATE",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 557
+    },
+    {
+     "d": "2026-10-31",
+     "p": 557
+    },
+    {
+     "d": "2026-11-01",
+     "p": 557
+    },
+    {
+     "d": "2026-11-02",
+     "p": 557
+    },
+    {
+     "d": "2026-11-03",
+     "p": 557
+    },
+    {
+     "d": "2026-11-04",
+     "p": 557
+    },
+    {
+     "d": "2026-11-05",
+     "p": 557
+    },
+    {
+     "d": "2026-11-06",
+     "p": 557
+    },
+    {
+     "d": "2026-11-07",
+     "p": 557
+    },
+    {
+     "d": "2026-11-08",
+     "p": 557
+    },
+    {
+     "d": "2026-11-10",
+     "p": 557
+    },
+    {
+     "d": "2026-11-11",
+     "p": 557
+    },
+    {
+     "d": "2026-11-13",
+     "p": 559
+    },
+    {
+     "d": "2026-11-14",
+     "p": 559
+    },
+    {
+     "d": "2026-11-15",
+     "p": 559
+    },
+    {
+     "d": "2026-11-17",
+     "p": 559
+    },
+    {
+     "d": "2026-11-19",
+     "p": 560
+    },
+    {
+     "d": "2026-11-21",
+     "p": 606
+    },
+    {
+     "d": "2026-11-22",
+     "p": 606
+    },
+    {
+     "d": "2026-11-24",
+     "p": 610
+    },
+    {
+     "d": "2026-11-26",
+     "p": 610
+    },
+    {
+     "d": "2026-11-28",
+     "p": 610
+    },
+    {
+     "d": "2026-12-08",
+     "p": 612
+    },
+    {
+     "d": "2026-12-16",
+     "p": 616
+    },
+    {
+     "d": "2026-12-21",
+     "p": 616
+    },
+    {
+     "d": "2026-12-24",
+     "p": 616
+    }
+   ],
+   "count": 1,
+   "tags": "ssds nvme 4 tb patriot ssd 4tb 7400 6400 vp4300 lite pat pcie",
    "firstSeen": "2026-10-30"
   },
   {
@@ -90148,6 +90823,35 @@
    "count": 1,
    "tags": "mainboards asus pro w680 ace ipmi mainboard lga 1700 intel ddr5 atx",
    "firstSeen": "2026-11-16"
+  },
+  {
+   "id": "c-corsair-corsair-force-series-mp600-pro-lpx-2-tb-ssd-pcie-4-0",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 2 TB",
+   "name": "Corsair CORSAIR Force Series MP600 PRO LPX 2 TB SSD PCIe 4.0 x4 NVMe",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/corsair-corsair-force-series-mp600-pro-lpx-2-tb-ssd-pcie-4-0-x4-nvme-8289052/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 643.72,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/corsair-corsair-force-series-mp600-pro-lpx-2-tb-ssd-pcie-4-0-x4-nvme-8289052/"
+    }
+   ],
+   "price": 643.72,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 643.72
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 2 tb corsair force series mp600 pro lpx ssd pcie nvme",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "c-inno3d-geforce-rtx-5060-ti-twin-x2-8192-mb-gddr7",
@@ -94048,6 +94752,35 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "c-corsair-mp600-pro-nh-2-tb-m-2-2280-pcie-4-0-x4-nvme-ssd",
+   "cat": "SSDs",
+   "sub": "PCIe 4.0 2 TB",
+   "name": "Corsair MP600 PRO NH 2 TB M.2 2280 PCIe 4.0 x4 NVMe SSD",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/corsair-mp600-pro-nh-2-tb-m-2-2280-pcie-4-0-x4-nvme-ssd-8044680/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 865.8,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/corsair-mp600-pro-nh-2-tb-m-2-2280-pcie-4-0-x4-nvme-ssd-8044680/"
+    }
+   ],
+   "price": 865.8,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 865.8
+    }
+   ],
+   "count": 1,
+   "tags": "ssds pcie 4.0 2 tb corsair mp600 pro 2280 pcie nvme ssd",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "c-sparkle-arc-pro-b50-grafikkarte-16384-mb-gddr6",
    "cat": "Grafikkarten",
    "sub": "Grafikkarten",
@@ -95664,15 +96397,15 @@
    "sub": "49\"",
    "name": "Thermaltake LCGS TGM-V49CDQ 49\" DQHD Curved Gaming Monitor",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/en/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 1034.77,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731"
+     "url": "https://lcgs.thermaltake.de/en/products/tgm-v49cdq-49-gaming-monitor-curve-49inch-black-eu?variant=53164605243731"
     }
    ],
    "price": 1034.77,
@@ -98294,6 +99027,35 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "c-fujitsu-interne-ssd-960-gb-m-2-2280-sata-6gb-s-py-mf96yn",
+   "cat": "SSDs",
+   "sub": "SATA 960 GB",
+   "name": "Fujitsu Interne SSD 960 GB M.2 2280 SATA 6Gb/s PY-MF96YN",
+   "source": "crawler",
+   "url": "https://www.jacob.de/produkt/fujitsu-interne-ssd-960-gb-m-2-2280-sata-6gb-s-py-mf96yn-8315434/",
+   "stand": "2026-12-24T21:26",
+   "offers": [
+    {
+     "shop": "JACOB Elektronik GmbH",
+     "price": 1491.25,
+     "ship": null,
+     "avail": null,
+     "url": "https://www.jacob.de/produkt/fujitsu-interne-ssd-960-gb-m-2-2280-sata-6gb-s-py-mf96yn-8315434/"
+    }
+   ],
+   "price": 1491.25,
+   "shop": "JACOB Elektronik GmbH",
+   "hist": [
+    {
+     "d": "2026-12-24",
+     "p": 1491.25
+    }
+   ],
+   "count": 1,
+   "tags": "ssds sata 960 gb fujitsu interne ssd 960 2280 sata 6gb mf96yn",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "c-g-skill-dimm-64-gb-ddr5-6000-2x-32-gb-dual-kit-arbeitsspeich",
    "cat": "Arbeitsspeicher",
    "sub": "DDR5 64 GB",
@@ -99062,15 +99824,15 @@
    "sub": "49\"",
    "name": "Thermaltake LCGS TPM-O49CDQ 49\" DQHD Curved Gaming Monitor",
    "source": "crawler",
-   "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
-   "stand": "2026-12-24T20:36",
+   "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355",
+   "stand": "2026-12-24T21:26",
    "offers": [
     {
      "shop": "Thermaltake LCGS",
      "price": 1799,
      "ship": null,
      "avail": "Auf Lager",
-     "url": "https://lcgs.thermaltake.de/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355"
+     "url": "https://lcgs.thermaltake.de/en/products/tpm-o49cdq-49-inch-oled-gaming-monitor-black?variant=53164605014355"
     }
    ],
    "price": 1799,
