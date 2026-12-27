@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:28:25.987Z",
+ "updated": "2026-12-27T19:40:27.284Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1202,8 +1202,8 @@
    "price": 139.49,
    "ref": 199.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-280-rgb-cpu-aio-liquid-cooler?variant=50478671659347",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1348,8 +1348,8 @@
    "price": 174.49,
    "ref": 249.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-420-rgb-cpu-aio-liquid-cooler?variant=50478671692115",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1797,6 +1797,120 @@
    "seen": "2026-12-27",
    "updated": "2026-12-27",
    "tags": "kuhlung aio-wasserkuhlung thermaltake th240 ultra argb cpu aio liquid cooler wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-montech-nx600-argb-cpu-kuhler",
+   "name": "Montech NX600 ARGB, CPU-Kühler",
+   "cat": "Kühlung",
+   "price": 25.9,
+   "ref": 31.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Montech/NX600-ARGB-CPU-K%C3%BChler/html/product/100158853",
+   "url": "https://www.alternate.de/Montech/NX600-ARGB-CPU-K%C3%BChler/html/product/100158853",
+   "note": "19 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 31.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 26.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 26.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 31.9
+    },
+    {
+     "d": "2026-12-15",
+     "p": 31.9
+    },
+    {
+     "d": "2026-12-21",
+     "p": 25.9
+    },
+    {
+     "d": "2026-12-27",
+     "p": 25.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "tags": "kuhlung luftkuhler montech nx600 argb cpu kuhler",
    "source": "crawler"
   },
   {
