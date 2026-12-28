@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:45:27.715Z",
+ "updated": "2026-12-28T17:41:54.282Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1206,8 +1206,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
-   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1356,8 +1356,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1506,8 +1506,8 @@
    "price": 69.9,
    "ref": 99.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "shopUrl": "https://lcgs.thermaltake.de/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "url": "https://lcgs.thermaltake.de/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1733,6 +1733,1082 @@
    "seen": "2026-12-28",
    "updated": "2026-12-28",
    "tags": "kuhlung luftkuhler cooler master hyper 212 pro cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-b-ware-th120-v2-argb-aio-wasserkuhlung",
+   "name": "Thermaltake LCGS ***B-Ware*** TH120 V2 ARGB AIO Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 19.99,
+   "ref": 24.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "url": "https://lcgs.thermaltake.de/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-22",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-23",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-24",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-25",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-26",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-27",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-28",
+     "p": 19.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware th120 argb aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-b-ware-th120-v2-argb-refroidissement-liquid",
+   "name": "Thermaltake LCGS ***B-Ware*** TH120 V2 ARGB refroidissement liquide AIO",
+   "cat": "Kühlung",
+   "price": 19.99,
+   "ref": 24.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/fr/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "url": "https://lcgs.thermaltake.de/fr/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-22",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-23",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-24",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-25",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-26",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-27",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-28",
+     "p": 19.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware th120 argb refroidissement liquide aio",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-prodotto-b-raffreddamento-a-liquido-aio-th1",
+   "name": "Thermaltake LCGS ***Prodotto B*** Raffreddamento a liquido AIO TH120 V2 ARGB",
+   "cat": "Kühlung",
+   "price": 19.99,
+   "ref": 24.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "url": "https://lcgs.thermaltake.de/it/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-22",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-23",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-24",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-25",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-26",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-27",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-28",
+     "p": 19.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs prodotto raffreddamento liquido aio th120 argb",
+   "source": "crawler"
+  },
+  {
+   "id": "c-thermaltake-lcgs-b-stock-th120-v2-argb-aio-liquid-cooling",
+   "name": "Thermaltake LCGS ***B-Stock*** TH120 V2 ARGB AIO Liquid Cooling",
+   "cat": "Kühlung",
+   "price": 19.99,
+   "ref": 24.99,
+   "shop": "Thermaltake LCGS",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "url": "https://lcgs.thermaltake.de/en/products/b-ware-th120-v2-argb-aio-wasserkuehlung?variant=54296275616083",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-22",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-23",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-24",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-25",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-26",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-27",
+     "p": 24.99
+    },
+    {
+     "d": "2026-12-28",
+     "p": 19.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs stock th120 argb aio liquid cooling",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-maximus-z890-hero-mainboard-sockel-lga-1851-intel-z",
+   "name": "ASUS ROG Maximus Z890 Hero Mainboard, Sockel LGA 1851, Intel Z890, ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 328.43,
+   "ref": 410.54,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-maximus-z890-hero-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAS-791-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-maximus-z890-hero-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAS-791-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-07",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-08",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-09",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-10",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-11",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-13",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-14",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-15",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-16",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-17",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-19",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-20",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-21",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-22",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-23",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-24",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-26",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-27",
+     "p": 410.54
+    },
+    {
+     "d": "2026-11-28",
+     "p": 328.43
+    },
+    {
+     "d": "2026-12-02",
+     "p": 410.54
+    },
+    {
+     "d": "2026-12-08",
+     "p": 328.43
+    },
+    {
+     "d": "2026-12-12",
+     "p": 410.54
+    },
+    {
+     "d": "2026-12-17",
+     "p": 410.54
+    },
+    {
+     "d": "2026-12-19",
+     "p": 328.43
+    },
+    {
+     "d": "2026-12-22",
+     "p": 410.54
+    },
+    {
+     "d": "2026-12-25",
+     "p": 410.54
+    },
+    {
+     "d": "2026-12-28",
+     "p": 328.43
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards intel lga1851 z890 asus rog maximus z890 hero mainboard sockel lga 1851 intel atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-strix-b650-a-gaming-wifi-mainboard-sockel-am5-amd-b",
+   "name": "ASUS ROG Strix B650-A Gaming WiFi Mainboard, Sockel AM5, AMD B650, ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 165.6,
+   "ref": 207,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-b650-a-gaming-wifi-motherboard-socket-am5-amd-b650-atx-ddr5/MBAS-659-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-b650-a-gaming-wifi-motherboard-socket-am5-amd-b650-atx-ddr5/MBAS-659-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 207
+    },
+    {
+     "d": "2026-11-01",
+     "p": 207
+    },
+    {
+     "d": "2026-11-02",
+     "p": 207
+    },
+    {
+     "d": "2026-11-04",
+     "p": 207
+    },
+    {
+     "d": "2026-11-06",
+     "p": 207
+    },
+    {
+     "d": "2026-11-08",
+     "p": 207
+    },
+    {
+     "d": "2026-11-10",
+     "p": 207
+    },
+    {
+     "d": "2026-11-13",
+     "p": 207
+    },
+    {
+     "d": "2026-11-15",
+     "p": 207
+    },
+    {
+     "d": "2026-11-17",
+     "p": 207
+    },
+    {
+     "d": "2026-11-18",
+     "p": 207
+    },
+    {
+     "d": "2026-11-20",
+     "p": 207
+    },
+    {
+     "d": "2026-11-22",
+     "p": 207
+    },
+    {
+     "d": "2026-11-24",
+     "p": 207
+    },
+    {
+     "d": "2026-11-26",
+     "p": 207
+    },
+    {
+     "d": "2026-11-27",
+     "p": 207
+    },
+    {
+     "d": "2026-11-28",
+     "p": 165.6
+    },
+    {
+     "d": "2026-11-30",
+     "p": 207
+    },
+    {
+     "d": "2026-12-02",
+     "p": 207
+    },
+    {
+     "d": "2026-12-08",
+     "p": 165.6
+    },
+    {
+     "d": "2026-12-16",
+     "p": 207
+    },
+    {
+     "d": "2026-12-17",
+     "p": 207
+    },
+    {
+     "d": "2026-12-19",
+     "p": 165.6
+    },
+    {
+     "d": "2026-12-24",
+     "p": 207
+    },
+    {
+     "d": "2026-12-25",
+     "p": 207
+    },
+    {
+     "d": "2026-12-28",
+     "p": 165.6
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 b650 asus rog strix b650 gaming wifi mainboard sockel am5 amd atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-b650m-a-wifi-amd-b650-mainboard-sockel-am5-ddr5",
+   "name": "ASUS Prime B650M-A WiFi, AMD B650 Mainboard - Sockel AM5, DDR5",
+   "cat": "Mainboards",
+   "price": 143.92,
+   "ref": 179.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-b650m-a-wifi-amd-b650-motherboard-socket-am5-ddr5/MBAS-667-B1.html",
+   "url": "https://www.caseking.de/en/asus-prime-b650m-a-wifi-amd-b650-motherboard-socket-am5-ddr5/MBAS-667-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 199.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 159.92
+    },
+    {
+     "d": "2026-12-02",
+     "p": 199.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 143.92
+    },
+    {
+     "d": "2026-12-17",
+     "p": 179.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 143.92
+    },
+    {
+     "d": "2026-12-25",
+     "p": 179.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 143.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 b650 asus prime b650m wifi amd b650 mainboard sockel am5 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-strix-x870-a-gaming-wifi-mainboard-amd-x870-sockel-",
+   "name": "ASUS ROG Strix X870-A Gaming WiFi Mainboard, AMD X870, Sockel AM5, DDR5",
+   "cat": "Mainboards",
+   "price": 315.2,
+   "ref": 394,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-x870-a-gaming-wifi-motherboard-amd-x870-socket-am5-ddr5/MBAS-782-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-x870-a-gaming-wifi-motherboard-amd-x870-socket-am5-ddr5/MBAS-782-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 394
+    },
+    {
+     "d": "2026-11-01",
+     "p": 394
+    },
+    {
+     "d": "2026-11-03",
+     "p": 394
+    },
+    {
+     "d": "2026-11-05",
+     "p": 394
+    },
+    {
+     "d": "2026-11-07",
+     "p": 394
+    },
+    {
+     "d": "2026-11-09",
+     "p": 394
+    },
+    {
+     "d": "2026-11-11",
+     "p": 394
+    },
+    {
+     "d": "2026-11-13",
+     "p": 394
+    },
+    {
+     "d": "2026-11-15",
+     "p": 394
+    },
+    {
+     "d": "2026-11-16",
+     "p": 394
+    },
+    {
+     "d": "2026-11-18",
+     "p": 394
+    },
+    {
+     "d": "2026-11-20",
+     "p": 394
+    },
+    {
+     "d": "2026-11-23",
+     "p": 394
+    },
+    {
+     "d": "2026-11-25",
+     "p": 394
+    },
+    {
+     "d": "2026-11-27",
+     "p": 394
+    },
+    {
+     "d": "2026-11-28",
+     "p": 315.2
+    },
+    {
+     "d": "2026-12-06",
+     "p": 394
+    },
+    {
+     "d": "2026-12-08",
+     "p": 315.2
+    },
+    {
+     "d": "2026-12-09",
+     "p": 394
+    },
+    {
+     "d": "2026-12-19",
+     "p": 315.2
+    },
+    {
+     "d": "2026-12-20",
+     "p": 394
+    },
+    {
+     "d": "2026-12-27",
+     "p": 394
+    },
+    {
+     "d": "2026-12-28",
+     "p": 315.2
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 x870 asus rog strix x870 gaming wifi mainboard amd sockel am5 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-z890-p-mainboard-sockel-lga-1851-intel-z890-atx-d",
+   "name": "ASUS Prime Z890-P Mainboard, Sockel LGA 1851, Intel Z890, ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 187.92,
+   "ref": 234.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-z890-p-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAS-799-B1.html",
+   "url": "https://www.caseking.de/en/asus-prime-z890-p-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAS-799-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 234.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 187.92
+    },
+    {
+     "d": "2026-12-02",
+     "p": 234.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 187.92
+    },
+    {
+     "d": "2026-12-12",
+     "p": 234.9
+    },
+    {
+     "d": "2026-12-17",
+     "p": 234.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 187.92
+    },
+    {
+     "d": "2026-12-23",
+     "p": 234.9
+    },
+    {
+     "d": "2026-12-25",
+     "p": 234.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 187.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards intel lga1851 z890 asus prime z890 mainboard sockel lga 1851 intel atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-pro-ws-w790e-sage-se-intel-w790-mainboard-sockel-lga-46",
+   "name": "ASUS Pro WS W790E-SAGE SE, Intel W790 Mainboard, Sockel LGA 4677, DDR5",
+   "cat": "Mainboards",
+   "price": 999.92,
+   "ref": 1249.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-pro-ws-w790e-sage-se-intel-w790-motherboard-lga-4677-socket-ddr5/MBAS-749-B1.html",
+   "url": "https://www.caseking.de/en/asus-pro-ws-w790e-sage-se-intel-w790-motherboard-lga-4677-socket-ddr5/MBAS-749-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-08",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-10",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-13",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-15",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-17",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-20",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-22",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-24",
+     "p": 1181.76
+    },
+    {
+     "d": "2026-11-26",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 999.92
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 999.92
+    },
+    {
+     "d": "2026-12-17",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 999.92
+    },
+    {
+     "d": "2026-12-24",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-12-25",
+     "p": 1249.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 999.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards asus pro w790e sage intel w790 mainboard sockel lga 4677 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-b650m-a-wifi-ii-mainboard-sockel-am5-amd-b650-mic",
+   "name": "ASUS Prime B650M-A WIFI II Mainboard, Sockel AM5, AMD B650, Micro-ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 123.12,
+   "ref": 153.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-b650m-a-wifi-ii-motherboard-socket-am5-amd-b650-micro-atx-ddr5/MBAS-696-B1.html",
+   "url": "https://www.caseking.de/en/asus-prime-b650m-a-wifi-ii-motherboard-socket-am5-amd-b650-micro-atx-ddr5/MBAS-696-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 153.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 123.12
+    },
+    {
+     "d": "2026-12-04",
+     "p": 153.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 123.12
+    },
+    {
+     "d": "2026-12-18",
+     "p": 153.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 123.12
+    },
+    {
+     "d": "2026-12-26",
+     "p": 153.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 123.12
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 b650 asus prime b650m wifi mainboard sockel am5 amd b650 micro atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-h610m-k-argb-intel-h610-mainboard-sockel-1700-ddr",
+   "name": "ASUS Prime H610M-K ARGB, Intel H610 Mainboard - Sockel 1700, DDR5",
+   "cat": "Mainboards",
+   "price": 50.32,
+   "ref": 62.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-h610m-k-argb-intel-h610-motherboard-socket-1700-ddr5/MBAS-739-B1.html",
+   "url": "https://www.caseking.de/en/asus-prime-h610m-k-argb-intel-h610-motherboard-socket-1700-ddr5/MBAS-739-B1.html",
+   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 62.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 50.32
+    },
+    {
+     "d": "2026-12-02",
+     "p": 62.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 50.32
+    },
+    {
+     "d": "2026-12-17",
+     "p": 62.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 50.32
+    },
+    {
+     "d": "2026-12-25",
+     "p": 62.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 50.32
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards intel lga1700 h610 asus prime h610m argb intel h610 mainboard sockel 1700 ddr5",
    "source": "crawler"
   },
   {
@@ -1990,6 +3066,108 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-tuf-gaming-z790-plus-wifi-sockel-lga-1700-intel-z790-at",
+   "name": "ASUS TUF Gaming Z790 Plus WiFi, Sockel LGA 1700, Intel Z790, ATX - DDR5",
+   "cat": "Mainboards",
+   "price": 214.18,
+   "ref": 256.64,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-z790-plus-wifi-intel-z790-motherboard-socket-1700-ddr5/MBAS-655-B1.html",
+   "url": "https://www.caseking.de/en/asus-tuf-gaming-z790-plus-wifi-intel-z790-motherboard-socket-1700-ddr5/MBAS-655-B1.html",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-01",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-02",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-04",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-06",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-08",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-10",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-13",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-15",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-17",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-20",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-22",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-24",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-26",
+     "p": 256.64
+    },
+    {
+     "d": "2026-11-28",
+     "p": 205.31
+    },
+    {
+     "d": "2026-11-30",
+     "p": 256.64
+    },
+    {
+     "d": "2026-12-08",
+     "p": 205.31
+    },
+    {
+     "d": "2026-12-16",
+     "p": 267.73
+    },
+    {
+     "d": "2026-12-19",
+     "p": 214.18
+    },
+    {
+     "d": "2026-12-24",
+     "p": 267.73
+    },
+    {
+     "d": "2026-12-28",
+     "p": 214.18
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards intel lga1700 z790 asus tuf gaming z790 plus wifi sockel lga 1700 intel atx ddr5",
+   "source": "crawler"
+  },
+  {
    "id": "c-asus-rog-strix-xg32wcms-gaming-monitor-31-5-inch-280-hz",
    "name": "ASUS ROG Strix XG32WCMS Gaming Monitor 31.5-inch 280 Hz",
    "cat": "Monitore",
@@ -2244,6 +3422,548 @@
    "source": "crawler"
   },
   {
+   "id": "c-kolink-umbra-ex180-black-edition-cpu-kuhler-120mm",
+   "name": "Kolink Umbra EX180 Black Edition CPU-Kühler - 120mm",
+   "cat": "Kühlung",
+   "price": 25.41,
+   "ref": 29.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/kolink-umbra-ex180-black-edition-cpu-cooler-120mm/CPKL-002-A1.html",
+   "url": "https://www.caseking.de/en/kolink-umbra-ex180-black-edition-cpu-cooler-120mm/CPKL-002-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 29.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 29.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 25.41
+    },
+    {
+     "d": "2026-12-05",
+     "p": 29.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 25.41
+    },
+    {
+     "d": "2026-12-16",
+     "p": 29.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 25.41
+    },
+    {
+     "d": "2026-12-24",
+     "p": 29.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 25.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung luftkuhler kolink umbra ex180 black edition cpu kuhler 120mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-alpenfohn-brocken-4-cpu-kuhler-120mm",
+   "name": "Alpenföhn Brocken 4 CPU-Kühler - 120mm",
+   "cat": "Kühlung",
+   "price": 29.66,
+   "ref": 34.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/alpenfoehn-brocken-4-cpu-cooler-120mm/CPAF-056-A1.html",
+   "url": "https://www.caseking.de/en/alpenfoehn-brocken-4-cpu-cooler-120mm/CPAF-056-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 34.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 34.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 29.66
+    },
+    {
+     "d": "2026-12-04",
+     "p": 34.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 29.66
+    },
+    {
+     "d": "2026-12-18",
+     "p": 34.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 29.66
+    },
+    {
+     "d": "2026-12-25",
+     "p": 34.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 29.66
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung luftkuhler alpenfohn brocken cpu kuhler 120mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-jonsbo-cr-3000e-cpu-kuhler-dual-tower-rgb-260w-tdp-schwarz-1",
+   "name": "Jonsbo CR-3000E CPU-Kühler, Dual-Tower, RGB, 260W TDP - schwarz, 120mm",
+   "cat": "Kühlung",
+   "price": 38.16,
+   "ref": 44.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/jonsbo-cr-3000e-cpu-cooler-dual-tower-rgb-260w-tdp-black-120mm/CPJB-062-A1.html",
+   "url": "https://www.caseking.de/en/jonsbo-cr-3000e-cpu-cooler-dual-tower-rgb-260w-tdp-black-120mm/CPJB-062-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 44.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 44.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 38.16
+    },
+    {
+     "d": "2026-12-05",
+     "p": 44.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 38.16
+    },
+    {
+     "d": "2026-12-17",
+     "p": 44.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 38.16
+    },
+    {
+     "d": "2026-12-25",
+     "p": 44.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 38.16
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung luftkuhler jonsbo 3000e cpu kuhler dual tower rgb 260w tdp schwarz 120mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-tuf-gaming-x870-plus-wifi-mainboard-amd-x870-sockel-am5",
+   "name": "ASUS TUF Gaming X870-Plus WiFi Mainboard, AMD X870, Sockel AM5, DDR5",
+   "cat": "Mainboards",
+   "price": 297.41,
+   "ref": 349.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-x870-plus-wifi-motherboard-amd-x870-socket-am5-ddr5/MBAS-786-A1.html",
+   "url": "https://www.caseking.de/en/asus-tuf-gaming-x870-plus-wifi-motherboard-amd-x870-socket-am5-ddr5/MBAS-786-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 299.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 349.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 297.41
+    },
+    {
+     "d": "2026-12-08",
+     "p": 297.41
+    },
+    {
+     "d": "2026-12-12",
+     "p": 349.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 349.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 297.41
+    },
+    {
+     "d": "2026-12-22",
+     "p": 349.9
+    },
+    {
+     "d": "2026-12-23",
+     "p": 349.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 297.41
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 x870 asus tuf gaming x870 plus wifi mainboard amd sockel am5 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asrock-trx50-ws-amd-trx50-mainboard-sockel-str5-ddr5",
+   "name": "ASRock TRX50 WS, AMD TRX50 Mainboard - Sockel sTR5, DDR5",
+   "cat": "Mainboards",
+   "price": 424.91,
+   "ref": 499.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asrock-trx50-ws-amd-trx50-motherboard-socket-str5-ddr5/MBAR-467-A1.html",
+   "url": "https://www.caseking.de/en/asrock-trx50-ws-amd-trx50-motherboard-socket-str5-ddr5/MBAR-467-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-05",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-07",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-08",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-09",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-10",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-11",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-13",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-14",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-15",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-16",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-17",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-19",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-20",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-21",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-22",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-23",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-24",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-25",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-26",
+     "p": 565.99
+    },
+    {
+     "d": "2026-11-28",
+     "p": 481.09
+    },
+    {
+     "d": "2026-11-30",
+     "p": 565.99
+    },
+    {
+     "d": "2026-12-08",
+     "p": 424.91
+    },
+    {
+     "d": "2026-12-11",
+     "p": 499.9
+    },
+    {
+     "d": "2026-12-16",
+     "p": 499.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 424.91
+    },
+    {
+     "d": "2026-12-21",
+     "p": 499.9
+    },
+    {
+     "d": "2026-12-24",
+     "p": 499.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 424.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards asrock trx50 amd mainboard sockel str5 ddr5",
+   "source": "crawler"
+  },
+  {
    "id": "c-zotac-gaming-geforce-rtx-5090-solid-oc-32768-mb-gddr7",
    "name": "ZOTAC GAMING GeForce RTX 5090 SOLID OC, 32768 MB GDDR7",
    "cat": "Grafikkarten",
@@ -2474,6 +4194,100 @@
    "source": "crawler"
   },
   {
+   "id": "c-asus-rog-strix-b860-i-gaming-wifi-mainboard-sockel-lga-1851-",
+   "name": "ASUS ROG Strix B860-I Gaming WiFi Mainboard, Sockel LGA 1851, Intel B860, Mini-ITX, DDR5",
+   "cat": "Mainboards",
+   "price": 179.99,
+   "ref": 205.38,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-b860-i-gaming-wifi-motherboard-socket-lga-1851-intel-b860-mini-itx-ddr5/MBAS-815-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-b860-i-gaming-wifi-motherboard-socket-lga-1851-intel-b860-mini-itx-ddr5/MBAS-815-B1.html",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-01",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-03",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-05",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-07",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-09",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-11",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-14",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-16",
+     "p": 230.76
+    },
+    {
+     "d": "2026-11-19",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 214.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 184.6
+    },
+    {
+     "d": "2026-12-08",
+     "p": 179.99
+    },
+    {
+     "d": "2026-12-12",
+     "p": 230.76
+    },
+    {
+     "d": "2026-12-19",
+     "p": 179.99
+    },
+    {
+     "d": "2026-12-23",
+     "p": 230.76
+    },
+    {
+     "d": "2026-12-28",
+     "p": 179.99
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards intel lga1851 b860 asus rog strix b860 gaming wifi mainboard sockel lga 1851 intel mini itx ddr5",
+   "source": "crawler"
+  },
+  {
    "id": "c-kingston-fury-beast-black-ddr5-6000-ram-cl36-expo-64-gb-dual",
    "name": "Kingston Fury Beast Black DDR5-6000 RAM, CL36, EXPO - 64 GB Dual-Kit, black",
    "cat": "Arbeitsspeicher",
@@ -2561,6 +4375,390 @@
    "seen": "2026-12-28",
    "updated": "2026-12-28",
    "tags": "arbeitsspeicher ddr5 64 gb kingston fury beast black ddr5 6000 ram cl36 expo dual kit",
+   "source": "crawler"
+  },
+  {
+   "id": "c-noctua-nh-l9i-chromax-black-cpu-kuhler-92mm",
+   "name": "Noctua NH-L9i chromax.black CPU-Kühler - 92mm",
+   "cat": "Kühlung",
+   "price": 47.91,
+   "ref": 53.91,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/noctua-nh-l9i-chromax.black-cpu-kuehler-92mm/CPNA-060-B1.html",
+   "url": "https://www.caseking.de/noctua-nh-l9i-chromax.black-cpu-kuehler-92mm/CPNA-060-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 59.9
+    },
+    {
+     "d": "2026-10-30",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-01",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 59.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 47.91
+    },
+    {
+     "d": "2026-12-05",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 47.91
+    },
+    {
+     "d": "2026-12-19",
+     "p": 47.91
+    },
+    {
+     "d": "2026-12-27",
+     "p": 59.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 47.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "kuhlung luftkuhler noctua l9i chromax black cpu kuhler 92mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-strix-z890-h-gaming-wifi-mainboard-sockel-lga-1851-",
+   "name": "ASUS ROG STRIX Z890-H Gaming WiFi Mainboard, Sockel LGA 1851, Intel Z890, ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 307.91,
+   "ref": 346.41,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-z890-h-gaming-wifi-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAS-828-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-z890-h-gaming-wifi-motherboard-socket-lga-1851-intel-z890-atx-ddr5/MBAS-828-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-01",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-03",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-05",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-07",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-09",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-11",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-14",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-16",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-19",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-21",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-23",
+     "p": 367.98
+    },
+    {
+     "d": "2026-11-26",
+     "p": 384.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 307.91
+    },
+    {
+     "d": "2026-12-08",
+     "p": 307.91
+    },
+    {
+     "d": "2026-12-12",
+     "p": 384.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 307.91
+    },
+    {
+     "d": "2026-12-23",
+     "p": 384.9
+    },
+    {
+     "d": "2026-12-28",
+     "p": 307.91
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards intel lga1851 z890 asus rog strix z890 gaming wifi mainboard sockel lga 1851 intel atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-tuf-gaming-b850m-plus-mainboard-sockel-am5-amd-b850-mic",
+   "name": "ASUS TUF Gaming B850M-Plus Mainboard, Sockel AM5, AMD B850, Micro-ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 163.08,
+   "ref": 183.47,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-tuf-gaming-b850m-plus-motherboard-socket-am5-amd-b850-micro-atx-ddr5/MBAS-808-B1.html",
+   "url": "https://www.caseking.de/en/asus-tuf-gaming-b850m-plus-motherboard-socket-am5-amd-b850-micro-atx-ddr5/MBAS-808-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-01",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-03",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-05",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-07",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-09",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-11",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-14",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-16",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-19",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-21",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-23",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-26",
+     "p": 203.86
+    },
+    {
+     "d": "2026-11-28",
+     "p": 163.08
+    },
+    {
+     "d": "2026-12-08",
+     "p": 163.08
+    },
+    {
+     "d": "2026-12-12",
+     "p": 203.86
+    },
+    {
+     "d": "2026-12-19",
+     "p": 163.08
+    },
+    {
+     "d": "2026-12-22",
+     "p": 203.86
+    },
+    {
+     "d": "2026-12-28",
+     "p": 163.08
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 b850 asus tuf gaming b850m plus mainboard sockel am5 amd b850 micro atx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-prime-b840m-a-mainboard-sockel-am5-amd-b840-micro-atx-d",
+   "name": "ASUS PRIME B840M-A Mainboard, Sockel AM5, AMD B840, Micro-ATX, DDR5",
+   "cat": "Mainboards",
+   "price": 130.01,
+   "ref": 146.26,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-prime-b840m-a-motherboard-am5-socket-amd-b840-micro-atx-ddr5/MBAS-811-B1.html",
+   "url": "https://www.caseking.de/en/asus-prime-b840m-a-motherboard-am5-socket-amd-b840-micro-atx-ddr5/MBAS-811-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-01",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-03",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-05",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-07",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-09",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-11",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-14",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-16",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-19",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-21",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-23",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-26",
+     "p": 162.52
+    },
+    {
+     "d": "2026-11-28",
+     "p": 130.01
+    },
+    {
+     "d": "2026-12-08",
+     "p": 130.01
+    },
+    {
+     "d": "2026-12-12",
+     "p": 162.52
+    },
+    {
+     "d": "2026-12-19",
+     "p": 130.01
+    },
+    {
+     "d": "2026-12-22",
+     "p": 162.52
+    },
+    {
+     "d": "2026-12-28",
+     "p": 130.01
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "tags": "mainboards am5 b840 asus prime b840m mainboard sockel am5 amd b840 micro atx ddr5",
    "source": "crawler"
   },
   {
