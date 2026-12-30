@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:05:12.194Z",
+ "updated": "2026-12-30T15:01:37.917Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1372,8 +1372,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2674,14 +2674,116 @@
    "source": "crawler"
   },
   {
+   "id": "c-gigabyte-m27q2-qd-ice-27-zoll-qhd-gaming-monitor-200hz-ss-ip",
+   "name": "GIGABYTE M27Q2 QD ICE 27 Zoll QHD Gaming-Monitor, 200Hz, SS-IPS-Panel, G-Sync Compatible",
+   "cat": "Monitore",
+   "price": 194.64,
+   "ref": 229,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/gigabyte-m27q2-qd-ice-27-inch-qhd-gaming-monitor-200hz-ss-ips-panel-g-sync-compatible/TFGB-084-A1.html",
+   "url": "https://www.caseking.de/en/gigabyte-m27q2-qd-ice-27-inch-qhd-gaming-monitor-200hz-ss-ips-panel-g-sync-compatible/TFGB-084-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 229
+    },
+    {
+     "d": "2026-11-01",
+     "p": 229
+    },
+    {
+     "d": "2026-11-03",
+     "p": 229
+    },
+    {
+     "d": "2026-11-04",
+     "p": 229
+    },
+    {
+     "d": "2026-11-06",
+     "p": 229
+    },
+    {
+     "d": "2026-11-08",
+     "p": 229
+    },
+    {
+     "d": "2026-11-11",
+     "p": 229
+    },
+    {
+     "d": "2026-11-13",
+     "p": 229
+    },
+    {
+     "d": "2026-11-15",
+     "p": 229
+    },
+    {
+     "d": "2026-11-18",
+     "p": 189
+    },
+    {
+     "d": "2026-11-20",
+     "p": 189
+    },
+    {
+     "d": "2026-11-22",
+     "p": 189
+    },
+    {
+     "d": "2026-11-24",
+     "p": 189
+    },
+    {
+     "d": "2026-11-27",
+     "p": 189
+    },
+    {
+     "d": "2026-11-28",
+     "p": 194.64
+    },
+    {
+     "d": "2026-12-03",
+     "p": 229
+    },
+    {
+     "d": "2026-12-08",
+     "p": 194.64
+    },
+    {
+     "d": "2026-12-18",
+     "p": 229
+    },
+    {
+     "d": "2026-12-20",
+     "p": 194.64
+    },
+    {
+     "d": "2026-12-26",
+     "p": 229
+    },
+    {
+     "d": "2026-12-30",
+     "p": 194.64
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "monitore 27\" gigabyte m27q2 ice zoll qhd gaming monitor 200hz ips panel sync compatible",
+   "source": "crawler"
+  },
+  {
    "id": "c-alphacool-core-1-aurora-cpu-cooler-argb-black",
    "name": "Alphacool Core 1 Aurora CPU cooler, ARGB - Black",
    "cat": "Kühlung",
    "price": 101.91,
    "ref": 119.9,
    "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/alphacool-core-1-aurora-cpu-kuehler-argb-schwarz/WACP-536-A1.html",
-   "url": "https://www.caseking.de/alphacool-core-1-aurora-cpu-kuehler-argb-schwarz/WACP-536-A1.html",
+   "shopUrl": "https://www.caseking.de/en/alphacool-core-1-aurora-cpu-cooler-argb-black/WACP-536-A1.html",
+   "url": "https://www.caseking.de/en/alphacool-core-1-aurora-cpu-cooler-argb-black/WACP-536-A1.html",
    "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -2782,6 +2884,10 @@
     },
     {
      "d": "2026-12-29",
+     "p": 101.91
+    },
+    {
+     "d": "2026-12-30",
      "p": 101.91
     }
    ],
@@ -3154,6 +3260,264 @@
    "source": "crawler"
   },
   {
+   "id": "c-samsung-odyssey-g9-49-inch-gaming-monitor-144-hz",
+   "name": "Samsung Odyssey G9 49-inch Gaming Monitor 144 Hz",
+   "cat": "Monitore",
+   "price": 653.65,
+   "ref": 769,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210-A1.html",
+   "url": "https://www.caseking.de/en/samsung-odyssey-g9-g91f-49-inch-gaming-monitor-144-hz-va-g-sync-compatible/TFSS-210-A1.html",
+   "note": "15 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-01",
+     "p": 629
+    },
+    {
+     "d": "2026-11-02",
+     "p": 629
+    },
+    {
+     "d": "2026-11-03",
+     "p": 629
+    },
+    {
+     "d": "2026-11-04",
+     "p": 629
+    },
+    {
+     "d": "2026-11-05",
+     "p": 629
+    },
+    {
+     "d": "2026-11-06",
+     "p": 629
+    },
+    {
+     "d": "2026-11-07",
+     "p": 629
+    },
+    {
+     "d": "2026-11-08",
+     "p": 629
+    },
+    {
+     "d": "2026-11-09",
+     "p": 629
+    },
+    {
+     "d": "2026-11-10",
+     "p": 629
+    },
+    {
+     "d": "2026-11-11",
+     "p": 629
+    },
+    {
+     "d": "2026-11-12",
+     "p": 629
+    },
+    {
+     "d": "2026-11-13",
+     "p": 629
+    },
+    {
+     "d": "2026-11-14",
+     "p": 629
+    },
+    {
+     "d": "2026-11-15",
+     "p": 629
+    },
+    {
+     "d": "2026-11-16",
+     "p": 629
+    },
+    {
+     "d": "2026-11-17",
+     "p": 629
+    },
+    {
+     "d": "2026-11-18",
+     "p": 629
+    },
+    {
+     "d": "2026-11-19",
+     "p": 629
+    },
+    {
+     "d": "2026-11-20",
+     "p": 629
+    },
+    {
+     "d": "2026-11-21",
+     "p": 629
+    },
+    {
+     "d": "2026-11-22",
+     "p": 629
+    },
+    {
+     "d": "2026-11-23",
+     "p": 629
+    },
+    {
+     "d": "2026-11-24",
+     "p": 629
+    },
+    {
+     "d": "2026-11-25",
+     "p": 629
+    },
+    {
+     "d": "2026-11-26",
+     "p": 629
+    },
+    {
+     "d": "2026-11-27",
+     "p": 629
+    },
+    {
+     "d": "2026-11-28",
+     "p": 629
+    },
+    {
+     "d": "2026-11-29",
+     "p": 629
+    },
+    {
+     "d": "2026-11-30",
+     "p": 629
+    },
+    {
+     "d": "2026-12-01",
+     "p": 629
+    },
+    {
+     "d": "2026-12-02",
+     "p": 769
+    },
+    {
+     "d": "2026-12-03",
+     "p": 769
+    },
+    {
+     "d": "2026-12-04",
+     "p": 769
+    },
+    {
+     "d": "2026-12-05",
+     "p": 769
+    },
+    {
+     "d": "2026-12-06",
+     "p": 769
+    },
+    {
+     "d": "2026-12-07",
+     "p": 769
+    },
+    {
+     "d": "2026-12-08",
+     "p": 653.65
+    },
+    {
+     "d": "2026-12-09",
+     "p": 653.65
+    },
+    {
+     "d": "2026-12-10",
+     "p": 769
+    },
+    {
+     "d": "2026-12-11",
+     "p": 769
+    },
+    {
+     "d": "2026-12-12",
+     "p": 769
+    },
+    {
+     "d": "2026-12-13",
+     "p": 769
+    },
+    {
+     "d": "2026-12-14",
+     "p": 769
+    },
+    {
+     "d": "2026-12-15",
+     "p": 769
+    },
+    {
+     "d": "2026-12-16",
+     "p": 769
+    },
+    {
+     "d": "2026-12-17",
+     "p": 769
+    },
+    {
+     "d": "2026-12-18",
+     "p": 769
+    },
+    {
+     "d": "2026-12-19",
+     "p": 769
+    },
+    {
+     "d": "2026-12-20",
+     "p": 653.65
+    },
+    {
+     "d": "2026-12-21",
+     "p": 653.65
+    },
+    {
+     "d": "2026-12-22",
+     "p": 769
+    },
+    {
+     "d": "2026-12-23",
+     "p": 769
+    },
+    {
+     "d": "2026-12-24",
+     "p": 769
+    },
+    {
+     "d": "2026-12-25",
+     "p": 769
+    },
+    {
+     "d": "2026-12-26",
+     "p": 769
+    },
+    {
+     "d": "2026-12-27",
+     "p": 769
+    },
+    {
+     "d": "2026-12-28",
+     "p": 769
+    },
+    {
+     "d": "2026-12-29",
+     "p": 769
+    },
+    {
+     "d": "2026-12-30",
+     "p": 653.65
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "monitore samsung odyssey inch gaming monitor 144",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-b-ware-toughliquid-ultra-420-aio-wasserkuhl",
    "name": "Thermaltake LCGS ***B-Ware*** TOUGHLIQUID Ultra 420 AIO Wasserkühlung",
    "cat": "Kühlung",
@@ -3241,6 +3605,194 @@
    "seen": "2026-12-30",
    "updated": "2026-12-30",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware toughliquid ultra 420 aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-samsung-odyssey-g5-c34g5-34-zoll-gaming-monitor-165-hz-va-fr",
+   "name": "Samsung Odyssey G5 C34G5, 34 Zoll Gaming Monitor, 165 Hz, VA, FreeSync",
+   "cat": "Monitore",
+   "price": 223.92,
+   "ref": 251.91,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/samsung-odyssey-g5-c34g5-34-inch-gaming-monitor-165-hz-va-freesync/TFSS-151-B1.html",
+   "url": "https://www.caseking.de/en/samsung-odyssey-g5-c34g5-34-inch-gaming-monitor-165-hz-va-freesync/TFSS-151-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 219
+    },
+    {
+     "d": "2026-11-01",
+     "p": 219
+    },
+    {
+     "d": "2026-11-03",
+     "p": 219
+    },
+    {
+     "d": "2026-11-05",
+     "p": 219
+    },
+    {
+     "d": "2026-11-07",
+     "p": 219
+    },
+    {
+     "d": "2026-11-09",
+     "p": 219
+    },
+    {
+     "d": "2026-11-11",
+     "p": 219
+    },
+    {
+     "d": "2026-11-13",
+     "p": 219
+    },
+    {
+     "d": "2026-11-16",
+     "p": 219
+    },
+    {
+     "d": "2026-11-18",
+     "p": 219
+    },
+    {
+     "d": "2026-11-21",
+     "p": 219
+    },
+    {
+     "d": "2026-11-23",
+     "p": 219
+    },
+    {
+     "d": "2026-11-25",
+     "p": 219
+    },
+    {
+     "d": "2026-11-28",
+     "p": 219
+    },
+    {
+     "d": "2026-12-08",
+     "p": 223.92
+    },
+    {
+     "d": "2026-12-09",
+     "p": 279.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 223.92
+    },
+    {
+     "d": "2026-12-21",
+     "p": 279.9
+    },
+    {
+     "d": "2026-12-30",
+     "p": 223.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "monitore 34\" samsung odyssey c34g5 zoll gaming monitor 165 freesync",
+   "source": "crawler"
+  },
+  {
+   "id": "c-samsung-odyssey-oled-g6-g60sd-27-zoll-gaming-monitor-360hz-q",
+   "name": "Samsung Odyssey OLED G6 G60SD, 27 Zoll Gaming Monitor, 360Hz, QD-OLED-Panel, FreeSync Premium Pro",
+   "cat": "Monitore",
+   "price": 495.2,
+   "ref": 557.1,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/samsung-odyssey-oled-g6-g60sd-27-inch-gaming-monitor-360hz-qd-oled-panel-freesync-premium-pro/TFSS-193-B1.html",
+   "url": "https://www.caseking.de/en/samsung-odyssey-oled-g6-g60sd-27-inch-gaming-monitor-360hz-qd-oled-panel-freesync-premium-pro/TFSS-193-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 509
+    },
+    {
+     "d": "2026-11-01",
+     "p": 509
+    },
+    {
+     "d": "2026-11-03",
+     "p": 509
+    },
+    {
+     "d": "2026-11-05",
+     "p": 509
+    },
+    {
+     "d": "2026-11-07",
+     "p": 509
+    },
+    {
+     "d": "2026-11-09",
+     "p": 509
+    },
+    {
+     "d": "2026-11-11",
+     "p": 509
+    },
+    {
+     "d": "2026-11-13",
+     "p": 509
+    },
+    {
+     "d": "2026-11-16",
+     "p": 509
+    },
+    {
+     "d": "2026-11-18",
+     "p": 509
+    },
+    {
+     "d": "2026-11-21",
+     "p": 509
+    },
+    {
+     "d": "2026-11-23",
+     "p": 509
+    },
+    {
+     "d": "2026-11-25",
+     "p": 509
+    },
+    {
+     "d": "2026-11-28",
+     "p": 495.2
+    },
+    {
+     "d": "2026-12-08",
+     "p": 495.2
+    },
+    {
+     "d": "2026-12-09",
+     "p": 619
+    },
+    {
+     "d": "2026-12-20",
+     "p": 495.2
+    },
+    {
+     "d": "2026-12-21",
+     "p": 619
+    },
+    {
+     "d": "2026-12-30",
+     "p": 495.2
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "monitore 27\" samsung odyssey oled g60sd zoll gaming monitor 360hz panel freesync premium pro",
    "source": "crawler"
   },
   {
@@ -3343,6 +3895,100 @@
    "seen": "2026-12-30",
    "updated": "2026-12-30",
    "tags": "mainboards am5 b650 asus prime b650m wifi amd b650 mainboard sockel am5 ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-wasserkuhlung-",
+   "name": "ASUS ROG Strix LC III 360 ARGB LCD All-in-One-Wasserkühlung - 360mm, schwarz",
+   "cat": "Kühlung",
+   "price": 191.92,
+   "ref": 215.91,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-water-cooling-360mm-black/WASE-889-B1.html",
+   "url": "https://www.caseking.de/en/asus-rog-strix-lc-iii-360-argb-lcd-all-in-one-water-cooling-360mm-black/WASE-889-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-02",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 239.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 191.92
+    },
+    {
+     "d": "2026-11-29",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 191.92
+    },
+    {
+     "d": "2026-12-16",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 191.92
+    },
+    {
+     "d": "2026-12-24",
+     "p": 239.9
+    },
+    {
+     "d": "2026-12-30",
+     "p": 191.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "kuhlung aio-wasserkuhlung asus rog strix iii 360 argb lcd all one wasserkuhlung 360mm schwarz",
    "source": "crawler"
   },
   {
@@ -3550,6 +4196,92 @@
    "source": "crawler"
   },
   {
+   "id": "c-be-quiet-pure-loop-3-lx-aio-cooler-360-mm",
+   "name": "be quiet! Pure Loop 3 LX AIO Cooler - 360 mm",
+   "cat": "Kühlung",
+   "price": 83.92,
+   "ref": 94.41,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-pure-loop-3-lx-aio-cooler-360-mm/WASE-1008-B1.html",
+   "url": "https://www.caseking.de/en/be-quiet-pure-loop-3-lx-aio-cooler-360-mm/WASE-1008-B1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-06",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 104.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 83.92
+    },
+    {
+     "d": "2026-11-29",
+     "p": 104.9
+    },
+    {
+     "d": "2026-12-08",
+     "p": 83.92
+    },
+    {
+     "d": "2026-12-16",
+     "p": 104.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 83.92
+    },
+    {
+     "d": "2026-12-24",
+     "p": 104.9
+    },
+    {
+     "d": "2026-12-30",
+     "p": 83.92
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "kuhlung aio-wasserkuhlung quiet pure loop aio cooler 360",
+   "source": "crawler"
+  },
+  {
    "id": "c-montech-nx600-argb-cpu-kuhler",
    "name": "Montech NX600 ARGB, CPU-Kühler",
    "cat": "Kühlung",
@@ -3661,6 +4393,240 @@
    "seen": "2026-12-30",
    "updated": "2026-12-30",
    "tags": "kuhlung luftkuhler montech nx600 argb cpu kuhler",
+   "source": "crawler"
+  },
+  {
+   "id": "c-samsung-odyssey-neo-g9-g95nc-57-gaming-monitor",
+   "name": "Samsung Odyssey Neo G9 G95NC 57\" Gaming Monitor",
+   "cat": "Monitore",
+   "price": 1799,
+   "ref": 1999,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/samsung-odyssey-neo-g9-g95nc-57-inch-gaming-monitor-240-hz-va-g-sync-compatible/TFSS-178-A1.html",
+   "url": "https://www.caseking.de/en/samsung-odyssey-neo-g9-g95nc-57-inch-gaming-monitor-240-hz-va-g-sync-compatible/TFSS-178-A1.html",
+   "note": "10 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-07",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-08",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-09",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-10",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-11",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-12",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-13",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-14",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-15",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-16",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-17",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-18",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-19",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-20",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-21",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-22",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-23",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-24",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-25",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-26",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1999
+    },
+    {
+     "d": "2026-11-28",
+     "p": 1849
+    },
+    {
+     "d": "2026-11-29",
+     "p": 1849
+    },
+    {
+     "d": "2026-11-30",
+     "p": 1849
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-06",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-07",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-08",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-09",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-10",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-11",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-12",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-13",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-14",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-15",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-16",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-17",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-18",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-19",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-20",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-21",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-22",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-23",
+     "p": 1799
+    },
+    {
+     "d": "2026-12-24",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-25",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-26",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-27",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-28",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-29",
+     "p": 1999
+    },
+    {
+     "d": "2026-12-30",
+     "p": 1799
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "tags": "monitore 57\" samsung odyssey neo g95nc gaming monitor",
    "source": "crawler"
   }
  ],
