@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:06:27.732Z",
+ "updated": "2026-12-31T22:37:58.677Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1212,14 +1212,124 @@
    "source": "crawler"
   },
   {
+   "id": "c-thermaltake-th240-v2-ultra-ex-argb-cpu-aio-liquid-cooler-was",
+   "name": "Thermaltake TH240 V2 Ultra EX ARGB CPU AIO Liquid Cooler , Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 99.9,
+   "ref": 146.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Thermaltake/TH240-V2-Ultra-EX-ARGB-CPU-AIO-Liquid-Cooler-Wasserk%C3%BChlung/html/product/100050237",
+   "url": "https://www.alternate.de/Thermaltake/TH240-V2-Ultra-EX-ARGB-CPU-AIO-Liquid-Cooler-Wasserk%C3%BChlung/html/product/100050237",
+   "note": "32 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-02",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-04",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-06",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-15",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-20",
+     "p": 146.9
+    },
+    {
+     "d": "2026-11-22",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 89.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 89.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 146.9
+    },
+    {
+     "d": "2026-12-18",
+     "p": 146.9
+    },
+    {
+     "d": "2026-12-24",
+     "p": 99.9
+    },
+    {
+     "d": "2026-12-31",
+     "p": 99.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake th240 ultra argb cpu aio liquid cooler wasserkuhlung",
+   "source": "crawler"
+  },
+  {
    "id": "c-thermaltake-lcgs-th420-argb-aio-wasserkuhlung",
    "name": "Thermaltake LCGS TH420 ARGB AIO Wasserkühlung",
    "cat": "Kühlung",
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
-   "url": "https://lcgs.thermaltake.de/fr/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1380,8 +1490,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1542,8 +1652,8 @@
    "price": 69.9,
    "ref": 99.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
-   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "shopUrl": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1695,6 +1805,40 @@
    "seen": "2026-12-31",
    "updated": "2026-12-31",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 240 aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-corsair-3200d-rs-argb-pc-gehause-midi-tower-atx-tempered-gla",
+   "name": "Corsair 3200D RS ARGB PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - schwarz",
+   "cat": "Gehäuse",
+   "price": 50.17,
+   "ref": 66.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/corsair-3200d-rs-argb-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GECS-228-A1.html",
+   "url": "https://www.caseking.de/corsair-3200d-rs-argb-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GECS-228-A1.html",
+   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "p": 66.9
+    },
+    {
+     "d": "2026-12-22",
+     "p": 54.18
+    },
+    {
+     "d": "2026-12-27",
+     "p": 66.9
+    },
+    {
+     "d": "2026-12-31",
+     "p": 50.17
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "tags": "gehause corsair 3200d argb midi tower atx tempered glass schwarz",
    "source": "crawler"
   },
   {
