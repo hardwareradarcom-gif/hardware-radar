@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:37:58.677Z",
+ "updated": "2027-01-01T13:54:16.662Z",
  "deals": [
   {
    "cat": "Grafikkarten",
@@ -1203,122 +1203,210 @@
     {
      "d": "2026-12-31",
      "p": 149.99
+    },
+    {
+     "d": "2027-01-01",
+     "p": 149.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "ssds nvme 8 tb ugreen caixa nvme ssd 80gbps thunderbolt usb4 8tb",
    "source": "crawler"
   },
   {
-   "id": "c-thermaltake-th240-v2-ultra-ex-argb-cpu-aio-liquid-cooler-was",
-   "name": "Thermaltake TH240 V2 Ultra EX ARGB CPU AIO Liquid Cooler , Wasserkühlung",
-   "cat": "Kühlung",
-   "price": 99.9,
-   "ref": 146.9,
+   "id": "c-be-quiet-pure-base-600-window-tower-gehause-u93ux",
+   "name": "be quiet! PURE BASE 600 Window, Tower-Gehäuse",
+   "cat": "Gehäuse",
+   "price": 49.9,
+   "ref": 74.9,
    "shop": "ALTERNATE",
-   "shopUrl": "https://www.alternate.de/Thermaltake/TH240-V2-Ultra-EX-ARGB-CPU-AIO-Liquid-Cooler-Wasserk%C3%BChlung/html/product/100050237",
-   "url": "https://www.alternate.de/Thermaltake/TH240-V2-Ultra-EX-ARGB-CPU-AIO-Liquid-Cooler-Wasserk%C3%BChlung/html/product/100050237",
-   "note": "32 % unter dem mittleren Preis der letzten 30 Tage.",
+   "shopUrl": "https://www.alternate.de/be-quiet/PURE-BASE-600-Window-Tower-Geh%C3%A4use/html/product/100228067",
+   "url": "https://www.alternate.de/be-quiet/PURE-BASE-600-Window-Tower-Geh%C3%A4use/html/product/100228067",
+   "note": "33 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-11-02",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-03",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-04",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-05",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-06",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-07",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-08",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-09",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-11",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-12",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-14",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-15",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-17",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-18",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-20",
-     "p": 146.9
-    },
-    {
-     "d": "2026-11-22",
-     "p": 89.9
-    },
-    {
-     "d": "2026-11-24",
-     "p": 89.9
+     "d": "2026-11-25",
+     "p": 74.9
     },
     {
      "d": "2026-11-26",
-     "p": 89.9
+     "p": 74.9
     },
     {
-     "d": "2026-11-28",
-     "p": 89.9
+     "d": "2026-11-29",
+     "p": 74.9
     },
     {
-     "d": "2026-12-06",
-     "p": 146.9
+     "d": "2026-12-11",
+     "p": 74.9
     },
     {
-     "d": "2026-12-18",
-     "p": 146.9
+     "d": "2026-12-19",
+     "p": 74.9
     },
     {
-     "d": "2026-12-24",
-     "p": 99.9
+     "d": "2026-12-25",
+     "p": 74.9
     },
     {
      "d": "2026-12-31",
-     "p": 99.9
+     "p": 74.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 49.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
-   "tags": "kuhlung aio-wasserkuhlung thermaltake th240 ultra argb cpu aio liquid cooler wasserkuhlung",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "gehause quiet pure base 600 window tower",
+   "source": "crawler"
+  },
+  {
+   "id": "c-noctua-nh-l9i-17xx-cpu-kuhler-92mm",
+   "name": "Noctua NH-L9i-17xx CPU-Kühler - 92mm",
+   "cat": "Kühlung",
+   "price": 33.93,
+   "ref": 49.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/noctua-nh-l9i-17xx-cpu-kuehler-92mm/CPNA-080-B1.html",
+   "url": "https://www.caseking.de/noctua-nh-l9i-17xx-cpu-kuehler-92mm/CPNA-080-B1.html",
+   "note": "32 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-13",
+     "p": 43.69
+    },
+    {
+     "d": "2026-11-16",
+     "p": 43.69
+    },
+    {
+     "d": "2026-11-17",
+     "p": 43.69
+    },
+    {
+     "d": "2026-11-18",
+     "p": 43.69
+    },
+    {
+     "d": "2026-11-19",
+     "p": 43.69
+    },
+    {
+     "d": "2026-11-20",
+     "p": 52.74
+    },
+    {
+     "d": "2026-12-03",
+     "p": 43.69
+    },
+    {
+     "d": "2026-12-05",
+     "p": 57.57
+    },
+    {
+     "d": "2026-12-09",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 49.9
+    },
+    {
+     "d": "2026-12-29",
+     "p": 49.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 33.93
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "kuhlung luftkuhler noctua l9i 17xx cpu kuhler 92mm",
+   "source": "crawler"
+  },
+  {
+   "id": "c-be-quiet-silent-loop-3-aio-cooler-argb-360mm-black",
+   "name": "be quiet! Silent Loop 3 AIO Cooler, ARGB - 360mm, black",
+   "cat": "Kühlung",
+   "price": 95.13,
+   "ref": 139.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/be-quiet-silent-loop-3-aio-cooler-argb-360mm-black/WASE-925-B1.html",
+   "url": "https://www.caseking.de/en/be-quiet-silent-loop-3-aio-cooler-argb-360mm-black/WASE-925-B1.html",
+   "note": "32 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-06",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-08",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-10",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-12",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 139.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 139.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 139.9
+    },
+    {
+     "d": "2026-12-21",
+     "p": 139.9
+    },
+    {
+     "d": "2026-12-30",
+     "p": 139.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 95.13
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "kuhlung aio-wasserkuhlung quiet silent loop aio cooler argb 360mm black",
    "source": "crawler"
   },
   {
@@ -1328,8 +1416,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
-   "url": "https://lcgs.thermaltake.de/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
+   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-black-aio-wasserkuehlung?variant=49139420594515",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1475,11 +1563,15 @@
     {
      "d": "2026-12-31",
      "p": 53.49
+    },
+    {
+     "d": "2027-01-01",
+     "p": 53.49
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th420 argb aio wasserkuhlung",
    "source": "crawler"
   },
@@ -1490,8 +1582,8 @@
    "price": 53.49,
    "ref": 76.49,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
-   "url": "https://lcgs.thermaltake.de/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "shopUrl": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
+   "url": "https://lcgs.thermaltake.de/it/products/th420-argb-snow-white-aio-wasserkuehlung?variant=50513983865171",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1637,11 +1729,15 @@
     {
      "d": "2026-12-31",
      "p": 53.49
+    },
+    {
+     "d": "2027-01-01",
+     "p": 53.49
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs th420 argb snow white aio wasserkuhlung",
    "source": "crawler"
   },
@@ -1652,8 +1748,8 @@
    "price": 69.9,
    "ref": 99.9,
    "shop": "Thermaltake LCGS",
-   "shopUrl": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
-   "url": "https://lcgs.thermaltake.de/fr/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "shopUrl": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
+   "url": "https://lcgs.thermaltake.de/en/products/toughliquid-ultra-240-cpu-aio-liquid-cooler?variant=50478671561043",
    "note": "30 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
@@ -1799,46 +1895,340 @@
     {
      "d": "2026-12-31",
      "p": 69.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 69.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs toughliquid ultra 240 aio wasserkuhlung",
    "source": "crawler"
   },
   {
-   "id": "c-corsair-3200d-rs-argb-pc-gehause-midi-tower-atx-tempered-gla",
-   "name": "Corsair 3200D RS ARGB PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - schwarz",
+   "id": "c-asus-tuf-gaming-gt302-argb-tower-gehause",
+   "name": "ASUS TUF GAMING GT302 ARGB , Tower-Gehäuse",
    "cat": "Gehäuse",
-   "price": 50.17,
-   "ref": 66.9,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/corsair-3200d-rs-argb-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GECS-228-A1.html",
-   "url": "https://www.caseking.de/corsair-3200d-rs-argb-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GECS-228-A1.html",
-   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
+   "price": 91.9,
+   "ref": 129.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/ASUS/TUF-GAMING-GT302-ARGB-Tower-Geh%C3%A4use/html/product/100228840",
+   "url": "https://www.alternate.de/ASUS/TUF-GAMING-GT302-ARGB-Tower-Geh%C3%A4use/html/product/100228840",
+   "note": "29 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
-     "d": "2026-12-19",
-     "p": 66.9
+     "d": "2026-11-28",
+     "p": 119
     },
     {
-     "d": "2026-12-22",
-     "p": 54.18
+     "d": "2026-12-05",
+     "p": 131
     },
     {
-     "d": "2026-12-27",
-     "p": 66.9
+     "d": "2026-12-17",
+     "p": 129.9
     },
     {
-     "d": "2026-12-31",
-     "p": 50.17
+     "d": "2026-12-23",
+     "p": 129.9
+    },
+    {
+     "d": "2026-12-29",
+     "p": 129.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 91.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
-   "tags": "gehause corsair 3200d argb midi tower atx tempered glass schwarz",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "gehause asus tuf gaming gt302 argb tower",
+   "source": "crawler"
+  },
+  {
+   "id": "c-b-ware-b1-hyte-y70-midi-tower-standard-panda",
+   "name": "B-Ware B1 - Hyte Y70 Midi Tower Standard - Panda",
+   "cat": "Gehäuse",
+   "price": 149.9,
+   "ref": 209.9,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/hyte-y70-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz-weiss/GEHY-032-B1.html",
+   "url": "https://www.caseking.de/hyte-y70-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz-weiss/GEHY-032-B1.html",
+   "note": "29 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 209.9
+    },
+    {
+     "d": "2026-10-31",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-02",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-03",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-05",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-07",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-09",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-11",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-18",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-25",
+     "p": 209.9
+    },
+    {
+     "d": "2026-11-27",
+     "p": 209.9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 209.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 209.9
+    },
+    {
+     "d": "2026-12-27",
+     "p": 209.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 149.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "gehause ware hyte y70 midi tower standard panda",
+   "source": "crawler"
+  },
+  {
+   "id": "c-msi-pro-a620am-b-evo-mainboard-sockel-am5-amd-a620-matx-ddr5",
+   "name": "MSI PRO A620AM-B EVO Mainboard, Sockel AM5, AMD A620, mATX, DDR5",
+   "cat": "Mainboards",
+   "price": 53.62,
+   "ref": 72.47,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/msi-pro-a620am-b-evo-motherboard-socket-am5-amd-a620-matx-ddr5/MBMC-600-B1.html",
+   "url": "https://www.caseking.de/en/msi-pro-a620am-b-evo-motherboard-socket-am5-amd-a620-matx-ddr5/MBMC-600-B1.html",
+   "note": "26 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 72.47
+    },
+    {
+     "d": "2026-10-31",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-01",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-03",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-05",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-07",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-09",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-11",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-14",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-16",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-18",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-21",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-23",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-25",
+     "p": 72.47
+    },
+    {
+     "d": "2026-11-28",
+     "p": 72.47
+    },
+    {
+     "d": "2026-12-08",
+     "p": 72.47
+    },
+    {
+     "d": "2026-12-20",
+     "p": 72.47
+    },
+    {
+     "d": "2026-12-29",
+     "p": 72.47
+    },
+    {
+     "d": "2027-01-01",
+     "p": 53.62
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "mainboards am5 a620 msi pro a620am evo mainboard sockel am5 amd a620 matx ddr5",
+   "source": "crawler"
+  },
+  {
+   "id": "c-akasa-alucia-h6ls-m2-cpu-kuhler-120-mm-schwarz-blau",
+   "name": "Akasa ALUCIA H6LS M2 CPU-Kühler - 120 mm, schwarz / blau",
+   "cat": "Kühlung",
+   "price": 59.62,
+   "ref": 79.5,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/alucia-h6ls-m2-cpu-kuehler-120-mm-schwarz-blau/CPAK-080-A1.html",
+   "url": "https://www.caseking.de/alucia-h6ls-m2-cpu-kuehler-120-mm-schwarz-blau/CPAK-080-A1.html",
+   "note": "25 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 79.5
+    },
+    {
+     "d": "2026-10-30",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-01",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-03",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-04",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-06",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-08",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-11",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-13",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-15",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-18",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-20",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-22",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-24",
+     "p": 79.5
+    },
+    {
+     "d": "2026-11-27",
+     "p": 79.5
+    },
+    {
+     "d": "2026-12-03",
+     "p": 79.5
+    },
+    {
+     "d": "2026-12-18",
+     "p": 79.5
+    },
+    {
+     "d": "2026-12-25",
+     "p": 79.5
+    },
+    {
+     "d": "2027-01-01",
+     "p": 59.62
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "kuhlung luftkuhler akasa alucia h6ls cpu kuhler 120 schwarz blau",
    "source": "crawler"
   },
   {
@@ -1878,8 +2268,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "ssds nvme 512 gb apacer as2280p4 512 pcie nvme ssd 2100 1500",
    "source": "crawler"
   },
@@ -1933,11 +2323,15 @@
     {
      "d": "2026-12-31",
      "p": 19.99
+    },
+    {
+     "d": "2027-01-01",
+     "p": 19.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware th120 argb aio wasserkuhlung",
    "source": "crawler"
   },
@@ -1991,11 +2385,15 @@
     {
      "d": "2026-12-31",
      "p": 19.99
+    },
+    {
+     "d": "2027-01-01",
+     "p": 19.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware th120 argb refroidissement liquide aio",
    "source": "crawler"
   },
@@ -2049,11 +2447,15 @@
     {
      "d": "2026-12-31",
      "p": 19.99
+    },
+    {
+     "d": "2027-01-01",
+     "p": 19.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs prodotto raffreddamento liquido aio th120 argb",
    "source": "crawler"
   },
@@ -2107,270 +2509,266 @@
     {
      "d": "2026-12-31",
      "p": 19.99
+    },
+    {
+     "d": "2027-01-01",
+     "p": 19.99
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs stock th120 argb aio liquid cooling",
    "source": "crawler"
   },
   {
-   "id": "c-asus-rog-strix-xg32wcms-gaming-monitor-31-5-inch-280-hz",
-   "name": "ASUS ROG Strix XG32WCMS Gaming Monitor 31.5-inch 280 Hz",
-   "cat": "Monitore",
-   "price": 367.2,
-   "ref": 459,
-   "shop": "caseking.de",
-   "shopUrl": "https://www.caseking.de/en/asus-rog-strix-xg32wcms-31.5-inch-curved-gaming-monitor-280hz-va-adaptivesync/TFAS-278-B1.html",
-   "url": "https://www.caseking.de/en/asus-rog-strix-xg32wcms-31.5-inch-curved-gaming-monitor-280hz-va-adaptivesync/TFAS-278-B1.html",
-   "note": "20 % unter dem mittleren Preis der letzten 30 Tage.",
+   "id": "c-thermaltake-th240-v2-ultra-ex-argb-cpu-aio-liquid-cooler-was",
+   "name": "Thermaltake TH240 V2 Ultra EX ARGB CPU AIO Liquid Cooler , Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 99.9,
+   "ref": 123.4,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Thermaltake/TH240-V2-Ultra-EX-ARGB-CPU-AIO-Liquid-Cooler-Wasserk%C3%BChlung/html/product/100050237",
+   "url": "https://www.alternate.de/Thermaltake/TH240-V2-Ultra-EX-ARGB-CPU-AIO-Liquid-Cooler-Wasserk%C3%BChlung/html/product/100050237",
+   "note": "19 % unter dem mittleren Preis der letzten 30 Tage.",
    "hist": [
     {
      "d": "2026-11-02",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-03",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-04",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-05",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-06",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-07",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-08",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-09",
-     "p": 459
-    },
-    {
-     "d": "2026-11-10",
-     "p": 459
+     "p": 146.9
     },
     {
      "d": "2026-11-11",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-12",
-     "p": 389
-    },
-    {
-     "d": "2026-11-13",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-14",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-15",
-     "p": 389
-    },
-    {
-     "d": "2026-11-16",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-17",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-18",
-     "p": 389
-    },
-    {
-     "d": "2026-11-19",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-20",
-     "p": 389
-    },
-    {
-     "d": "2026-11-21",
-     "p": 389
+     "p": 146.9
     },
     {
      "d": "2026-11-22",
-     "p": 389
-    },
-    {
-     "d": "2026-11-23",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-24",
-     "p": 389
-    },
-    {
-     "d": "2026-11-25",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-26",
-     "p": 389
-    },
-    {
-     "d": "2026-11-27",
-     "p": 389
+     "p": 89.9
     },
     {
      "d": "2026-11-28",
-     "p": 367.2
-    },
-    {
-     "d": "2026-11-29",
-     "p": 367.2
-    },
-    {
-     "d": "2026-11-30",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-01",
-     "p": 459
-    },
-    {
-     "d": "2026-12-02",
-     "p": 459
-    },
-    {
-     "d": "2026-12-03",
-     "p": 459
-    },
-    {
-     "d": "2026-12-04",
-     "p": 459
-    },
-    {
-     "d": "2026-12-05",
-     "p": 459
+     "p": 89.9
     },
     {
      "d": "2026-12-06",
-     "p": 459
-    },
-    {
-     "d": "2026-12-07",
-     "p": 459
-    },
-    {
-     "d": "2026-12-08",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-09",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-10",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-11",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-12",
-     "p": 459
-    },
-    {
-     "d": "2026-12-13",
-     "p": 459
-    },
-    {
-     "d": "2026-12-14",
-     "p": 459
-    },
-    {
-     "d": "2026-12-15",
-     "p": 459
-    },
-    {
-     "d": "2026-12-16",
-     "p": 459
-    },
-    {
-     "d": "2026-12-17",
-     "p": 459
+     "p": 146.9
     },
     {
      "d": "2026-12-18",
-     "p": 459
-    },
-    {
-     "d": "2026-12-19",
-     "p": 389
-    },
-    {
-     "d": "2026-12-20",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-21",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-22",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-23",
-     "p": 367.2
+     "p": 146.9
     },
     {
      "d": "2026-12-24",
-     "p": 459
-    },
-    {
-     "d": "2026-12-25",
-     "p": 459
-    },
-    {
-     "d": "2026-12-26",
-     "p": 459
-    },
-    {
-     "d": "2026-12-27",
-     "p": 459
-    },
-    {
-     "d": "2026-12-28",
-     "p": 389
-    },
-    {
-     "d": "2026-12-29",
-     "p": 367.2
-    },
-    {
-     "d": "2026-12-30",
-     "p": 367.2
+     "p": 99.9
     },
     {
      "d": "2026-12-31",
-     "p": 367.2
+     "p": 99.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
-   "tags": "monitore asus rog strix xg32wcms gaming monitor inch 280",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "kuhlung aio-wasserkuhlung thermaltake th240 ultra argb cpu aio liquid cooler wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-asus-tuf-geforce-rtx-5060-ti-oc-edition-16384-mb-gddr7",
+   "name": "ASUS TUF GeForce RTX 5060 Ti OC Edition, 16384 MB GDDR7",
+   "cat": "Grafikkarten",
+   "price": 849.68,
+   "ref": 1049,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/asus-tuf-geforce-rtx-5060-ti-oc-edition-16384-mb-gddr7/GCAS-666-B1.html",
+   "url": "https://www.caseking.de/en/asus-tuf-geforce-rtx-5060-ti-oc-edition-16384-mb-gddr7/GCAS-666-B1.html",
+   "note": "19 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-29",
+     "p": 949
+    },
+    {
+     "d": "2026-10-30",
+     "p": 949
+    },
+    {
+     "d": "2026-11-01",
+     "p": 949
+    },
+    {
+     "d": "2026-11-03",
+     "p": 949
+    },
+    {
+     "d": "2026-11-05",
+     "p": 949
+    },
+    {
+     "d": "2026-11-07",
+     "p": 949
+    },
+    {
+     "d": "2026-11-09",
+     "p": 949
+    },
+    {
+     "d": "2026-11-11",
+     "p": 949
+    },
+    {
+     "d": "2026-11-13",
+     "p": 949
+    },
+    {
+     "d": "2026-11-16",
+     "p": 949
+    },
+    {
+     "d": "2026-11-18",
+     "p": 949
+    },
+    {
+     "d": "2026-11-20",
+     "p": 949
+    },
+    {
+     "d": "2026-11-21",
+     "p": 949
+    },
+    {
+     "d": "2026-11-23",
+     "p": 949
+    },
+    {
+     "d": "2026-11-25",
+     "p": 949
+    },
+    {
+     "d": "2026-11-28",
+     "p": 949
+    },
+    {
+     "d": "2026-12-09",
+     "p": 949
+    },
+    {
+     "d": "2026-12-20",
+     "p": 1049
+    },
+    {
+     "d": "2026-12-21",
+     "p": 1049
+    },
+    {
+     "d": "2026-12-30",
+     "p": 1049
+    },
+    {
+     "d": "2026-12-31",
+     "p": 1049
+    },
+    {
+     "d": "2027-01-01",
+     "p": 849.68
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "grafikkarten geforce rtx 5060 ti asus tuf geforce rtx 5060 edition 16384 gddr7",
+   "source": "crawler"
+  },
+  {
+   "id": "c-corsair-3200d-rs-argb-pc-gehause-midi-tower-atx-tempered-gla",
+   "name": "Corsair 3200D RS ARGB PC-Gehäuse, Midi-Tower, ATX, Tempered Glass - schwarz",
+   "cat": "Gehäuse",
+   "price": 50.17,
+   "ref": 60.54,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/corsair-3200d-rs-argb-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GECS-228-A1.html",
+   "url": "https://www.caseking.de/corsair-3200d-rs-argb-pc-gehaeuse-midi-tower-atx-tempered-glass-schwarz/GECS-228-A1.html",
+   "note": "17 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "p": 66.9
+    },
+    {
+     "d": "2026-12-22",
+     "p": 54.18
+    },
+    {
+     "d": "2026-12-27",
+     "p": 66.9
+    },
+    {
+     "d": "2026-12-31",
+     "p": 50.17
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "gehause corsair 3200d argb midi tower atx tempered glass schwarz",
    "source": "crawler"
   },
   {
@@ -2490,8 +2888,8 @@
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung luftkuhler alphacool core aurora cpu cooler argb black",
    "source": "crawler"
   },
@@ -2581,12 +2979,252 @@
     {
      "d": "2026-12-31",
      "p": 119.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 119.9
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "kuhlung aio-wasserkuhlung thermaltake lcgs ware toughliquid ultra 420 aio wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-be-quiet-pure-loop-3-280mm-wasserkuhlung",
+   "name": "be quiet! Pure Loop 3 280mm, Wasserkühlung",
+   "cat": "Kühlung",
+   "price": 72.9,
+   "ref": 84.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/be-quiet/Pure-Loop-3-280mm-Wasserk%C3%BChlung/html/product/100230623",
+   "url": "https://www.alternate.de/be-quiet/Pure-Loop-3-280mm-Wasserk%C3%BChlung/html/product/100230623",
+   "note": "14 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-12",
+     "p": 84.9
+    },
+    {
+     "d": "2026-12-20",
+     "p": 84.9
+    },
+    {
+     "d": "2026-12-26",
+     "p": 84.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 72.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "kuhlung aio-wasserkuhlung quiet pure loop 280mm wasserkuhlung",
+   "source": "crawler"
+  },
+  {
+   "id": "c-sharkoon-rebel-p20-sfx-750w-pc-netzteil",
+   "name": "Sharkoon Rebel P20 SFX 750W, PC-Netzteil",
+   "cat": "Netzteile",
+   "price": 139.9,
+   "ref": 159.9,
+   "shop": "ALTERNATE",
+   "shopUrl": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-750W-PC-Netzteil/html/product/100230167",
+   "url": "https://www.alternate.de/Sharkoon/Rebel-P20-SFX-750W-PC-Netzteil/html/product/100230167",
+   "note": "13 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-11-12",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-13",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-14",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-16",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-17",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-19",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-21",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-23",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-24",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-26",
+     "p": 159.9
+    },
+    {
+     "d": "2026-11-28",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-09",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-19",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-25",
+     "p": 159.9
+    },
+    {
+     "d": "2026-12-31",
+     "p": 159.9
+    },
+    {
+     "d": "2027-01-01",
+     "p": 139.9
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "netzteile sfx sharkoon rebel p20 750w netzteil",
+   "source": "crawler"
+  },
+  {
+   "id": "c-b-ware-a1-nzxt-h3-flow-pc-gehause-midi-tower-matx-tempered-g",
+   "name": "B-Ware A1 - NZXT H3 Flow PC-Gehäuse, Midi-Tower, mATX, Tempered Glass - schwarz",
+   "cat": "Gehäuse",
+   "price": 48.23,
+   "ref": 54.52,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/nzxt-h3-flow-pc-gehaeuse-midi-tower-matx-tempered-glass-schwarz/GENZ-228-A1.html",
+   "url": "https://www.caseking.de/nzxt-h3-flow-pc-gehaeuse-midi-tower-matx-tempered-glass-schwarz/GENZ-228-A1.html",
+   "note": "12 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-12-22",
+     "p": 59.41
+    },
+    {
+     "d": "2026-12-25",
+     "p": 54.52
+    },
+    {
+     "d": "2026-12-31",
+     "p": 48.23
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "gehause ware nzxt flow midi tower matx tempered glass schwarz",
+   "source": "crawler"
+  },
+  {
+   "id": "c-zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7",
+   "name": "Zotac Gaming GeForce RTX 5070 Twin Edge OC, 12288 MB GDDR7",
+   "cat": "Grafikkarten",
+   "price": 889.1,
+   "ref": 999,
+   "shop": "caseking.de",
+   "shopUrl": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7/GCZT-301-A1.html",
+   "url": "https://www.caseking.de/en/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12288-mb-gddr7/GCZT-301-A1.html",
+   "note": "11 % unter dem mittleren Preis der letzten 30 Tage.",
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "p": 949
+    },
+    {
+     "d": "2026-10-31",
+     "p": 949
+    },
+    {
+     "d": "2026-11-02",
+     "p": 949
+    },
+    {
+     "d": "2026-11-04",
+     "p": 949
+    },
+    {
+     "d": "2026-11-06",
+     "p": 949
+    },
+    {
+     "d": "2026-11-08",
+     "p": 949
+    },
+    {
+     "d": "2026-11-10",
+     "p": 949
+    },
+    {
+     "d": "2026-11-13",
+     "p": 949
+    },
+    {
+     "d": "2026-11-15",
+     "p": 949
+    },
+    {
+     "d": "2026-11-18",
+     "p": 949
+    },
+    {
+     "d": "2026-11-20",
+     "p": 949
+    },
+    {
+     "d": "2026-11-22",
+     "p": 949
+    },
+    {
+     "d": "2026-11-25",
+     "p": 949
+    },
+    {
+     "d": "2026-11-27",
+     "p": 949
+    },
+    {
+     "d": "2026-12-05",
+     "p": 999
+    },
+    {
+     "d": "2026-12-19",
+     "p": 999
+    },
+    {
+     "d": "2026-12-27",
+     "p": 999
+    },
+    {
+     "d": "2027-01-01",
+     "p": 889.1
+    }
+   ],
+   "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "tags": "grafikkarten geforce rtx 5070 zotac gaming geforce rtx 5070 twin edge 12288 gddr7",
    "source": "crawler"
   },
   {
@@ -2819,11 +3457,15 @@
     {
      "d": "2026-12-31",
      "p": 1799
+    },
+    {
+     "d": "2027-01-01",
+     "p": 1799
     }
    ],
    "histLabel": "Skala: günstigster Preis laut Hardware-Radar-Crawler",
-   "seen": "2026-12-31",
-   "updated": "2026-12-31",
+   "seen": "2027-01-01",
+   "updated": "2027-01-01",
    "tags": "monitore 57\" samsung odyssey neo g95nc gaming monitor",
    "source": "crawler"
   }
